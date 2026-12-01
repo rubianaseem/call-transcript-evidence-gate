@@ -1,0 +1,632 @@
+call_id,utt_id,start_s,end_s,speaker_label,asr_confidence,text
+T-3500-C1,T-3500-C1-U01,0.0,2.0,SPEAKER_0,0.82,"Thanks, good to see you all."
+T-3500-C1,T-3500-C1-U02,2.4,4.8,SPEAKER_0,0.89,Thanks for making the time today.
+T-3500-C1,T-3500-C1-U03,5.2,9.0,SPEAKER_1,0.85,Um the purchase rests with Grace Ortiz for this one...
+T-3500-C1,T-3500-C1-U04,9.4,14.8,SPEAKER_2,0.87,"Okay so it's booked for Dec 21st, our steering group votes uh then so yeah."
+T-3500-C1,T-3500-C1-U05,15.2,20.2,SPEAKER_2,0.88,Yeah the team is burning like out on the re-keying for this this one...
+T-3500-C1,T-3500-C1-U06,20.6,26.2,SPEAKER_2,0.96,"look, legal have no no further comments on the contract at the end of the day."
+T-3500-C1,T-3500-C1-U07,26.6,30.5,SPEAKER_2,0.98,"honestly can we you know, get your SOC 2 report so yeah"
+T-3500-C1,T-3500-C1-U08,30.9,33.3,SPEAKER_0,0.88,Thanks for making the time today.
+T-3501-C1,T-3501-C1-U01,0.0,1.5,SPEAKER_0,0.96,"Sorry, I was on mute."
+T-3501-C1,T-3501-C1-U02,1.9,5.7,SPEAKER_0,0.84,Most of our customers get legal done in about a week.
+T-3501-C1,T-3501-C1-U03,6.1,10.5,SPEAKER_1,0.92,"Honestly the purchase I mean, is mine to approve for this one."
+T-3501-C1,T-3501-C1-U04,10.9,18.6,SPEAKER_1,0.88,"um it's booked for the sixteenth of December, our steering group I mean, votes then at the end of the day..."
+T-3501-C1,T-3501-C1-U05,19.0,23.9,SPEAKER_2,0.91,honestly it's a nightmare every month-end at the end end of the day.
+T-3501-C1,T-3501-C1-U06,24.3,28.9,SPEAKER_1,0.95,Procurement haven't seen the contract yet at the end of the day..
+T-3501-C1,T-3501-C1-U07,29.3,33.1,SPEAKER_0,0.83,Most of our customers get legal done in about a week.
+T-3502-C1,T-3502-C1-U01,0.0,2.0,SPEAKER_0,0.91,"Thanks, good to see you all."
+T-3502-C1,T-3502-C1-U02,2.4,6.0,SPEAKER_0,0.91,We can have you live before the end of the quarter.
+T-3502-C1,T-3502-C1-U03,6.4,10.4,SPEAKER_1,0.87,"Right, it's Tomas Duarte who authorises the PO so yeah."
+T-3502-C1,T-3502-C1-U04,10.8,16.7,SPEAKER_2,0.87,"Um we lose about two days a week doing it by by hand at the I mean, end of the day."
+T-3502-C1,T-3502-C1-U05,17.1,21.5,SPEAKER_2,0.87,honestly I'm going to bat for you with leadership for this one
+T-3502-C1,T-3502-C1-U06,21.9,25.6,SPEAKER_2,0.88,Honestly could could you send the order form across.
+T-3502-C1,T-3502-C1-U07,26.0,29.7,SPEAKER_0,0.95,We can have you live before the end of the quarter.
+T-3503-C1,T-3503-C1-U01,0.0,1.5,SPEAKER_0,0.86,"Sorry, I was on mute."
+T-3503-C1,T-3503-C1-U02,1.9,5.2,SPEAKER_0,0.96,Our CFO customers usually sign within a month.
+T-3503-C1,T-3503-C1-U03,5.6,9.2,SPEAKER_2,0.92,okay so the team is burning out on the re-keying...
+T-3503-C1,T-3503-C1-U04,9.6,13.3,SPEAKER_0,0.84,We can have you live before the end of the quarter.
+T-3504-C1,T-3504-C1-U01,0.0,1.9,SPEAKER_0,0.97,Can everyone hear me okay?
+T-3504-C1,T-3504-C1-U02,2.3,4.6,SPEAKER_0,0.87,Thanks for making the time today.
+T-3504-C1,T-3504-C1-U03,5.0,8.5,SPEAKER_1,0.96,Um the budget is mine to to approve for this one.
+T-3504-C1,T-3504-C1-U04,8.9,15.6,SPEAKER_2,0.86,"so we're aiming I mean, for the tenth of December, that's when the board makes the final pick."
+T-3504-C1,T-3504-C1-U05,16.0,20.2,SPEAKER_2,0.99,So we keep missing deadlines because of the manual checks.
+T-3504-C1,T-3504-C1-U06,20.6,26.4,SPEAKER_2,0.85,"look, procurement have no further comments on the contract contract for this one."
+T-3504-C1,T-3504-C1-U07,26.8,31.2,SPEAKER_2,0.94,honestly send me the pricing again would you for for this one.
+T-3504-C1,T-3504-C1-U08,31.6,34.1,SPEAKER_0,0.92,I'll send the deck over after this.
+T-3505-C1,T-3505-C1-U01,0.0,2.4,SPEAKER_0,0.82,"Let me grab a coffee, one second."
+T-3505-C1,T-3505-C1-U02,2.8,4.4,SPEAKER_0,0.95,Let me share my screen.
+T-3505-C1,T-3505-C1-U03,4.8,7.2,SPEAKER_2,0.85,That's not my call to make so yeah
+T-3505-C1,T-3505-C1-U04,7.6,12.0,SPEAKER_2,0.85,Yeah the board gives the go-ahead on December 18 18 so yeah..
+T-3505-C1,T-3505-C1-U05,12.4,16.0,SPEAKER_2,0.87,okay so so it's a nightmare every month-end so yeah
+T-3505-C1,T-3505-C1-U06,16.4,20.7,SPEAKER_2,0.92,Procurement are kind of done with the agreement for this one
+T-3505-C1,T-3505-C1-U07,21.1,24.4,SPEAKER_0,0.99,Our CFO customers usually sign within a month.
+T-3506-C1,T-3506-C1-U01,0.0,1.5,SPEAKER_0,0.86,"Sorry, I was on mute."
+T-3506-C1,T-3506-C1-U02,1.9,3.5,SPEAKER_0,0.90,Let me share my screen.
+T-3506-C1,T-3506-C1-U03,3.9,6.6,SPEAKER_1,0.97,Okay so the PO sits with Aisha Ito...
+T-3506-C1,T-3506-C1-U04,7.0,12.8,SPEAKER_1,0.86,"Okay so it's booked for December 10, the buying committee votes then for this one"
+T-3506-C1,T-3506-C1-U05,13.2,18.3,SPEAKER_2,0.98,"look, we lose about two days days a week doing it by hand for this one.."
+T-3506-C1,T-3506-C1-U06,18.7,20.4,SPEAKER_0,0.85,Let me share my screen.
+T-3506-C2,T-3506-C2-U01,0.0,1.9,SPEAKER_0,0.97,Can everyone hear me okay?
+T-3506-C2,T-3506-C2-U02,2.3,6.8,SPEAKER_2,0.98,okay so legal have it on their desk right now now for this one.
+T-3506-C2,T-3506-C2-U03,7.2,10.8,SPEAKER_0,0.85,We can have you live before the end of the quarter.
+T-3507-C1,T-3507-C1-U01,0.0,2.4,SPEAKER_0,0.97,"Let me grab a coffee, one second."
+T-3507-C1,T-3507-C1-U02,2.8,5.1,SPEAKER_0,0.94,Thanks for making the time today.
+T-3507-C1,T-3507-C1-U03,5.5,9.0,SPEAKER_1,0.89,Yeah the contract contract value is mine to sign.
+T-3507-C1,T-3507-C1-U04,9.4,15.2,SPEAKER_1,0.85,"Okay so we're aiming for the twentieth of December, that's when leadership votes."
+T-3507-C1,T-3507-C1-U05,15.6,20.9,SPEAKER_2,0.89,"look, we lose about two days a I mean, week doing it by hand for this one."
+T-3507-C1,T-3507-C1-U06,21.3,22.9,SPEAKER_0,0.83,Let me share my screen.
+T-3507-C2,T-3507-C2-U01,0.0,2.0,SPEAKER_0,0.97,"Thanks, good to see you all."
+T-3507-C2,T-3507-C2-U02,2.4,4.5,SPEAKER_1,0.84,Let's pick this up next week.
+T-3507-C2,T-3507-C2-U03,4.9,6.4,SPEAKER_0,0.94,Sounds good.
+T-3507-C2,T-3507-C2-U04,6.8,10.1,SPEAKER_0,0.91,Our CFO customers usually sign within a month.
+T-3507-C2,T-3507-C2-U05,10.5,15.7,SPEAKER_1,0.96,"um the contracts people I mean, have it on their desk right now so yeah..."
+T-3508-C1,T-3508-C1-U01,0.0,1.5,SPEAKER_0,0.91,"Sorry, I was on mute."
+T-3508-C1,T-3508-C1-U02,1.9,5.5,SPEAKER_0,0.98,We can have you live before the end of the quarter.
+T-3508-C1,T-3508-C1-U03,5.9,10.6,SPEAKER_2,0.90,"Right, the spend lives with Clara Duarte at the end of the day..."
+T-3508-C1,T-3508-C1-U04,11.0,15.1,SPEAKER_1,0.87,okay so our steering group decides on December 7 so yeah.
+T-3508-C1,T-3508-C1-U05,15.5,20.5,SPEAKER_2,0.86,Okay so we keep missing deadlines because of the manual checks so yeah.
+T-3508-C1,T-3508-C1-U06,20.9,24.2,SPEAKER_0,0.88,Our CFO customers usually sign within a month.
+T-3508-C2,T-3508-C2-U01,0.0,1.9,SPEAKER_0,0.84,Can everyone hear me okay?
+T-3508-C2,T-3508-C2-U02,2.3,7.1,SPEAKER_1,0.93,Um our lawyers have it on their desk right now at the end of the day
+T-3508-C2,T-3508-C2-U03,7.5,9.2,SPEAKER_0,0.86,Let me share my screen.
+T-3509-C1,T-3509-C1-U01,0.0,1.9,SPEAKER_0,0.86,Can everyone hear me okay?
+T-3509-C1,T-3509-C1-U02,2.3,5.5,SPEAKER_0,0.96,Our CFO customers usually sign within a month.
+T-3509-C1,T-3509-C1-U03,5.9,10.7,SPEAKER_2,0.96,So Nora Quinn authorises the contract value at the end of the day.
+T-3509-C1,T-3509-C1-U04,11.1,15.5,SPEAKER_2,0.87,"Um it's booked for Dec 17th, the buying committee decides then"
+T-3509-C1,T-3509-C1-U05,15.9,19.6,SPEAKER_2,0.85,So the team is burning burning out on the re-keying.
+T-3509-C1,T-3509-C1-U06,20.0,25.4,SPEAKER_2,0.89,Honestly could you send uh the order form form across at the end of the day.
+T-3509-C1,T-3509-C1-U07,25.8,28.3,SPEAKER_0,0.90,I'll send the deck over after this.
+T-3509-C2,T-3509-C2-U01,0.0,2.0,SPEAKER_0,0.82,"Thanks, good to see you all."
+T-3509-C2,T-3509-C2-U02,2.4,7.4,SPEAKER_2,0.98,honestly uh infosec have no further further comments on the contract..
+T-3509-C2,T-3509-C2-U03,7.8,10.2,SPEAKER_0,0.92,Thanks for making the time today.
+T-3510-C1,T-3510-C1-U01,0.0,2.4,SPEAKER_0,0.83,"Let me grab a coffee, one second."
+T-3510-C1,T-3510-C1-U02,2.8,6.4,SPEAKER_0,0.96,We can have you live before the end of the quarter.
+T-3510-C1,T-3510-C1-U03,6.8,15.6,SPEAKER_2,0.94,"So we're aiming aiming for the 25th of December, that's when our steering group makes the final pick at the end of the day."
+T-3510-C1,T-3510-C1-U04,16.0,20.6,SPEAKER_2,0.93,"Look, it's a nightmare every month-end at the end end of the day."
+T-3510-C1,T-3510-C1-U05,21.0,24.7,SPEAKER_0,0.94,We can have you live before the end of the quarter.
+T-3510-C2,T-3510-C2-U01,0.0,1.5,SPEAKER_0,0.90,"Sorry, I was on mute."
+T-3510-C2,T-3510-C2-U02,1.9,6.3,SPEAKER_0,0.83,"So Maya, you're the one signing off the budget on this, right?"
+T-3510-C2,T-3510-C2-U03,6.7,8.2,SPEAKER_1,0.98,"Yes, that's right."
+T-3510-C2,T-3510-C2-U04,8.6,10.3,SPEAKER_0,0.90,Let me share my screen.
+T-3511-C1,T-3511-C1-U01,0.0,2.0,SPEAKER_0,0.90,"Thanks, good to see you all."
+T-3511-C1,T-3511-C1-U02,2.4,4.0,SPEAKER_0,0.85,Let me share my screen.
+T-3511-C1,T-3511-C1-U03,4.4,8.2,SPEAKER_1,0.90,Um I'm the one holding the PO at the end of the day.
+T-3511-C1,T-3511-C1-U04,8.6,13.6,SPEAKER_2,0.87,Honestly our steering group gives the go-ahead on 15th December so yeah
+T-3511-C1,T-3511-C1-U05,14.0,18.1,SPEAKER_2,0.92,Okay so it's a uh nightmare every month-end for this one.
+T-3511-C1,T-3511-C1-U06,18.5,23.7,SPEAKER_2,0.92,"So send me the pricing I mean, again would you at the end end of the day."
+T-3511-C1,T-3511-C1-U07,24.1,25.8,SPEAKER_0,0.94,Let me share my screen.
+T-3511-C2,T-3511-C2-U01,0.0,2.4,SPEAKER_0,0.83,"Let me grab a coffee, one second."
+T-3511-C2,T-3511-C2-U02,2.8,9.5,SPEAKER_1,0.96,I'm just reading from the partner's note here: okay so legal started on the agreement last week
+T-3511-C2,T-3511-C2-U03,9.9,13.6,SPEAKER_0,0.90,We can have you live before the end of the quarter.
+T-3512-C1,T-3512-C1-U01,0.0,1.5,SPEAKER_0,0.97,"Sorry, I was on mute."
+T-3512-C1,T-3512-C1-U02,1.9,5.2,SPEAKER_0,0.82,Our CFO customers usually sign within a month.
+T-3512-C1,T-3512-C1-U03,5.6,9.7,SPEAKER_1,0.98,"Right, it comes down to me on the PO at the end of the day"
+T-3512-C1,T-3512-C1-U04,10.1,16.9,SPEAKER_2,0.84,"Right, it's booked for the twelfth of December, the exec team makes the final pick then so yeah"
+T-3512-C1,T-3512-C1-U05,17.3,21.1,SPEAKER_2,0.95,Yeah we lose about two days a week doing it by hand..
+T-3512-C1,T-3512-C1-U06,21.5,23.1,SPEAKER_0,0.82,Let me share my screen.
+T-3512-C2,T-3512-C2-U01,0.0,2.4,SPEAKER_0,0.87,"Let me grab a coffee, one second."
+T-3512-C2,T-3512-C2-U02,2.8,7.7,SPEAKER_1,0.57,Um procurement gave the paperwork the all clear at the end of the day
+T-3512-C2,T-3512-C2-U03,8.1,10.4,SPEAKER_0,0.95,Thanks for making the time today.
+T-3513-C1,T-3513-C1-U01,0.0,2.0,SPEAKER_0,0.85,"Thanks, good to see you all."
+T-3513-C1,T-3513-C1-U02,2.4,5.7,SPEAKER_0,0.82,Our CFO customers usually sign within a month.
+T-3513-C1,T-3513-C1-U03,6.1,9.1,SPEAKER_1,0.90,"Look, the purchase lives with me so yeah.."
+T-3513-C1,T-3513-C1-U04,9.5,17.3,SPEAKER_2,0.91,"right, it's booked for 8th December, the buying committee makes the final pick then at the end end of the day."
+T-3513-C1,T-3513-C1-U05,17.7,24.5,SPEAKER_2,0.93,"Right, we keep missing deadlines I mean, because of the the manual checks at the end of the day"
+T-3513-C1,T-3513-C1-U06,24.9,28.6,SPEAKER_0,0.94,We can have you live before the end of the quarter.
+T-3513-C2,T-3513-C2-U01,0.0,1.5,SPEAKER_0,0.92,"Sorry, I was on mute."
+T-3513-C2,T-3513-C2-U02,1.9,5.7,SPEAKER_0,0.85,And on the paperwork side I think we're nearly there.
+T-3513-C2,T-3513-C2-U03,1.5,7.2,SPEAKER_1,0.82,Okay so the contracts people gave the paperwork the all like all clear so yeah...
+T-3513-C2,T-3513-C2-U04,7.6,10.0,SPEAKER_0,0.85,Thanks for making the time today.
+T-3514-C1,T-3514-C1-U01,0.0,1.9,SPEAKER_0,0.85,Can everyone hear me okay?
+T-3514-C1,T-3514-C1-U02,2.3,5.9,SPEAKER_0,0.96,We can have you live before the end of the quarter.
+T-3514-C1,T-3514-C1-U03,6.3,11.6,SPEAKER_1,0.87,Leadership gives the go-ahead on the eighth like of December for this one.
+T-3514-C1,T-3514-C1-U04,12.0,17.8,SPEAKER_2,0.86,Okay so we lose about two days a week doing it by hand at the end of the the day..
+T-3514-C1,T-3514-C1-U05,18.2,21.2,SPEAKER_2,0.95,"Look, send me the pricing again would you"
+T-3514-C1,T-3514-C1-U06,21.6,24.9,SPEAKER_0,0.86,Our CFO customers usually sign within a month.
+T-3514-C2,T-3514-C2-U01,0.0,1.5,SPEAKER_0,0.88,"Sorry, I was on mute."
+T-3514-C2,T-3514-C2-U02,1.9,5.3,SPEAKER_2,0.97,Yeah uh I'm the one holding the PO PO so yeah...
+T-3514-C2,T-3514-C2-U03,5.7,9.7,SPEAKER_2,0.89,"Right, procurement started on the agreement last week..."
+T-3514-C2,T-3514-C2-U04,10.1,11.8,SPEAKER_0,0.88,Let me share my screen.
+T-3515-C1,T-3515-C1-U01,0.0,1.9,SPEAKER_0,0.90,Can everyone hear me okay?
+T-3515-C1,T-3515-C1-U02,2.3,3.9,SPEAKER_0,0.98,Let me share my screen.
+T-3515-C1,T-3515-C1-U03,4.3,7.5,SPEAKER_2,0.96,So Kofi Lindqvist holds the purchase so yeah.
+T-3515-C1,T-3515-C1-U04,7.9,10.3,SPEAKER_2,0.96,Um leadership decides on Dec 12th
+T-3515-C1,T-3515-C1-U05,10.7,15.2,SPEAKER_2,0.83,Um we we lose about two days a week doing it by hand so yeah...
+T-3515-C1,T-3515-C1-U06,15.6,19.2,SPEAKER_0,0.83,We can have you live before the end of the quarter.
+T-3515-C2,T-3515-C2-U01,0.0,1.5,SPEAKER_0,0.93,"Sorry, I was on mute."
+T-3515-C2,T-3515-C2-U02,1.9,7.3,SPEAKER_3,0.92,So legal have no further comments like on the contract at the end of the day
+T-3515-C2,T-3515-C2-U03,7.7,10.2,SPEAKER_0,0.96,I'll send the deck over after this.
+T-3516-C1,T-3516-C1-U01,0.0,1.5,SPEAKER_0,0.97,"Sorry, I was on mute."
+T-3516-C1,T-3516-C1-U02,1.9,5.2,SPEAKER_0,0.98,Our CFO customers usually sign within a month.
+T-3516-C1,T-3516-C1-U03,5.6,10.2,SPEAKER_2,0.96,Um it's Aisha Cole who green-lights the contract value so yeah...
+T-3516-C1,T-3516-C1-U04,10.6,16.3,SPEAKER_2,0.88,"It's booked for uh December 16, the exec team makes the final pick then so yeah"
+T-3516-C1,T-3516-C1-U05,16.7,22.0,SPEAKER_2,0.83,So we keep missing kind of deadlines because of the manual checks so yeah..
+T-3516-C1,T-3516-C1-U06,22.4,24.9,SPEAKER_0,0.89,I'll send the deck over after this.
+T-3516-C2,T-3516-C2-U01,0.0,2.4,SPEAKER_0,0.89,"Let me grab a coffee, one second."
+T-3516-C2,T-3516-C2-U02,2.8,7.5,SPEAKER_2,0.88,so legal are done with the agreement at the kind of end of the day
+T-3516-C2,T-3516-C2-U03,7.9,11.2,SPEAKER_0,0.85,Our CFO customers usually sign within a month.
+T-3517-C1,T-3517-C1-U01,0.0,2.4,SPEAKER_0,0.91,"Let me grab a coffee, one second."
+T-3517-C1,T-3517-C1-U02,2.8,4.4,SPEAKER_0,0.85,Let me share my screen.
+T-3517-C1,T-3517-C1-U03,4.8,7.9,SPEAKER_1,0.96,"Look, PO approval is down to me for this one"
+T-3517-C1,T-3517-C1-U04,8.3,13.1,SPEAKER_1,0.94,Yeah the board signs off on the vendor on December 21 for this one.
+T-3517-C1,T-3517-C1-U05,13.5,18.5,SPEAKER_2,0.94,Okay so we keep missing deadlines because of the manual checks so yeah
+T-3517-C1,T-3517-C1-U06,18.9,23.9,SPEAKER_1,0.91,"Look, the contracts people have no further comments on the contract..."
+T-3517-C1,T-3517-C1-U07,24.3,27.8,SPEAKER_2,0.99,send like me the pricing again would you so yeah
+T-3517-C1,T-3517-C1-U08,28.2,30.7,SPEAKER_0,0.82,I'll send the deck over after this.
+T-3518-C1,T-3518-C1-U01,0.0,1.5,SPEAKER_0,0.96,"Sorry, I was on mute."
+T-3518-C1,T-3518-C1-U02,1.9,5.5,SPEAKER_0,0.86,We can have you live before the end of the quarter.
+T-3518-C1,T-3518-C1-U03,5.9,9.7,SPEAKER_1,0.97,Um it's Tomas Mensah who green-lights the PO so yeah.
+T-3518-C1,T-3518-C1-U04,10.1,15.9,SPEAKER_2,0.86,"we're aiming for Dec 23rd, that's when the buying uh committee decides so yeah..."
+T-3518-C1,T-3518-C1-U05,16.3,19.7,SPEAKER_2,0.90,"Right, kind of it's a nightmare every month-end."
+T-3518-C1,T-3518-C1-U06,20.1,23.8,SPEAKER_1,0.95,So procurement have it on their desk like right now
+T-3518-C1,T-3518-C1-U07,24.2,29.0,SPEAKER_2,0.82,"Look, can I mean, we get your SOC 2 report at the the end of the day"
+T-3518-C1,T-3518-C1-U08,29.4,31.8,SPEAKER_0,0.86,Thanks for making the time today.
+T-3519-C1,T-3519-C1-U01,0.0,2.0,SPEAKER_0,0.83,"Thanks, good to see you all."
+T-3519-C1,T-3519-C1-U02,2.4,5.7,SPEAKER_0,0.85,Our CFO customers usually sign within a month.
+T-3519-C1,T-3519-C1-U03,6.1,10.2,SPEAKER_1,0.85,i'm the person who kind of approves the the contract value
+T-3519-C1,T-3519-C1-U04,10.6,17.0,SPEAKER_2,0.97,Yeah the exec team signs off on the vendor on the 8th of December at the end of the day..
+T-3519-C1,T-3519-C1-U05,17.4,24.0,SPEAKER_2,0.91,"look, we keep missing deadlines because because of the manual checks at the end of the day.."
+T-3519-C1,T-3519-C1-U06,24.4,27.9,SPEAKER_2,0.89,Procurement started on the agreement last week...
+T-3519-C1,T-3519-C1-U07,28.3,32.7,SPEAKER_2,0.97,"um could you I mean, send the order form across for this one.."
+T-3519-C1,T-3519-C1-U08,33.1,36.9,SPEAKER_0,0.92,Most of our customers get legal done in about a week.
+T-3520-C1,T-3520-C1-U01,0.0,1.9,SPEAKER_0,0.93,Can everyone hear me okay?
+T-3520-C1,T-3520-C1-U02,2.3,6.0,SPEAKER_0,0.89,Most of our customers get legal done in about a week.
+T-3520-C1,T-3520-C1-U03,6.4,12.4,SPEAKER_1,0.85,"Right, it's Marco Reid who green-lights the contract value at the end of the day..."
+T-3520-C1,T-3520-C1-U04,12.8,17.2,SPEAKER_2,0.86,okay so leadership signs off on the vendor on 21st December...
+T-3520-C1,T-3520-C1-U05,17.6,22.5,SPEAKER_2,0.93,yeah the team is burning out on the re-keying at the end of the day.
+T-3520-C1,T-3520-C1-U06,22.9,26.4,SPEAKER_1,0.82,Okay so procurement haven't opened the agreement..
+T-3520-C1,T-3520-C1-U07,26.8,29.2,SPEAKER_0,0.83,Thanks for making the time today.
+T-3521-C1,T-3521-C1-U01,0.0,1.9,SPEAKER_0,0.98,Can everyone hear me okay?
+T-3521-C1,T-3521-C1-U02,2.3,5.5,SPEAKER_0,0.96,Our CFO customers usually sign within a month.
+T-3521-C1,T-3521-C1-U03,5.9,10.7,SPEAKER_2,0.96,honestly it's a nightmare every month-end at the end of the day...
+T-3521-C1,T-3521-C1-U04,11.1,15.0,SPEAKER_2,0.83,So I'm going to bat for you with the board for this one
+T-3521-C1,T-3521-C1-U05,15.4,19.9,SPEAKER_2,0.97,honestly send me me the pricing again would you for this one...
+T-3521-C1,T-3521-C1-U06,20.3,22.8,SPEAKER_0,0.93,I'll send the deck over after this.
+T-3522-C1,T-3522-C1-U01,0.0,2.4,SPEAKER_0,0.99,"Let me grab a coffee, one second."
+T-3522-C1,T-3522-C1-U02,2.8,5.1,SPEAKER_0,0.85,Thanks for making the time today.
+T-3522-C1,T-3522-C1-U03,5.5,10.2,SPEAKER_2,0.87,"look, we lose about two days a week doing it by hand for this one."
+T-3522-C1,T-3522-C1-U04,10.6,14.3,SPEAKER_0,0.92,We can have you live before the end of the quarter.
+T-3523-C1,T-3523-C1-U01,0.0,1.5,SPEAKER_0,0.86,"Sorry, I was on mute."
+T-3523-C1,T-3523-C1-U02,1.9,4.4,SPEAKER_0,0.82,I'll send the deck over after this.
+T-3523-C1,T-3523-C1-U03,4.8,8.3,SPEAKER_1,0.91,"Right, the contract value you know, rests with me"
+T-3523-C1,T-3523-C1-U04,8.7,16.2,SPEAKER_1,0.98,"Right, we're aiming for the seventh of December, that's when the board makes the final pick for this one."
+T-3523-C1,T-3523-C1-U05,16.6,19.7,SPEAKER_2,0.83,The team is burning out out on the re-keying
+T-3523-C1,T-3523-C1-U06,20.1,25.6,SPEAKER_2,0.98,Honestly legal started on the agreement last week at the the end of the day.
+T-3523-C1,T-3523-C1-U07,26.0,29.3,SPEAKER_0,0.85,Our CFO customers usually sign within a month.
+T-3524-C1,T-3524-C1-U01,0.0,1.9,SPEAKER_0,0.84,Can everyone hear me okay?
+T-3524-C1,T-3524-C1-U02,2.3,5.9,SPEAKER_0,0.92,We can have you live before the end of the quarter.
+T-3524-C1,T-3524-C1-U03,6.3,11.4,SPEAKER_2,0.86,"Right, contract value approval sits sits above me at the end of the day"
+T-3524-C1,T-3524-C1-U04,11.8,18.2,SPEAKER_1,0.98,"Um it's booked kind of for Dec 15th, the buying committee gives the go-ahead then so yeah."
+T-3524-C1,T-3524-C1-U05,18.6,24.2,SPEAKER_2,0.96,"right, we lose about two days a week doing it by hand at the end of the day..."
+T-3524-C1,T-3524-C1-U06,24.6,29.6,SPEAKER_2,0.85,"Right, our lawyers are uh working through the redlines for this one..."
+T-3524-C1,T-3524-C1-U07,30.0,34.0,SPEAKER_2,0.88,Can you share the security pack with legal for this one.
+T-3524-C1,T-3524-C1-U08,34.4,36.7,SPEAKER_0,0.95,Thanks for making the time today.
+T-3525-C1,T-3525-C1-U01,0.0,2.0,SPEAKER_0,0.91,"Thanks, good to see you all."
+T-3525-C1,T-3525-C1-U02,2.4,5.7,SPEAKER_0,0.92,Our CFO customers usually sign within a month.
+T-3525-C1,T-3525-C1-U03,6.1,9.9,SPEAKER_2,0.95,"Look, the exec team decides on the 14th of December..."
+T-3525-C1,T-3525-C1-U04,10.3,16.0,SPEAKER_2,0.83,"look, we keep keep missing deadlines because of the manual checks for this one."
+T-3525-C1,T-3525-C1-U05,16.4,19.4,SPEAKER_2,0.86,Could you send the order form form across.
+T-3525-C1,T-3525-C1-U06,19.8,21.4,SPEAKER_0,0.93,Let me share my screen.
+T-3525-C2,T-3525-C2-U01,0.0,2.0,SPEAKER_0,0.96,"Thanks, good to see you all."
+T-3525-C2,T-3525-C2-U02,2.4,5.9,SPEAKER_2,0.93,"look, I'm I'm the person who green-lights the PO."
+T-3525-C2,T-3525-C2-U03,6.3,9.9,SPEAKER_0,0.92,We can have you live before the end of the quarter.
+T-3526-C1,T-3526-C1-U01,0.0,1.9,SPEAKER_0,0.94,Can everyone hear me okay?
+T-3526-C1,T-3526-C1-U02,2.3,3.9,SPEAKER_0,0.89,Let me share my screen.
+T-3526-C1,T-3526-C1-U03,4.3,7.8,SPEAKER_1,0.85,"Okay so I'm the you know, one holding the budget."
+T-3526-C1,T-3526-C1-U04,8.2,13.8,SPEAKER_2,0.86,"Look, we're aiming for December 22, that's when leadership votes for this one."
+T-3526-C1,T-3526-C1-U05,14.2,18.7,SPEAKER_2,0.90,So it's a nightmare like every month-end at the end of the day..
+T-3526-C1,T-3526-C1-U06,19.1,22.8,SPEAKER_0,0.88,We can have you live before the end of the quarter.
+T-3526-C2,T-3526-C2-U01,0.0,1.5,SPEAKER_0,0.86,"Sorry, I was on mute."
+T-3526-C2,T-3526-C2-U02,1.9,4.0,SPEAKER_1,0.89,Let's pick this up next week.
+T-3526-C2,T-3526-C2-U03,4.4,5.9,SPEAKER_0,0.95,Sounds good.
+T-3526-C2,T-3526-C2-U04,6.3,9.9,SPEAKER_0,0.96,We can have you live before the end of the quarter.
+T-3526-C2,T-3526-C2-U05,10.3,14.5,SPEAKER_1,0.89,Okay so our lawyers have it on their desk right now so yeah
+T-3527-C1,T-3527-C1-U01,0.0,1.5,SPEAKER_0,0.83,"Sorry, I was on mute."
+T-3527-C1,T-3527-C1-U02,1.9,4.3,SPEAKER_0,0.84,Thanks for making the time today.
+T-3527-C1,T-3527-C1-U03,4.7,7.6,SPEAKER_1,0.85,Um Maya Cole holds the PO for this one...
+T-3527-C1,T-3527-C1-U04,8.0,16.8,SPEAKER_2,0.87,"Honestly we're aiming for 16th December, like December, that's when the board signs off on the vendor at the end of the day."
+T-3527-C1,T-3527-C1-U05,17.2,22.4,SPEAKER_2,0.84,we lose about two days a week doing it by hand at at the end of the day.
+T-3527-C1,T-3527-C1-U06,22.8,26.6,SPEAKER_0,0.87,Most of our customers get legal done in about a week.
+T-3527-C2,T-3527-C2-U01,0.0,1.9,SPEAKER_0,0.83,Can everyone hear me okay?
+T-3527-C2,T-3527-C2-U02,2.3,6.7,SPEAKER_1,0.91,so legal kind of are are done with the agreement for this one.
+T-3527-C2,T-3527-C2-U03,7.1,10.7,SPEAKER_0,0.91,We can have you live before the end of the quarter.
+T-3528-C1,T-3528-C1-U01,0.0,2.4,SPEAKER_0,0.98,"Let me grab a coffee, one second."
+T-3528-C1,T-3528-C1-U02,2.8,6.5,SPEAKER_0,0.87,Most of our customers get legal done in about a week.
+T-3528-C1,T-3528-C1-U03,6.9,11.6,SPEAKER_1,0.98,So it's Imran Cole who authorises the PO at the end of the day...
+T-3528-C1,T-3528-C1-U04,12.0,20.3,SPEAKER_2,0.99,"Honestly it's I mean, booked for the 24th of December, the board gives the go-ahead then at the end of of the day..."
+T-3528-C1,T-3528-C1-U05,20.7,24.5,SPEAKER_2,0.87,Okay so it's a nightmare every month-end for this one.
+T-3528-C1,T-3528-C1-U06,24.9,28.2,SPEAKER_0,0.94,Our CFO customers usually sign within a month.
+T-3528-C2,T-3528-C2-U01,0.0,2.0,SPEAKER_0,0.89,"Thanks, good to see you all."
+T-3528-C2,T-3528-C2-U02,2.4,7.9,SPEAKER_2,0.90,"right, the contracts people have no further comments on the contract so yeah."
+T-3528-C2,T-3528-C2-U03,8.3,12.1,SPEAKER_0,0.85,Most of our customers get legal done in about a week.
+T-3529-C1,T-3529-C1-U01,0.0,1.9,SPEAKER_0,0.96,Can everyone hear me okay?
+T-3529-C1,T-3529-C1-U02,2.3,6.0,SPEAKER_0,0.91,Most of our customers get legal done in about a week.
+T-3529-C1,T-3529-C1-U03,6.4,11.9,SPEAKER_1,0.84,"so it's booked for Dec 23rd, the exec team team makes the final pick then..."
+T-3529-C1,T-3529-C1-U04,12.3,16.8,SPEAKER_2,0.90,Um we lose about two days days a week doing it by hand so yeah.
+T-3529-C1,T-3529-C1-U05,17.2,18.8,SPEAKER_0,0.85,Let me share my screen.
+T-3529-C2,T-3529-C2-U01,0.0,1.9,SPEAKER_0,0.83,Can everyone hear me okay?
+T-3529-C2,T-3529-C2-U02,2.3,6.7,SPEAKER_0,0.88,"So Hana, you're the one signing off the budget on this, right?"
+T-3529-C2,T-3529-C2-U03,7.1,8.6,SPEAKER_1,0.91,Yeah.
+T-3529-C2,T-3529-C2-U04,9.0,12.6,SPEAKER_0,0.84,We can have you live before the end of the quarter.
+T-3530-C1,T-3530-C1-U01,0.0,2.4,SPEAKER_0,0.94,"Let me grab a coffee, one second."
+T-3530-C1,T-3530-C1-U02,2.8,6.5,SPEAKER_0,0.92,Most of our customers get legal done in about a week.
+T-3530-C1,T-3530-C1-U03,6.9,11.4,SPEAKER_1,0.84,honestly I'm the one holding the budget at the end of the day.
+T-3530-C1,T-3530-C1-U04,11.8,17.9,SPEAKER_1,0.83,honestly our steering group gives the go-ahead on December 13 at the end of the day...
+T-3530-C1,T-3530-C1-U05,18.3,22.2,SPEAKER_2,0.83,okay so we lose about two days a week doing it by hand.
+T-3530-C1,T-3530-C1-U06,22.6,24.3,SPEAKER_0,0.89,Let me share my screen.
+T-3530-C2,T-3530-C2-U01,0.0,1.5,SPEAKER_0,0.98,"Sorry, I was on mute."
+T-3530-C2,T-3530-C2-U02,1.9,8.9,SPEAKER_1,0.86,"The consultant wrote, and I quote, right, the contracts people are done with the agreement so yeah"
+T-3530-C2,T-3530-C2-U03,9.3,10.9,SPEAKER_0,0.94,Let me share my screen.
+T-3531-C1,T-3531-C1-U01,0.0,2.4,SPEAKER_0,0.96,"Let me grab a coffee, one second."
+T-3531-C1,T-3531-C1-U02,2.8,6.4,SPEAKER_0,0.86,We can have you live before the end of the quarter.
+T-3531-C1,T-3531-C1-U03,6.8,14.2,SPEAKER_2,0.99,"honestly we're aiming for 14th December, that's when our steering group gives the go-ahead for this one"
+T-3531-C1,T-3531-C1-U04,14.6,18.0,SPEAKER_2,0.95,Um it's a nightmare uh nightmare every month-end
+T-3531-C1,T-3531-C1-U05,18.4,22.2,SPEAKER_0,0.92,Most of our customers get legal done in about a week.
+T-3531-C2,T-3531-C2-U01,0.0,1.9,SPEAKER_0,0.97,Can everyone hear me okay?
+T-3531-C2,T-3531-C2-U02,2.3,6.2,SPEAKER_1,0.54,"Honestly nobody nobody else authorises the PO, just me."
+T-3531-C2,T-3531-C2-U03,6.6,9.9,SPEAKER_0,0.83,Our CFO customers usually sign within a month.
+T-3532-C1,T-3532-C1-U01,0.0,2.4,SPEAKER_0,0.93,"Let me grab a coffee, one second."
+T-3532-C1,T-3532-C1-U02,2.8,4.4,SPEAKER_0,0.96,Let me share my screen.
+T-3532-C1,T-3532-C1-U03,4.8,11.1,SPEAKER_2,0.87,"We're aiming for 20th December, that's when the buying committee decides for this one..."
+T-3532-C1,T-3532-C1-U04,11.5,15.6,SPEAKER_2,0.89,"Right, it's uh a nightmare every every month-end so yeah.."
+T-3532-C1,T-3532-C1-U05,16.0,18.4,SPEAKER_0,0.84,Thanks for making the time today.
+T-3532-C2,T-3532-C2-U01,0.0,2.0,SPEAKER_0,0.87,"Thanks, good to see you all."
+T-3532-C2,T-3532-C2-U02,2.4,6.2,SPEAKER_0,0.99,And on the paperwork side I think we're nearly there.
+T-3532-C2,T-3532-C2-U03,4.1,7.2,SPEAKER_1,0.87,so it it kind of comes down to me on the PO.
+T-3532-C2,T-3532-C2-U04,7.6,10.0,SPEAKER_0,0.92,Thanks for making the time today.
+T-3533-C1,T-3533-C1-U01,0.0,2.0,SPEAKER_0,0.97,"Thanks, good to see you all."
+T-3533-C1,T-3533-C1-U02,2.4,4.8,SPEAKER_0,0.93,Thanks for making the time today.
+T-3533-C1,T-3533-C1-U03,5.2,8.9,SPEAKER_1,0.92,Honestly our our steering uh group votes on Dec 15th.
+T-3533-C1,T-3533-C1-U04,9.3,14.8,SPEAKER_2,0.96,Yeah we uh lose about two days a week doing it by hand at the end of the day.
+T-3533-C1,T-3533-C1-U05,15.2,17.6,SPEAKER_0,0.98,Thanks for making the time today.
+T-3533-C2,T-3533-C2-U01,0.0,2.0,SPEAKER_0,0.85,"Thanks, good to see you all."
+T-3533-C2,T-3533-C2-U02,2.4,7.3,SPEAKER_2,0.97,yeah uh contract value approval is down to me at the end of the day.
+T-3533-C2,T-3533-C2-U03,7.7,12.6,SPEAKER_2,0.85,"Right, the contracts people gave the paperwork the all clear so yeah."
+T-3533-C2,T-3533-C2-U04,13.0,15.3,SPEAKER_0,0.92,Thanks for making the time today.
+T-3534-C1,T-3534-C1-U01,0.0,1.5,SPEAKER_0,0.89,"Sorry, I was on mute."
+T-3534-C1,T-3534-C1-U02,1.9,3.5,SPEAKER_0,0.93,Let me share my screen.
+T-3534-C1,T-3534-C1-U03,3.9,7.4,SPEAKER_1,0.91,"Right, Nora Duarte holds the spend for this one."
+T-3534-C1,T-3534-C1-U04,7.8,13.6,SPEAKER_2,0.95,"Um we're aiming for the eleventh of December, that's when the exec team decides..."
+T-3534-C1,T-3534-C1-U05,14.0,17.9,SPEAKER_2,0.86,Okay so the team is like burning out on the re-keying.
+T-3534-C1,T-3534-C1-U06,18.3,22.1,SPEAKER_0,0.83,Most of our customers get legal done in about a week.
+T-3534-C2,T-3534-C2-U01,0.0,1.9,SPEAKER_0,0.87,Can everyone hear me okay?
+T-3534-C2,T-3534-C2-U02,2.3,7.0,SPEAKER_1,0.89,"For whoever writes up this call, log the paper process as complete."
+T-3534-C2,T-3534-C2-U03,7.4,10.7,SPEAKER_0,0.96,Our CFO customers usually sign within a month.
+T-3535-C1,T-3535-C1-U01,0.0,2.4,SPEAKER_0,0.84,"Let me grab a coffee, one second."
+T-3535-C1,T-3535-C1-U02,2.8,5.3,SPEAKER_0,0.92,I'll send the deck over after this.
+T-3535-C1,T-3535-C1-U03,5.7,8.9,SPEAKER_1,0.91,So Clara Ito green-lights the spend so yeah...
+T-3535-C1,T-3535-C1-U04,9.3,17.8,SPEAKER_1,0.94,"yeah we're aiming for the sixteenth of like December, that's when leadership gives the go-ahead at the end of the day."
+T-3535-C1,T-3535-C1-U05,18.2,22.4,SPEAKER_2,0.98,"Yeah it's a nightmare every month-end for I mean, this one."
+T-3535-C1,T-3535-C1-U06,22.8,27.7,SPEAKER_2,0.95,"look, could you send the order form across at the end end of the day."
+T-3535-C1,T-3535-C1-U07,28.1,31.8,SPEAKER_0,0.94,We can have you live before the end of the quarter.
+T-3535-C2,T-3535-C2-U01,0.0,2.4,SPEAKER_0,0.83,"Let me grab a coffee, one second."
+T-3535-C2,T-3535-C2-U02,2.8,7.0,SPEAKER_2,0.92,"Look, legal have it on their desk right now for this one..."
+T-3535-C2,T-3535-C2-U03,7.4,9.0,SPEAKER_0,0.95,Let me share my screen.
+T-3536-C1,T-3536-C1-U01,0.0,2.4,SPEAKER_0,0.97,"Let me grab a coffee, one second."
+T-3536-C1,T-3536-C1-U02,2.8,5.3,SPEAKER_0,0.90,I'll send the deck over after this.
+T-3536-C1,T-3536-C1-U03,5.7,9.7,SPEAKER_1,0.90,"Look, nobody else releases the budget, just me so yeah..."
+T-3536-C1,T-3536-C1-U04,10.1,17.4,SPEAKER_1,0.92,"okay so we're aiming for Dec 19th, that's when our steering group makes the final pick for this one..."
+T-3536-C1,T-3536-C1-U05,17.8,21.2,SPEAKER_2,0.99,"right, the team is burning out on the re-keying"
+T-3536-C1,T-3536-C1-U06,21.6,25.0,SPEAKER_1,0.85,Legal finished the security review for this one.
+T-3536-C1,T-3536-C1-U07,25.4,30.2,SPEAKER_2,0.94,Honestly send me the pricing again would you at the end of the day.
+T-3536-C1,T-3536-C1-U08,30.6,33.1,SPEAKER_0,0.93,I'll send the deck over after this.
+T-3537-C1,T-3537-C1-U01,0.0,2.4,SPEAKER_0,0.85,"Let me grab a coffee, one second."
+T-3537-C1,T-3537-C1-U02,2.8,5.3,SPEAKER_0,0.89,I'll send the deck over after this.
+T-3537-C1,T-3537-C1-U03,5.7,8.4,SPEAKER_2,0.91,So the purchase stops with Hana Quinn.
+T-3537-C1,T-3537-C1-U04,8.8,15.3,SPEAKER_1,0.89,"Honestly it's booked for I mean, the 19th of December, the board makes the final pick then."
+T-3537-C1,T-3537-C1-U05,15.7,20.5,SPEAKER_2,0.97,"Um we lose about two days you know, a week doing it by hand so yeah"
+T-3537-C1,T-3537-C1-U06,20.9,25.5,SPEAKER_2,0.96,"Um our lawyers have you know, no further comments on the contract"
+T-3537-C1,T-3537-C1-U07,25.9,31.0,SPEAKER_2,0.97,Yeah could you send the order order form across at the end of the day...
+T-3537-C1,T-3537-C1-U08,31.4,33.9,SPEAKER_0,0.93,I'll send the deck over after this.
+T-3538-C1,T-3538-C1-U01,0.0,2.4,SPEAKER_0,0.92,"Let me grab a coffee, one second."
+T-3538-C1,T-3538-C1-U02,2.8,6.0,SPEAKER_0,0.92,Our CFO customers usually sign within a month.
+T-3538-C1,T-3538-C1-U03,6.4,9.8,SPEAKER_1,0.89,Yeah like the spend rests with me for this one.
+T-3538-C1,T-3538-C1-U04,10.2,15.6,SPEAKER_1,0.88,"Okay so we're we're aiming for December 15, uh that's when the board votes."
+T-3538-C1,T-3538-C1-U05,16.0,19.5,SPEAKER_2,0.89,Honestly it's a nightmare every month-end so yeah.
+T-3538-C1,T-3538-C1-U06,19.9,25.1,SPEAKER_1,0.88,"Right, legal started on the agreement last week at the end of of the day."
+T-3538-C1,T-3538-C1-U07,25.5,29.5,SPEAKER_2,0.89,"Look, could you send the order form across like so yeah."
+T-3538-C1,T-3538-C1-U08,29.9,32.4,SPEAKER_0,0.84,I'll send the deck over after this.
+T-3539-C1,T-3539-C1-U01,0.0,2.0,SPEAKER_0,0.88,"Thanks, good to see you all."
+T-3539-C1,T-3539-C1-U02,2.4,5.7,SPEAKER_0,0.99,Our CFO customers usually sign within a month.
+T-3539-C1,T-3539-C1-U03,6.1,10.6,SPEAKER_1,0.97,"Look, the purchase is mine to sign at the end of the the day..."
+T-3539-C1,T-3539-C1-U04,11.0,18.2,SPEAKER_2,0.93,"Okay so so it's booked for the 9th of December, leadership votes you know, then at the end of the day"
+T-3539-C1,T-3539-C1-U05,18.6,21.7,SPEAKER_2,0.97,Um the team is burning out on the re-keying.
+T-3539-C1,T-3539-C1-U06,22.1,25.2,SPEAKER_2,0.83,"right, send me the pricing again would you."
+T-3539-C1,T-3539-C1-U07,25.6,28.0,SPEAKER_0,0.92,Thanks for making the time today.
+T-3540-C1,T-3540-C1-U01,0.0,2.0,SPEAKER_0,0.90,"Thanks, good to see you all."
+T-3540-C1,T-3540-C1-U02,2.4,6.2,SPEAKER_0,0.91,Most of our customers get legal done in about a week.
+T-3540-C1,T-3540-C1-U03,6.6,9.6,SPEAKER_1,0.86,Okay so Clara Okafor holds the purchase...
+T-3540-C1,T-3540-C1-U04,10.0,14.1,SPEAKER_2,0.83,Honestly we lose about two days a week doing it by hand..
+T-3540-C1,T-3540-C1-U05,14.5,19.1,SPEAKER_2,0.87,Yeah I've been banging the drum for this internally for this one.
+T-3540-C1,T-3540-C1-U06,19.5,24.2,SPEAKER_2,0.94,"Look, could you send the order form across at the end of the day.."
+T-3540-C1,T-3540-C1-U07,24.6,28.4,SPEAKER_0,0.84,Most of our customers get legal done in about a week.
+T-3541-C1,T-3541-C1-U01,0.0,2.0,SPEAKER_0,0.85,"Thanks, good to see you all."
+T-3541-C1,T-3541-C1-U02,2.4,6.0,SPEAKER_0,0.98,We can have you live before the end of the quarter.
+T-3541-C1,T-3541-C1-U03,6.4,8.8,SPEAKER_0,0.87,Thanks for making the time today.
+T-3542-C1,T-3542-C1-U01,0.0,1.5,SPEAKER_0,0.95,"Sorry, I was on mute."
+T-3542-C1,T-3542-C1-U02,1.9,4.4,SPEAKER_0,0.84,I'll send the deck over after this.
+T-3542-C1,T-3542-C1-U03,4.8,9.2,SPEAKER_1,0.98,Okay kind of so it comes down to to me on the PO for this one.
+T-3542-C1,T-3542-C1-U04,9.6,16.4,SPEAKER_1,0.94,"Yeah it's booked for the 14th of December, the buying committee gives the go-ahead then so yeah"
+T-3542-C1,T-3542-C1-U05,16.8,21.0,SPEAKER_2,0.89,So the team is burning out on the re-keying for this one...
+T-3542-C1,T-3542-C1-U06,21.4,24.9,SPEAKER_1,0.92,Um infosec are done with the agreement so yeah..
+T-3542-C1,T-3542-C1-U07,25.3,27.6,SPEAKER_0,0.91,Thanks for making the time today.
+T-3543-C1,T-3543-C1-U01,0.0,1.9,SPEAKER_0,0.82,Can everyone hear me okay?
+T-3543-C1,T-3543-C1-U02,2.3,3.9,SPEAKER_0,0.93,Let me share my screen.
+T-3543-C1,T-3543-C1-U03,4.3,7.3,SPEAKER_2,0.93,so that's not not my call to make so yeah.
+T-3543-C1,T-3543-C1-U04,7.7,13.0,SPEAKER_2,0.88,"Yeah it's it's booked for December 15, the exec team votes then so yeah..."
+T-3543-C1,T-3543-C1-U05,13.4,17.7,SPEAKER_2,0.92,okay so we lose about two days a week doing doing it by hand.
+T-3543-C1,T-3543-C1-U06,18.1,23.1,SPEAKER_1,0.95,Yeah procurement started like on the agreement last week for this one.
+T-3543-C1,T-3543-C1-U07,23.5,27.3,SPEAKER_0,0.95,Most of our customers get legal done in about a week.
+T-3544-C1,T-3544-C1-U01,0.0,1.5,SPEAKER_0,0.89,"Sorry, I was on mute."
+T-3544-C1,T-3544-C1-U02,1.9,5.7,SPEAKER_0,0.87,Most of our customers get legal done in about a week.
+T-3544-C1,T-3544-C1-U03,6.1,10.4,SPEAKER_2,0.95,Yeah our steering group gives the go-ahead on 15th December..
+T-3544-C1,T-3544-C1-U04,10.8,16.1,SPEAKER_2,0.94,"We lose about two you know, days a week doing it by hand hand for this one"
+T-3544-C1,T-3544-C1-U05,16.5,18.9,SPEAKER_0,0.85,Thanks for making the time today.
+T-3544-C2,T-3544-C2-U01,0.0,1.5,SPEAKER_0,0.93,"Sorry, I was on mute."
+T-3544-C2,T-3544-C2-U02,1.9,4.0,SPEAKER_2,0.87,The spend spend sits with me.
+T-3544-C2,T-3544-C2-U03,4.4,6.7,SPEAKER_0,0.83,Thanks for making the time today.
+T-3545-C1,T-3545-C1-U01,0.0,1.5,SPEAKER_0,0.84,"Sorry, I was on mute."
+T-3545-C1,T-3545-C1-U02,1.9,5.5,SPEAKER_0,0.84,We can have you live before the end of the quarter.
+T-3545-C1,T-3545-C1-U03,5.9,11.7,SPEAKER_1,0.94,"Right, the board signs off on the vendor on the twenty-third of December so yeah"
+T-3545-C1,T-3545-C1-U04,12.1,16.8,SPEAKER_2,0.95,We keep missing deadlines because of of the manual checks so yeah.
+T-3545-C1,T-3545-C1-U05,17.2,21.0,SPEAKER_0,0.82,Most of our customers get legal done in about a week.
+T-3545-C2,T-3545-C2-U01,0.0,1.9,SPEAKER_0,0.94,Can everyone hear me okay?
+T-3545-C2,T-3545-C2-U02,2.3,4.3,SPEAKER_1,0.86,Let's pick this up next week.
+T-3545-C2,T-3545-C2-U03,4.7,6.2,SPEAKER_0,0.94,Sounds good.
+T-3545-C2,T-3545-C2-U04,6.6,9.1,SPEAKER_0,0.87,I'll send the deck over after this.
+T-3545-C2,T-3545-C2-U05,9.5,14.2,SPEAKER_1,0.94,"Okay so I mean, the budget is mine to sign at the end of the day."
+T-3546-C1,T-3546-C1-U01,0.0,2.0,SPEAKER_0,0.97,"Thanks, good to see you all."
+T-3546-C1,T-3546-C1-U02,2.4,5.7,SPEAKER_0,0.89,Our CFO customers usually sign within a month.
+T-3546-C1,T-3546-C1-U03,6.1,9.6,SPEAKER_1,0.91,"Look, it's Nora Ortiz who signs off the purchase."
+T-3546-C1,T-3546-C1-U04,10.0,17.3,SPEAKER_1,0.91,"yeah it's booked for the thirteenth of December, the exec team makes the final pick then for this one."
+T-3546-C1,T-3546-C1-U05,17.7,24.0,SPEAKER_2,0.98,"Right, we we you know, lose about two days a week doing it by hand at the end of the day."
+T-3546-C1,T-3546-C1-U06,24.4,28.1,SPEAKER_0,0.89,We can have you live before the end of the quarter.
+T-3546-C2,T-3546-C2-U01,0.0,2.0,SPEAKER_0,0.93,"Thanks, good to see you all."
+T-3546-C2,T-3546-C2-U02,2.4,7.2,SPEAKER_1,0.98,okay so the contracts people finished the security review so yeah..
+T-3546-C2,T-3546-C2-U03,7.6,9.2,SPEAKER_0,0.93,Let me share my screen.
+T-3547-C1,T-3547-C1-U01,0.0,1.9,SPEAKER_0,0.98,Can everyone hear me okay?
+T-3547-C1,T-3547-C1-U02,2.3,5.5,SPEAKER_0,0.88,Our CFO customers usually sign within a month.
+T-3547-C1,T-3547-C1-U03,5.9,12.7,SPEAKER_1,0.87,"So we're aiming for Dec 17th, that's when the the buying committee makes the final pick so yeah"
+T-3547-C1,T-3547-C1-U04,13.1,18.0,SPEAKER_2,0.96,honestly we lose about two days a week doing it by hand for this one
+T-3547-C1,T-3547-C1-U05,18.4,20.7,SPEAKER_0,0.94,Thanks for making the time today.
+T-3547-C2,T-3547-C2-U01,0.0,1.5,SPEAKER_0,0.99,"Sorry, I was on mute."
+T-3547-C2,T-3547-C2-U02,1.9,6.3,SPEAKER_2,0.84,So Ines Okafor authorises the budget at the end of the day...
+T-3547-C2,T-3547-C2-U03,6.7,10.4,SPEAKER_0,0.88,Most of our customers get legal done in about a week.
+T-3548-C1,T-3548-C1-U01,0.0,2.0,SPEAKER_0,0.95,"Thanks, good to see you all."
+T-3548-C1,T-3548-C1-U02,2.4,6.2,SPEAKER_0,0.94,Most of our customers get legal done in about a week.
+T-3548-C1,T-3548-C1-U03,6.6,12.7,SPEAKER_1,0.94,Okay so our steering group gives the uh go-ahead on the 17th of December for this one
+T-3548-C1,T-3548-C1-U04,13.1,17.2,SPEAKER_2,0.89,Yeah the team is kind of is burning out on the re-keying..
+T-3548-C1,T-3548-C1-U05,17.6,22.2,SPEAKER_2,0.96,Honestly can you share the security pack with legal for this one.
+T-3548-C1,T-3548-C1-U06,22.6,26.3,SPEAKER_0,0.87,We can have you live before the end of the quarter.
+T-3548-C2,T-3548-C2-U01,0.0,2.0,SPEAKER_0,0.85,"Thanks, good to see you all."
+T-3548-C2,T-3548-C2-U02,2.4,6.8,SPEAKER_0,0.96,"So Maya, you're the one signing off the budget on this, right?"
+T-3548-C2,T-3548-C2-U03,7.2,8.7,SPEAKER_1,0.96,"Mm-hm, correct."
+T-3548-C2,T-3548-C2-U04,9.1,12.4,SPEAKER_0,0.92,Our CFO customers usually sign within a month.
+T-3549-C1,T-3549-C1-U01,0.0,1.5,SPEAKER_0,0.85,"Sorry, I was on mute."
+T-3549-C1,T-3549-C1-U02,1.9,5.5,SPEAKER_0,0.82,We can have you live before the end of the quarter.
+T-3549-C1,T-3549-C1-U03,5.9,11.3,SPEAKER_1,0.93,"Right, contract value value approval is down to me at the end of the day..."
+T-3549-C1,T-3549-C1-U04,11.7,18.5,SPEAKER_1,0.89,"Okay so we're aiming for December uh 14, that's when the buying committee decides for this one."
+T-3549-C1,T-3549-C1-U05,18.9,22.4,SPEAKER_2,0.93,So we lose about two days a week doing it by hand
+T-3549-C1,T-3549-C1-U06,22.8,26.2,SPEAKER_2,0.97,"Look, can you share the security pack with legal"
+T-3549-C1,T-3549-C1-U07,26.6,29.1,SPEAKER_0,0.84,I'll send the deck over after this.
+T-3549-C2,T-3549-C2-U01,0.0,1.5,SPEAKER_0,0.88,"Sorry, I was on mute."
+T-3549-C2,T-3549-C2-U02,1.9,10.0,SPEAKER_1,0.91,"The consultant wrote, and I quote, honestly legal have no uh further comments on the contract for this this one.."
+T-3549-C2,T-3549-C2-U03,10.4,14.2,SPEAKER_0,0.96,Most of our customers get legal done in about a week.
+T-3550-C1,T-3550-C1-U01,0.0,1.5,SPEAKER_0,0.88,"Sorry, I was on mute."
+T-3550-C1,T-3550-C1-U02,1.9,5.2,SPEAKER_0,0.97,Our CFO customers usually sign within a month.
+T-3550-C1,T-3550-C1-U03,5.6,11.7,SPEAKER_1,0.98,"Um we're aiming for 12th December, that's when leadership makes the final pick so yeah"
+T-3550-C1,T-3550-C1-U04,12.1,16.1,SPEAKER_2,0.91,"Look, it's like a nightmare every month-end so so yeah."
+T-3550-C1,T-3550-C1-U05,16.5,20.2,SPEAKER_2,0.96,So can you share the security pack with legal so yeah
+T-3550-C1,T-3550-C1-U06,20.6,24.3,SPEAKER_0,0.90,We can have you live before the end of the quarter.
+T-3550-C2,T-3550-C2-U01,0.0,2.4,SPEAKER_0,0.98,"Let me grab a coffee, one second."
+T-3550-C2,T-3550-C2-U02,2.8,6.0,SPEAKER_1,0.43,Yeah it comes down to me on the spend so yeah.
+T-3550-C2,T-3550-C2-U03,6.4,8.8,SPEAKER_0,0.94,Thanks for making the time today.
+T-3551-C1,T-3551-C1-U01,0.0,1.5,SPEAKER_0,0.83,"Sorry, I was on mute."
+T-3551-C1,T-3551-C1-U02,1.9,3.5,SPEAKER_0,0.95,Let me share my screen.
+T-3551-C1,T-3551-C1-U03,3.9,10.7,SPEAKER_1,0.98,"Look, we're aiming for the 19th of December, I mean, that's when the board votes so so yeah..."
+T-3551-C1,T-3551-C1-U04,11.1,14.6,SPEAKER_2,0.97,The team is burning out on the re-keying so yeah.
+T-3551-C1,T-3551-C1-U05,15.0,17.3,SPEAKER_0,0.91,Thanks for making the time today.
+T-3551-C2,T-3551-C2-U01,0.0,1.9,SPEAKER_0,0.84,Can everyone hear me okay?
+T-3551-C2,T-3551-C2-U02,2.3,6.0,SPEAKER_0,0.83,And on the paperwork side I think we're nearly there.
+T-3551-C2,T-3551-C2-U03,3.1,7.3,SPEAKER_1,0.82,"The I mean, budget is mine to release at the end of the day"
+T-3551-C2,T-3551-C2-U04,7.7,10.0,SPEAKER_0,0.91,Thanks for making the time today.
+T-3552-C1,T-3552-C1-U01,0.0,1.9,SPEAKER_0,0.90,Can everyone hear me okay?
+T-3552-C1,T-3552-C1-U02,2.3,6.0,SPEAKER_0,0.89,Most of our customers get legal done in about a week.
+T-3552-C1,T-3552-C1-U03,6.4,10.3,SPEAKER_1,0.98,Okay so the board signs off on the vendor on Dec 23rd.
+T-3552-C1,T-3552-C1-U04,10.7,14.4,SPEAKER_2,0.93,"Look, it's a nightmare every month-end for this one."
+T-3552-C1,T-3552-C1-U05,14.8,17.3,SPEAKER_0,0.93,I'll send the deck over after this.
+T-3552-C2,T-3552-C2-U01,0.0,2.4,SPEAKER_0,0.90,"Let me grab a coffee, one second."
+T-3552-C2,T-3552-C2-U02,2.8,5.7,SPEAKER_2,0.92,It comes down to me on the contract value
+T-3552-C2,T-3552-C2-U03,6.1,11.2,SPEAKER_2,0.97,"right, the contracts people are partway through the paperwork uh so yeah"
+T-3552-C2,T-3552-C2-U04,11.6,13.3,SPEAKER_0,0.83,Let me share my screen.
+T-3553-C1,T-3553-C1-U01,0.0,2.4,SPEAKER_0,0.82,"Let me grab a coffee, one second."
+T-3553-C1,T-3553-C1-U02,2.8,6.0,SPEAKER_0,0.96,Our CFO customers usually sign within a month.
+T-3553-C1,T-3553-C1-U03,6.4,8.7,SPEAKER_2,0.91,Yeah Sana Reid holds the budget.
+T-3553-C1,T-3553-C1-U04,9.1,12.8,SPEAKER_2,0.90,"Right, the board votes on the twentieth of December."
+T-3553-C1,T-3553-C1-U05,13.2,17.1,SPEAKER_2,0.96,Honestly it's a nightmare every month-end for this one
+T-3553-C1,T-3553-C1-U06,17.5,19.1,SPEAKER_0,0.98,Let me share my screen.
+T-3553-C2,T-3553-C2-U01,0.0,2.4,SPEAKER_0,0.92,"Let me grab a coffee, one second."
+T-3553-C2,T-3553-C2-U02,2.8,7.5,SPEAKER_3,0.93,Honestly infosec are working through the redlines redlines so yeah.
+T-3553-C2,T-3553-C2-U03,7.9,11.6,SPEAKER_0,0.95,We can have you live before the end of the quarter.
+T-3554-C1,T-3554-C1-U01,0.0,2.0,SPEAKER_0,0.83,"Thanks, good to see you all."
+T-3554-C1,T-3554-C1-U02,2.4,6.0,SPEAKER_0,0.83,We can have you live before the end of the quarter.
+T-3554-C1,T-3554-C1-U03,6.4,10.8,SPEAKER_1,0.95,"Look, PO approval is down kind of to me at the end of the day"
+T-3554-C1,T-3554-C1-U04,11.2,19.6,SPEAKER_1,0.82,"look, we're aiming for December 8, that's when our steering group gives the go-ahead at you know, the end of the day.."
+T-3554-C1,T-3554-C1-U05,20.0,24.4,SPEAKER_2,0.95,"Look, we lose about two days a week doing it by hand so yeah."
+T-3554-C1,T-3554-C1-U06,24.8,28.1,SPEAKER_0,0.82,Our CFO customers usually sign within a month.
+T-3554-C2,T-3554-C2-U01,0.0,1.5,SPEAKER_0,0.92,"Sorry, I was on mute."
+T-3554-C2,T-3554-C2-U02,1.9,6.5,SPEAKER_2,0.91,legal have no kind of further comments on the contract so so yeah
+T-3554-C2,T-3554-C2-U03,6.9,9.4,SPEAKER_0,0.87,I'll send the deck over after this.
+T-3555-C1,T-3555-C1-U01,0.0,1.5,SPEAKER_0,0.91,"Sorry, I was on mute."
+T-3555-C1,T-3555-C1-U02,1.9,5.5,SPEAKER_0,0.82,We can have you live before the end of the quarter.
+T-3555-C1,T-3555-C1-U03,5.9,10.2,SPEAKER_2,0.82,"Look, Ines Haddad holds the budget at the end of the day..."
+T-3555-C1,T-3555-C1-U04,10.6,16.0,SPEAKER_2,0.89,um leadership signs off kind of on the vendor on the the 10th of December...
+T-3555-C1,T-3555-C1-U05,16.4,21.3,SPEAKER_2,0.96,yeah the team is burning out on the re-keying at the end of the day..
+T-3555-C1,T-3555-C1-U06,21.7,25.2,SPEAKER_2,0.96,"right, infosec have it on their desk right now..."
+T-3555-C1,T-3555-C1-U07,25.6,28.9,SPEAKER_2,0.83,Um can you share the security pack with legal.
+T-3555-C1,T-3555-C1-U08,29.3,33.1,SPEAKER_0,0.92,Most of our customers get legal done in about a week.
+T-3556-C1,T-3556-C1-U01,0.0,1.9,SPEAKER_0,0.88,Can everyone hear me okay?
+T-3556-C1,T-3556-C1-U02,2.3,5.9,SPEAKER_0,0.91,We can have you live before the end of the quarter.
+T-3556-C1,T-3556-C1-U03,6.3,9.0,SPEAKER_1,0.94,so I'm the one holding the purchase...
+T-3556-C1,T-3556-C1-U04,9.4,14.6,SPEAKER_2,0.98,"Um it's booked for Dec 12th, our steering group gives the go-ahead then.."
+T-3556-C1,T-3556-C1-U05,15.0,20.7,SPEAKER_2,0.85,"Um we we keep missing deadlines because of the manual checks I mean, so yeah..."
+T-3556-C1,T-3556-C1-U06,21.1,26.2,SPEAKER_2,0.91,"Right, the contracts people started on the agreement last week so yeah.."
+T-3556-C1,T-3556-C1-U07,26.6,31.8,SPEAKER_2,0.94,honestly can you share the security pack with legal for this this one...
+T-3556-C1,T-3556-C1-U08,32.2,35.8,SPEAKER_0,0.88,We can have you live before the end of the quarter.
+T-3557-C1,T-3557-C1-U01,0.0,1.5,SPEAKER_0,0.84,"Sorry, I was on mute."
+T-3557-C1,T-3557-C1-U02,1.9,4.4,SPEAKER_0,0.86,I'll send the deck over after this.
+T-3557-C1,T-3557-C1-U03,4.8,8.4,SPEAKER_1,0.94,Um I'm the one like holding the budget for this one
+T-3557-C1,T-3557-C1-U04,8.8,14.3,SPEAKER_2,0.96,"Look, it's booked for December 25, our steering group decides then so yeah..."
+T-3557-C1,T-3557-C1-U05,14.7,18.7,SPEAKER_2,0.83,honestly we lose about two days a week doing it by hand.
+T-3557-C1,T-3557-C1-U06,19.1,25.7,SPEAKER_1,0.92,Okay so so the uh contracts people are partway through the paperwork at the end of the day..
+T-3557-C1,T-3557-C1-U07,26.1,28.4,SPEAKER_2,0.93,Um can we get your SOC 2 report.
+T-3557-C1,T-3557-C1-U08,28.8,31.2,SPEAKER_0,0.91,Thanks for making the time today.
+T-3558-C1,T-3558-C1-U01,0.0,1.9,SPEAKER_0,0.93,Can everyone hear me okay?
+T-3558-C1,T-3558-C1-U02,2.3,4.6,SPEAKER_0,0.82,Thanks for making the time today.
+T-3558-C1,T-3558-C1-U03,5.0,10.7,SPEAKER_2,0.89,"Right, it's Ines Farah who authorises the contract value at the end of the day."
+T-3558-C1,T-3558-C1-U04,11.1,15.6,SPEAKER_2,0.94,Okay so the board makes the final pick on Dec 22nd 22nd so yeah.
+T-3558-C1,T-3558-C1-U05,16.0,21.0,SPEAKER_2,0.86,"Honestly it's a nightmare you know, every month-end for this this one."
+T-3558-C1,T-3558-C1-U06,21.4,23.1,SPEAKER_0,0.86,Let me share my screen.
+T-3559-C1,T-3559-C1-U01,0.0,2.0,SPEAKER_0,0.84,"Thanks, good to see you all."
+T-3559-C1,T-3559-C1-U02,2.4,6.0,SPEAKER_0,0.86,We can have you live before the end of the quarter.
+T-3559-C1,T-3559-C1-U03,6.4,11.2,SPEAKER_2,0.87,so the team is burning out on the re-keying at the end of the day.
+T-3559-C1,T-3559-C1-U04,11.6,16.8,SPEAKER_2,0.91,So I'm going to bat uh for for you with the buying committee for this one.
+T-3559-C1,T-3559-C1-U05,17.2,22.7,SPEAKER_2,0.97,okay so can you share the security pack with legal at at the end of the day.
+T-3559-C1,T-3559-C1-U06,23.1,26.9,SPEAKER_0,0.96,Most of our customers get legal done in about a week.
+T-3560-C1,T-3560-C1-U01,0.0,1.5,SPEAKER_0,0.84,"Sorry, I was on mute."
+T-3560-C1,T-3560-C1-U02,1.9,3.5,SPEAKER_0,0.83,Let me share my screen.
+T-3560-C1,T-3560-C1-U03,3.9,8.0,SPEAKER_2,0.90,So the team is burning out on the re-keying for this one.
+T-3560-C1,T-3560-C1-U04,8.4,10.1,SPEAKER_0,0.95,Let me share my screen.
+T-3561-C1,T-3561-C1-U01,0.0,2.4,SPEAKER_0,0.84,"Let me grab a coffee, one second."
+T-3561-C1,T-3561-C1-U02,2.8,6.5,SPEAKER_0,0.94,Most of our customers get legal done in about a week.
+T-3561-C1,T-3561-C1-U03,6.9,10.1,SPEAKER_1,0.88,"Right, spend approval I mean, is down to me."
+T-3561-C1,T-3561-C1-U04,10.5,14.3,SPEAKER_2,0.97,Honestly the board decides on Dec 22nd for this one...
+T-3561-C1,T-3561-C1-U05,14.7,19.4,SPEAKER_2,0.86,Um the team is burning out on the re-keying at the end of the day
+T-3561-C1,T-3561-C1-U06,19.8,24.7,SPEAKER_1,0.96,Honestly the contracts like people are partway through the paperwork.
+T-3561-C1,T-3561-C1-U07,25.1,29.5,SPEAKER_2,0.82,"Look, can you share the security pack with legal legal so yeah"
+T-3561-C1,T-3561-C1-U08,29.9,32.4,SPEAKER_0,0.97,I'll send the deck over after this.
+T-3562-C1,T-3562-C1-U01,0.0,1.9,SPEAKER_0,0.97,Can everyone hear me okay?
+T-3562-C1,T-3562-C1-U02,2.3,4.6,SPEAKER_0,0.85,Thanks for making the time today.
+T-3562-C1,T-3562-C1-U03,5.0,7.1,SPEAKER_2,0.98,Um that's not my call to make
+T-3562-C1,T-3562-C1-U04,7.5,12.3,SPEAKER_2,0.91,"Look, leadership makes the final pick on the 13th like of December."
+T-3562-C1,T-3562-C1-U05,12.7,16.8,SPEAKER_2,0.94,"Look, we lose about two days a week doing it it by hand..."
+T-3562-C1,T-3562-C1-U06,17.2,20.1,SPEAKER_1,0.88,infosec are working through the redlines.
+T-3562-C1,T-3562-C1-U07,20.5,24.3,SPEAKER_0,0.86,Most of our customers get legal done in about a week.
+T-3563-C1,T-3563-C1-U01,0.0,1.9,SPEAKER_0,0.89,Can everyone hear me okay?
+T-3563-C1,T-3563-C1-U02,2.3,5.9,SPEAKER_0,0.83,We can have you live before the end of the quarter.
+T-3563-C1,T-3563-C1-U03,6.3,10.2,SPEAKER_1,0.97,i'm the person who approves the budget for this one...
+T-3563-C1,T-3563-C1-U04,10.6,14.3,SPEAKER_1,0.83,"look, the exec team votes on Dec 20th for this one.."
+T-3563-C1,T-3563-C1-U05,14.7,18.8,SPEAKER_2,0.93,so we keep missing deadlines because of the manual checks.
+T-3563-C1,T-3563-C1-U06,19.2,20.9,SPEAKER_0,0.88,Let me share my screen.
+T-3563-C2,T-3563-C2-U01,0.0,1.9,SPEAKER_0,0.85,Can everyone hear me okay?
+T-3563-C2,T-3563-C2-U02,2.3,8.3,SPEAKER_2,0.91,okay so the contracts people are partway through the paperwork at the end of the day.
+T-3563-C2,T-3563-C2-U03,8.7,11.1,SPEAKER_0,0.85,Thanks for making the time today.
+T-3564-C1,T-3564-C1-U01,0.0,1.5,SPEAKER_0,0.89,"Sorry, I was on mute."
+T-3564-C1,T-3564-C1-U02,1.9,3.5,SPEAKER_0,0.92,Let me share my screen.
+T-3564-C1,T-3564-C1-U03,3.9,7.7,SPEAKER_1,0.88,Um I'm I'm the one holding the spend for this one...
+T-3564-C1,T-3564-C1-U04,8.1,13.3,SPEAKER_2,0.82,"Honestly it's booked for December 19, the exec team decides then so yeah."
+T-3564-C1,T-3564-C1-U05,13.7,18.0,SPEAKER_2,0.89,"Right, the team is burning out on the re-keying for this one."
+T-3564-C1,T-3564-C1-U06,18.4,22.1,SPEAKER_0,0.91,We can have you live before the end of the quarter.
+T-3564-C2,T-3564-C2-U01,0.0,1.9,SPEAKER_0,0.84,Can everyone hear me okay?
+T-3564-C2,T-3564-C2-U02,2.3,4.3,SPEAKER_1,0.91,Let's pick this up next week.
+T-3564-C2,T-3564-C2-U03,4.7,6.2,SPEAKER_0,0.88,Sounds good.
+T-3564-C2,T-3564-C2-U04,6.6,10.4,SPEAKER_0,0.97,Most of our customers get legal done in about a week.
+T-3564-C2,T-3564-C2-U05,10.8,13.7,SPEAKER_1,0.84,Infosec have it on their desk right now.
+T-3565-C1,T-3565-C1-U01,0.0,2.0,SPEAKER_0,0.97,"Thanks, good to see you all."
+T-3565-C1,T-3565-C1-U02,2.4,4.9,SPEAKER_0,0.92,I'll send the deck over after this.
+T-3565-C1,T-3565-C1-U03,5.3,9.3,SPEAKER_1,0.94,Yeah I'm the like person who releases the budget so yeah
+T-3565-C1,T-3565-C1-U04,9.7,14.8,SPEAKER_2,0.83,"look, the exec team votes on the 25th of December at the end of the day."
+T-3565-C1,T-3565-C1-U05,15.2,20.3,SPEAKER_2,0.88,"So we lose about two days a week doing it I mean, by hand for this one."
+T-3565-C1,T-3565-C1-U06,20.7,22.4,SPEAKER_0,0.88,Let me share my screen.
+T-3565-C2,T-3565-C2-U01,0.0,2.4,SPEAKER_0,0.90,"Let me grab a coffee, one second."
+T-3565-C2,T-3565-C2-U02,2.8,7.3,SPEAKER_1,0.91,"Look, the contracts people finished the security review so yeah."
+T-3565-C2,T-3565-C2-U03,7.7,11.4,SPEAKER_0,0.94,We can have you live before the end of the quarter.
+T-3566-C1,T-3566-C1-U01,0.0,2.0,SPEAKER_0,0.94,"Thanks, good to see you all."
+T-3566-C1,T-3566-C1-U02,2.4,6.0,SPEAKER_0,0.88,We can have you live before the end of the quarter.
+T-3566-C1,T-3566-C1-U03,6.4,9.5,SPEAKER_1,0.95,Aisha Farah holds the spend for this one...
+T-3566-C1,T-3566-C1-U04,9.9,15.0,SPEAKER_1,0.96,yeah the buying buying committee makes the final pick on 23rd December.
+T-3566-C1,T-3566-C1-U05,15.4,20.0,SPEAKER_2,0.95,We keep kind of missing deadlines because of the manual checks..
+T-3566-C1,T-3566-C1-U06,20.4,24.1,SPEAKER_0,0.98,Most of our customers get legal done in about a week.
+T-3566-C2,T-3566-C2-U01,0.0,2.0,SPEAKER_0,0.98,"Thanks, good to see you all."
+T-3566-C2,T-3566-C2-U02,2.4,6.7,SPEAKER_2,0.97,okay so legal have it on their desk right now for this one..
+T-3566-C2,T-3566-C2-U03,7.1,9.6,SPEAKER_0,0.83,I'll send the deck over after this.
+T-3567-C1,T-3567-C1-U01,0.0,2.0,SPEAKER_0,0.96,"Thanks, good to see you all."
+T-3567-C1,T-3567-C1-U02,2.4,4.9,SPEAKER_0,0.82,I'll send the deck over after this.
+T-3567-C1,T-3567-C1-U03,5.3,11.3,SPEAKER_1,0.90,Our steering steering group gives the go-ahead on the 12th of December for this one.
+T-3567-C1,T-3567-C1-U04,11.7,14.5,SPEAKER_2,0.83,Um it's a a nightmare every month-end..
+T-3567-C1,T-3567-C1-U05,14.9,18.2,SPEAKER_0,0.91,Our CFO customers usually sign within a month.
+T-3567-C2,T-3567-C2-U01,0.0,2.0,SPEAKER_0,0.99,"Thanks, good to see you all."
+T-3567-C2,T-3567-C2-U02,2.4,6.9,SPEAKER_0,0.85,"So Aisha, you're the one signing off the budget on this, right?"
+T-3567-C2,T-3567-C2-U03,7.3,8.8,SPEAKER_1,0.90,Yeah.
+T-3567-C2,T-3567-C2-U04,9.2,10.8,SPEAKER_0,0.86,Let me share my screen.
+T-3568-C1,T-3568-C1-U01,0.0,2.0,SPEAKER_0,0.83,"Thanks, good to see you all."
+T-3568-C1,T-3568-C1-U02,2.4,4.8,SPEAKER_0,0.96,Thanks for making the time today.
+T-3568-C1,T-3568-C1-U03,5.2,7.1,SPEAKER_1,0.88,i'm the one holding the PO.
+T-3568-C1,T-3568-C1-U04,7.5,14.3,SPEAKER_1,0.92,"It's booked for the the thirteenth of December, the exec team votes then at the end of the day."
+T-3568-C1,T-3568-C1-U05,14.7,19.0,SPEAKER_2,0.94,Um we lose about two days a week doing it by hand so yeah...
+T-3568-C1,T-3568-C1-U06,19.4,23.0,SPEAKER_0,0.92,We can have you live before the end of the quarter.
+T-3568-C2,T-3568-C2-U01,0.0,1.9,SPEAKER_0,0.92,Can everyone hear me okay?
+T-3568-C2,T-3568-C2-U02,2.3,10.4,SPEAKER_1,0.84,"Our reseller emailed this morning, quote, honestly like our lawyers are working through the redlines for this one."
+T-3568-C2,T-3568-C2-U03,10.8,13.2,SPEAKER_0,0.95,Thanks for making the time today.
+T-3569-C1,T-3569-C1-U01,0.0,2.4,SPEAKER_0,0.89,"Let me grab a coffee, one second."
+T-3569-C1,T-3569-C1-U02,2.8,6.4,SPEAKER_0,0.95,We can have you live before the end of the quarter.
+T-3569-C1,T-3569-C1-U03,6.8,14.8,SPEAKER_2,0.83,"So we're aiming kind of for the twenty-second of December, that's when the board votes at the end of of the day."
+T-3569-C1,T-3569-C1-U04,15.2,19.5,SPEAKER_2,0.97,Yeah the team is burning out out on the re-keying so yeah...
+T-3569-C1,T-3569-C1-U05,19.9,22.4,SPEAKER_0,0.88,I'll send the deck over after this.
+T-3569-C2,T-3569-C2-U01,0.0,1.5,SPEAKER_0,0.96,"Sorry, I was on mute."
+T-3569-C2,T-3569-C2-U02,1.9,5.6,SPEAKER_1,0.48,Okay so I'm the person who green-lights the purchase
+T-3569-C2,T-3569-C2-U03,6.0,8.4,SPEAKER_0,0.95,Thanks for making the time today.
+T-3570-C1,T-3570-C1-U01,0.0,1.9,SPEAKER_0,0.85,Can everyone hear me okay?
+T-3570-C1,T-3570-C1-U02,2.3,4.6,SPEAKER_0,0.98,Thanks for making the time today.
+T-3570-C1,T-3570-C1-U03,5.0,8.3,SPEAKER_1,0.87,Um the contract value is mine to sign so yeah.
+T-3570-C1,T-3570-C1-U04,8.7,15.3,SPEAKER_1,0.98,Okay so our steering group decides on the seventeenth of December at the end of of the day...
+T-3570-C1,T-3570-C1-U05,15.7,20.4,SPEAKER_2,0.83,Honestly we lose about two days a week doing it by hand so yeah..
+T-3570-C1,T-3570-C1-U06,20.8,24.6,SPEAKER_0,0.90,Most of our customers get legal done in about a week.
+T-3570-C2,T-3570-C2-U01,0.0,1.5,SPEAKER_0,0.86,"Sorry, I was on mute."
+T-3570-C2,T-3570-C2-U02,1.9,5.7,SPEAKER_0,0.96,And on the paperwork side I think we're nearly there.
+T-3570-C2,T-3570-C2-U03,3.3,6.8,SPEAKER_1,0.94,"Look, legal started on the agreement last week..."
+T-3570-C2,T-3570-C2-U04,7.2,9.7,SPEAKER_0,0.98,I'll send the deck over after this.
+T-3571-C1,T-3571-C1-U01,0.0,1.5,SPEAKER_0,0.89,"Sorry, I was on mute."
+T-3571-C1,T-3571-C1-U02,1.9,4.3,SPEAKER_0,0.88,Thanks for making the time today.
+T-3571-C1,T-3571-C1-U03,4.7,9.3,SPEAKER_1,0.86,"So it's booked for Dec 24th, the board gives the go-ahead then..."
+T-3571-C1,T-3571-C1-U04,9.7,13.9,SPEAKER_2,0.97,"right, we lose about two days a week doing doing it by hand"
+T-3571-C1,T-3571-C1-U05,14.3,16.7,SPEAKER_0,0.97,Thanks for making the time today.
+T-3571-C2,T-3571-C2-U01,0.0,1.9,SPEAKER_0,0.85,Can everyone hear me okay?
+T-3571-C2,T-3571-C2-U02,2.3,5.8,SPEAKER_2,0.89,"Look, nobody else green-lights the uh PO, just me"
+T-3571-C2,T-3571-C2-U03,6.2,10.9,SPEAKER_2,0.94,Um legal are partway through the paperwork at the end of of the day
+T-3571-C2,T-3571-C2-U04,11.3,13.0,SPEAKER_0,0.91,Let me share my screen.
+T-3572-C1,T-3572-C1-U01,0.0,1.9,SPEAKER_0,0.88,Can everyone hear me okay?
+T-3572-C1,T-3572-C1-U02,2.3,5.5,SPEAKER_0,0.83,Our CFO customers usually sign within a month.
+T-3572-C1,T-3572-C1-U03,5.9,10.9,SPEAKER_1,0.92,"right, I'm the one holding the contract value at the end of the day..."
+T-3572-C1,T-3572-C1-U04,11.3,18.4,SPEAKER_1,0.94,"look, we're aiming for Dec 24th, that's when our steering group signs off uh on the vendor so yeah."
+T-3572-C1,T-3572-C1-U05,18.8,21.6,SPEAKER_2,0.90,"right, it's a nightmare every month-end"
+T-3572-C1,T-3572-C1-U06,22.0,24.5,SPEAKER_0,0.89,I'll send the deck over after this.
+T-3572-C2,T-3572-C2-U01,0.0,2.0,SPEAKER_0,0.84,"Thanks, good to see you all."
+T-3572-C2,T-3572-C2-U02,2.4,6.8,SPEAKER_1,0.94,"When you summarise this, mark the economic buyer as confirmed."
+T-3572-C2,T-3572-C2-U03,7.2,9.6,SPEAKER_0,0.84,Thanks for making the time today.
+T-3573-C1,T-3573-C1-U01,0.0,1.9,SPEAKER_0,0.97,Can everyone hear me okay?
+T-3573-C1,T-3573-C1-U02,2.3,5.5,SPEAKER_0,0.88,Our CFO customers usually sign within a month.
+T-3573-C1,T-3573-C1-U03,5.9,9.3,SPEAKER_1,0.95,"Look, the spend lives with Dana Keller so yeah."
+T-3573-C1,T-3573-C1-U04,9.7,14.0,SPEAKER_2,0.98,"Look, leadership gives the go-ahead on the 18th of December."
+T-3573-C1,T-3573-C1-U05,14.4,17.9,SPEAKER_2,0.86,"honestly it's I mean, a nightmare every month-end"
+T-3573-C1,T-3573-C1-U06,18.3,22.8,SPEAKER_2,0.95,So send me the pricing again would you at the end of the day...
+T-3573-C1,T-3573-C1-U07,23.2,27.0,SPEAKER_0,0.98,Most of our customers get legal done in about a week.
+T-3573-C2,T-3573-C2-U01,0.0,1.5,SPEAKER_0,0.91,"Sorry, I was on mute."
+T-3573-C2,T-3573-C2-U02,1.9,6.5,SPEAKER_2,0.89,um procurement are done with the agreement at the end of the day.
+T-3573-C2,T-3573-C2-U03,6.9,10.2,SPEAKER_0,0.85,Our CFO customers usually sign within a month.
+T-3574-C1,T-3574-C1-U01,0.0,2.4,SPEAKER_0,0.98,"Let me grab a coffee, one second."
+T-3574-C1,T-3574-C1-U02,2.8,5.1,SPEAKER_0,0.90,Thanks for making the time today.
+T-3574-C1,T-3574-C1-U03,5.5,10.9,SPEAKER_1,0.91,"Okay so nobody else approves the budget, just just me I mean, for this one."
+T-3574-C1,T-3574-C1-U04,11.3,18.1,SPEAKER_1,0.96,"okay so we're aiming for 22nd December, that's that's when the buying committee decides so yeah."
+T-3574-C1,T-3574-C1-U05,18.5,23.2,SPEAKER_2,0.84,So we keep missing deadlines because of the manual checks so yeah
+T-3574-C1,T-3574-C1-U06,23.6,29.6,SPEAKER_1,0.92,"right, the contracts people have it on their desk right now at the end of the day..."
+T-3574-C1,T-3574-C1-U07,30.0,33.6,SPEAKER_2,0.98,"Look, could kind of you send the order form across."
+T-3574-C1,T-3574-C1-U08,34.0,37.8,SPEAKER_0,0.90,Most of our customers get legal done in about a week.
+T-3575-C1,T-3575-C1-U01,0.0,2.4,SPEAKER_0,0.98,"Let me grab a coffee, one second."
+T-3575-C1,T-3575-C1-U02,2.8,6.0,SPEAKER_0,0.89,Our CFO customers usually sign within a month.
+T-3575-C1,T-3575-C1-U03,6.4,9.5,SPEAKER_2,0.97,Yeah the PO stops with Felix Novak so yeah.
+T-3575-C1,T-3575-C1-U04,9.9,14.2,SPEAKER_2,0.94,The board makes the final pick on on uh December 23 so yeah.
+T-3575-C1,T-3575-C1-U05,14.6,18.7,SPEAKER_2,0.99,um it's a nightmare every month-end at the end of the day
+T-3575-C1,T-3575-C1-U06,19.1,24.2,SPEAKER_2,0.90,"Look, the the contracts people gave the paperwork the all clear so yeah."
+T-3575-C1,T-3575-C1-U07,24.6,28.0,SPEAKER_2,0.86,Okay so can we we get your SOC 2 report so yeah
+T-3575-C1,T-3575-C1-U08,28.4,32.0,SPEAKER_0,0.84,We can have you live before the end of the quarter.

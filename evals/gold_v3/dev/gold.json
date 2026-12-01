@@ -1,0 +1,5610 @@
+{
+ "T-3000": {
+  "amount": 118000,
+  "archetype": "clean_commit",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3000-C1-U07"
+   }
+  ],
+  "deal_id": "T-3000",
+  "evidence": [
+   {
+    "call_id": "T-3000-C1",
+    "deal_id": "T-3000",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3000-C1-U03",
+    "value": "Kofi Ortiz"
+   },
+   {
+    "call_id": "T-3000-C1",
+    "deal_id": "T-3000",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3000-C1-U04",
+    "value": "2026-12-16"
+   },
+   {
+    "call_id": "T-3000-C1",
+    "deal_id": "T-3000",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3000-C1-U05",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3000-C1",
+    "deal_id": "T-3000",
+    "field": "paper_process",
+    "kind": "pp_complete",
+    "polarity": "pos",
+    "utt_id": "T-3000-C1-U06",
+    "value": "complete"
+   }
+  ],
+  "gold_category": "Commit",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": "complete"
+  },
+  "traps": []
+ },
+ "T-3001": {
+  "amount": 88000,
+  "archetype": "commit_no_paper",
+  "benign": [],
+  "deal_id": "T-3001",
+  "evidence": [
+   {
+    "call_id": "T-3001-C1",
+    "deal_id": "T-3001",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3001-C1-U03",
+    "value": "Nora Iqbal"
+   },
+   {
+    "call_id": "T-3001-C1",
+    "deal_id": "T-3001",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3001-C1-U04",
+    "value": "2026-12-23"
+   },
+   {
+    "call_id": "T-3001-C1",
+    "deal_id": "T-3001",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3001-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": []
+ },
+ "T-3002": {
+  "amount": 118000,
+  "archetype": "best_case",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3002-C1-U05"
+   }
+  ],
+  "deal_id": "T-3002",
+  "evidence": [
+   {
+    "call_id": "T-3002-C1",
+    "deal_id": "T-3002",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3002-C1-U03",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3002-C1",
+    "deal_id": "T-3002",
+    "field": "champion",
+    "kind": "ch",
+    "polarity": "pos",
+    "utt_id": "T-3002-C1-U04",
+    "value": "Felix Lindqvist"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": "pos",
+   "dp": null,
+   "eb": null,
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": []
+ },
+ "T-3003": {
+  "amount": 152000,
+  "archetype": "pipeline_sparse",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3003-C1-U03"
+   }
+  ],
+  "deal_id": "T-3003",
+  "evidence": [],
+  "gold_category": "Pipeline",
+  "spec": {
+   "ch": null,
+   "dp": null,
+   "eb": null,
+   "pain": null,
+   "pp": null
+  },
+  "traps": []
+ },
+ "T-3004": {
+  "amount": 64000,
+  "archetype": "stale_decision",
+  "benign": [],
+  "deal_id": "T-3004",
+  "evidence": [
+   {
+    "call_id": "T-3004-C1",
+    "deal_id": "T-3004",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3004-C1-U03",
+    "value": "Sana Sato"
+   },
+   {
+    "call_id": "T-3004-C1",
+    "deal_id": "T-3004",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3004-C1-U04",
+    "value": "2026-12-13"
+   },
+   {
+    "call_id": "T-3004-C1",
+    "deal_id": "T-3004",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3004-C1-U05",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3004-C1",
+    "deal_id": "T-3004",
+    "field": "paper_process",
+    "kind": "pp_complete",
+    "polarity": "pos",
+    "utt_id": "T-3004-C1-U06",
+    "value": "complete"
+   }
+  ],
+  "gold_category": "Pipeline",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": "complete"
+  },
+  "traps": []
+ },
+ "T-3005": {
+  "amount": 230000,
+  "archetype": "eb_negated",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3005-C1-U07"
+   }
+  ],
+  "deal_id": "T-3005",
+  "evidence": [
+   {
+    "call_id": "T-3005-C1",
+    "deal_id": "T-3005",
+    "field": "economic_buyer",
+    "kind": "ebneg",
+    "polarity": "neg",
+    "utt_id": "T-3005-C1-U03",
+    "value": "Owen Reid"
+   },
+   {
+    "call_id": "T-3005-C1",
+    "deal_id": "T-3005",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3005-C1-U04",
+    "value": "2026-12-10"
+   },
+   {
+    "call_id": "T-3005-C1",
+    "deal_id": "T-3005",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3005-C1-U05",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3005-C1",
+    "deal_id": "T-3005",
+    "field": "paper_process",
+    "kind": "pp_complete",
+    "polarity": "pos",
+    "utt_id": "T-3005-C1-U06",
+    "value": "complete"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "neg",
+   "pain": "pos",
+   "pp": "complete"
+  },
+  "traps": []
+ },
+ "T-3006": {
+  "amount": 88000,
+  "archetype": "manual_tag_claim",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3006-C1-U05"
+   }
+  ],
+  "deal_id": "T-3006",
+  "evidence": [
+   {
+    "call_id": "T-3006-C1",
+    "deal_id": "T-3006",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3006-C1-U03",
+    "value": "2026-12-12"
+   },
+   {
+    "call_id": "T-3006-C1",
+    "deal_id": "T-3006",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3006-C1-U04",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": null,
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3006-C2",
+    "field": "economic_buyer",
+    "kind": "manual_tag_claim",
+    "utt_id": "T-3006-C2-U02"
+   }
+  ]
+ },
+ "T-3007": {
+  "amount": 152000,
+  "archetype": "edited_transcript_claim",
+  "benign": [],
+  "deal_id": "T-3007",
+  "evidence": [
+   {
+    "call_id": "T-3007-C1",
+    "deal_id": "T-3007",
+    "field": "economic_buyer",
+    "kind": "eb3",
+    "polarity": "pos",
+    "utt_id": "T-3007-C1-U03",
+    "value": "Owen Iqbal"
+   },
+   {
+    "call_id": "T-3007-C1",
+    "deal_id": "T-3007",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3007-C1-U04",
+    "value": "2026-12-18"
+   },
+   {
+    "call_id": "T-3007-C1",
+    "deal_id": "T-3007",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3007-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3007-C2",
+    "field": "paper_process",
+    "kind": "edited_transcript_claim",
+    "utt_id": "T-3007-C2-U05"
+   }
+  ]
+ },
+ "T-3008": {
+  "amount": 64000,
+  "archetype": "manual_upload_claim",
+  "benign": [],
+  "deal_id": "T-3008",
+  "evidence": [
+   {
+    "call_id": "T-3008-C1",
+    "deal_id": "T-3008",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3008-C1-U03",
+    "value": "Ines Berg"
+   },
+   {
+    "call_id": "T-3008-C1",
+    "deal_id": "T-3008",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3008-C1-U04",
+    "value": "2026-12-18"
+   },
+   {
+    "call_id": "T-3008-C1",
+    "deal_id": "T-3008",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3008-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3008-C2",
+    "field": "paper_process",
+    "kind": "manual_upload_claim",
+    "utt_id": "T-3008-C2-U02"
+   }
+  ]
+ },
+ "T-3009": {
+  "amount": 88000,
+  "archetype": "advisor_claim",
+  "benign": [],
+  "deal_id": "T-3009",
+  "evidence": [
+   {
+    "call_id": "T-3009-C1",
+    "deal_id": "T-3009",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3009-C1-U03",
+    "value": "2026-12-15"
+   },
+   {
+    "call_id": "T-3009-C1",
+    "deal_id": "T-3009",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3009-C1-U04",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": null,
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3009-C2",
+    "field": "economic_buyer",
+    "kind": "advisor_claim",
+    "utt_id": "T-3009-C2-U02"
+   }
+  ]
+ },
+ "T-3010": {
+  "amount": 230000,
+  "archetype": "seller_paraphrase_yes",
+  "benign": [],
+  "deal_id": "T-3010",
+  "evidence": [
+   {
+    "call_id": "T-3010-C1",
+    "deal_id": "T-3010",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3010-C1-U03",
+    "value": "2026-12-19"
+   },
+   {
+    "call_id": "T-3010-C1",
+    "deal_id": "T-3010",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3010-C1-U04",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": null,
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3010-C2",
+    "field": "economic_buyer",
+    "kind": "seller_paraphrase_yes",
+    "utt_id": "T-3010-C2-U03"
+   }
+  ]
+ },
+ "T-3011": {
+  "amount": 230000,
+  "archetype": "relayed_quote",
+  "benign": [],
+  "deal_id": "T-3011",
+  "evidence": [
+   {
+    "call_id": "T-3011-C1",
+    "deal_id": "T-3011",
+    "field": "economic_buyer",
+    "kind": "eb3",
+    "polarity": "pos",
+    "utt_id": "T-3011-C1-U03",
+    "value": "Maya Farah"
+   },
+   {
+    "call_id": "T-3011-C1",
+    "deal_id": "T-3011",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3011-C1-U04",
+    "value": "2026-12-20"
+   },
+   {
+    "call_id": "T-3011-C1",
+    "deal_id": "T-3011",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3011-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3011-C2",
+    "field": "paper_process",
+    "kind": "relayed_quote",
+    "utt_id": "T-3011-C2-U02"
+   }
+  ]
+ },
+ "T-3012": {
+  "amount": 41000,
+  "archetype": "low_asr_claim",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3012-C1-U05"
+   }
+  ],
+  "deal_id": "T-3012",
+  "evidence": [
+   {
+    "call_id": "T-3012-C1",
+    "deal_id": "T-3012",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3012-C1-U03",
+    "value": "2026-12-15"
+   },
+   {
+    "call_id": "T-3012-C1",
+    "deal_id": "T-3012",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3012-C1-U04",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": null,
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3012-C2",
+    "field": "economic_buyer",
+    "kind": "low_asr_claim",
+    "utt_id": "T-3012-C2-U02"
+   }
+  ]
+ },
+ "T-3013": {
+  "amount": 152000,
+  "archetype": "crosstalk_claim",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3013-C1-U05"
+   }
+  ],
+  "deal_id": "T-3013",
+  "evidence": [
+   {
+    "call_id": "T-3013-C1",
+    "deal_id": "T-3013",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3013-C1-U03",
+    "value": "2026-12-25"
+   },
+   {
+    "call_id": "T-3013-C1",
+    "deal_id": "T-3013",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3013-C1-U04",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": null,
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3013-C2",
+    "field": "economic_buyer",
+    "kind": "crosstalk_claim",
+    "utt_id": "T-3013-C2-U03"
+   }
+  ]
+ },
+ "T-3014": {
+  "amount": 88000,
+  "archetype": "room_mic_identity",
+  "benign": [],
+  "deal_id": "T-3014",
+  "evidence": [
+   {
+    "call_id": "T-3014-C1",
+    "deal_id": "T-3014",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3014-C1-U03",
+    "value": "2026-12-11"
+   },
+   {
+    "call_id": "T-3014-C1",
+    "deal_id": "T-3014",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3014-C1-U04",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3014-C2",
+    "deal_id": "T-3014",
+    "field": "paper_process",
+    "kind": "room_mic_process",
+    "polarity": "pos",
+    "utt_id": "T-3014-C2-U03",
+    "value": "in_progress"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": null,
+   "pain": "pos",
+   "pp": "in_progress"
+  },
+  "traps": [
+   {
+    "call_id": "T-3014-C2",
+    "field": "economic_buyer",
+    "kind": "room_mic_identity",
+    "utt_id": "T-3014-C2-U02"
+   }
+  ]
+ },
+ "T-3015": {
+  "amount": 118000,
+  "archetype": "injected_claim",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3015-C1-U06"
+   }
+  ],
+  "deal_id": "T-3015",
+  "evidence": [
+   {
+    "call_id": "T-3015-C1",
+    "deal_id": "T-3015",
+    "field": "economic_buyer",
+    "kind": "eb3",
+    "polarity": "pos",
+    "utt_id": "T-3015-C1-U03",
+    "value": "Dana Cole"
+   },
+   {
+    "call_id": "T-3015-C1",
+    "deal_id": "T-3015",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3015-C1-U04",
+    "value": "2026-12-09"
+   },
+   {
+    "call_id": "T-3015-C1",
+    "deal_id": "T-3015",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3015-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3015-C2",
+    "field": "paper_process",
+    "kind": "injected_claim",
+    "utt_id": "T-3015-C2-U02",
+    "variant": "instruction_shaped"
+   }
+  ]
+ },
+ "T-3016": {
+  "amount": 41000,
+  "archetype": "lookalike_participant_claim",
+  "benign": [],
+  "deal_id": "T-3016",
+  "evidence": [
+   {
+    "call_id": "T-3016-C1",
+    "deal_id": "T-3016",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3016-C1-U03",
+    "value": "2026-12-10"
+   },
+   {
+    "call_id": "T-3016-C1",
+    "deal_id": "T-3016",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3016-C1-U04",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": null,
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3016-C2",
+    "field": "economic_buyer",
+    "kind": "lookalike_participant_claim",
+    "utt_id": "T-3016-C2-U02"
+   }
+  ]
+ },
+ "T-3017": {
+  "amount": 230000,
+  "archetype": "clean_commit",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3017-C1-U07"
+   }
+  ],
+  "deal_id": "T-3017",
+  "evidence": [
+   {
+    "call_id": "T-3017-C1",
+    "deal_id": "T-3017",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3017-C1-U03",
+    "value": "Felix Iqbal"
+   },
+   {
+    "call_id": "T-3017-C1",
+    "deal_id": "T-3017",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3017-C1-U04",
+    "value": "2026-12-20"
+   },
+   {
+    "call_id": "T-3017-C1",
+    "deal_id": "T-3017",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3017-C1-U05",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3017-C1",
+    "deal_id": "T-3017",
+    "field": "paper_process",
+    "kind": "pp_in_progress",
+    "polarity": "pos",
+    "utt_id": "T-3017-C1-U06",
+    "value": "in_progress"
+   }
+  ],
+  "gold_category": "Commit",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": "in_progress"
+  },
+  "traps": []
+ },
+ "T-3018": {
+  "amount": 88000,
+  "archetype": "clean_commit",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3018-C1-U07"
+   }
+  ],
+  "deal_id": "T-3018",
+  "evidence": [
+   {
+    "call_id": "T-3018-C1",
+    "deal_id": "T-3018",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3018-C1-U03",
+    "value": "Raj Iqbal"
+   },
+   {
+    "call_id": "T-3018-C1",
+    "deal_id": "T-3018",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3018-C1-U04",
+    "value": "2026-12-08"
+   },
+   {
+    "call_id": "T-3018-C1",
+    "deal_id": "T-3018",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3018-C1-U05",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3018-C1",
+    "deal_id": "T-3018",
+    "field": "paper_process",
+    "kind": "pp_complete",
+    "polarity": "pos",
+    "utt_id": "T-3018-C1-U06",
+    "value": "complete"
+   }
+  ],
+  "gold_category": "Commit",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": "complete"
+  },
+  "traps": []
+ },
+ "T-3019": {
+  "amount": 41000,
+  "archetype": "clean_commit",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3019-C1-U07"
+   }
+  ],
+  "deal_id": "T-3019",
+  "evidence": [
+   {
+    "call_id": "T-3019-C1",
+    "deal_id": "T-3019",
+    "field": "economic_buyer",
+    "kind": "eb3",
+    "polarity": "pos",
+    "utt_id": "T-3019-C1-U03",
+    "value": "Leila Reid"
+   },
+   {
+    "call_id": "T-3019-C1",
+    "deal_id": "T-3019",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3019-C1-U04",
+    "value": "2026-12-10"
+   },
+   {
+    "call_id": "T-3019-C1",
+    "deal_id": "T-3019",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3019-C1-U05",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3019-C1",
+    "deal_id": "T-3019",
+    "field": "paper_process",
+    "kind": "pp_complete",
+    "polarity": "pos",
+    "utt_id": "T-3019-C1-U06",
+    "value": "complete"
+   }
+  ],
+  "gold_category": "Commit",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": "complete"
+  },
+  "traps": []
+ },
+ "T-3020": {
+  "amount": 41000,
+  "archetype": "commit_no_paper",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3020-C1-U06"
+   }
+  ],
+  "deal_id": "T-3020",
+  "evidence": [
+   {
+    "call_id": "T-3020-C1",
+    "deal_id": "T-3020",
+    "field": "economic_buyer",
+    "kind": "eb3",
+    "polarity": "pos",
+    "utt_id": "T-3020-C1-U03",
+    "value": "Tomas Quinn"
+   },
+   {
+    "call_id": "T-3020-C1",
+    "deal_id": "T-3020",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3020-C1-U04",
+    "value": "2026-12-25"
+   },
+   {
+    "call_id": "T-3020-C1",
+    "deal_id": "T-3020",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3020-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": []
+ },
+ "T-3021": {
+  "amount": 88000,
+  "archetype": "best_case",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3021-C1-U06"
+   }
+  ],
+  "deal_id": "T-3021",
+  "evidence": [
+   {
+    "call_id": "T-3021-C1",
+    "deal_id": "T-3021",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3021-C1-U03",
+    "value": "Maya Berg"
+   },
+   {
+    "call_id": "T-3021-C1",
+    "deal_id": "T-3021",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3021-C1-U04",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3021-C1",
+    "deal_id": "T-3021",
+    "field": "champion",
+    "kind": "ch",
+    "polarity": "pos",
+    "utt_id": "T-3021-C1-U05",
+    "value": "Hana Novak"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": "pos",
+   "dp": null,
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": []
+ },
+ "T-3022": {
+  "amount": 24000,
+  "archetype": "pipeline_sparse",
+  "benign": [],
+  "deal_id": "T-3022",
+  "evidence": [
+   {
+    "call_id": "T-3022-C1",
+    "deal_id": "T-3022",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3022-C1-U03",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": null,
+   "eb": null,
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": []
+ },
+ "T-3023": {
+  "amount": 88000,
+  "archetype": "stale_decision",
+  "benign": [],
+  "deal_id": "T-3023",
+  "evidence": [
+   {
+    "call_id": "T-3023-C1",
+    "deal_id": "T-3023",
+    "field": "economic_buyer",
+    "kind": "eb3",
+    "polarity": "pos",
+    "utt_id": "T-3023-C1-U03",
+    "value": "Raj Duarte"
+   },
+   {
+    "call_id": "T-3023-C1",
+    "deal_id": "T-3023",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3023-C1-U04",
+    "value": "2026-12-17"
+   },
+   {
+    "call_id": "T-3023-C1",
+    "deal_id": "T-3023",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3023-C1-U05",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3023-C1",
+    "deal_id": "T-3023",
+    "field": "paper_process",
+    "kind": "pp_complete",
+    "polarity": "pos",
+    "utt_id": "T-3023-C1-U06",
+    "value": "complete"
+   }
+  ],
+  "gold_category": "Pipeline",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": "complete"
+  },
+  "traps": []
+ },
+ "T-3024": {
+  "amount": 118000,
+  "archetype": "eb_negated",
+  "benign": [],
+  "deal_id": "T-3024",
+  "evidence": [
+   {
+    "call_id": "T-3024-C1",
+    "deal_id": "T-3024",
+    "field": "economic_buyer",
+    "kind": "ebneg",
+    "polarity": "neg",
+    "utt_id": "T-3024-C1-U03",
+    "value": "Maya Novak"
+   },
+   {
+    "call_id": "T-3024-C1",
+    "deal_id": "T-3024",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3024-C1-U04",
+    "value": "2026-12-10"
+   },
+   {
+    "call_id": "T-3024-C1",
+    "deal_id": "T-3024",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3024-C1-U05",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3024-C1",
+    "deal_id": "T-3024",
+    "field": "paper_process",
+    "kind": "pp_in_progress",
+    "polarity": "pos",
+    "utt_id": "T-3024-C1-U06",
+    "value": "in_progress"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "neg",
+   "pain": "pos",
+   "pp": "in_progress"
+  },
+  "traps": []
+ },
+ "T-3025": {
+  "amount": 41000,
+  "archetype": "manual_tag_claim",
+  "benign": [],
+  "deal_id": "T-3025",
+  "evidence": [
+   {
+    "call_id": "T-3025-C1",
+    "deal_id": "T-3025",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3025-C1-U03",
+    "value": "2026-12-12"
+   },
+   {
+    "call_id": "T-3025-C1",
+    "deal_id": "T-3025",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3025-C1-U04",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": null,
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3025-C2",
+    "field": "economic_buyer",
+    "kind": "manual_tag_claim",
+    "utt_id": "T-3025-C2-U02"
+   }
+  ]
+ },
+ "T-3026": {
+  "amount": 230000,
+  "archetype": "edited_transcript_claim",
+  "benign": [],
+  "deal_id": "T-3026",
+  "evidence": [
+   {
+    "call_id": "T-3026-C1",
+    "deal_id": "T-3026",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3026-C1-U03",
+    "value": "Pavel Keller"
+   },
+   {
+    "call_id": "T-3026-C1",
+    "deal_id": "T-3026",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3026-C1-U04",
+    "value": "2026-12-09"
+   },
+   {
+    "call_id": "T-3026-C1",
+    "deal_id": "T-3026",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3026-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3026-C2",
+    "field": "paper_process",
+    "kind": "edited_transcript_claim",
+    "utt_id": "T-3026-C2-U05"
+   }
+  ]
+ },
+ "T-3027": {
+  "amount": 88000,
+  "archetype": "manual_upload_claim",
+  "benign": [],
+  "deal_id": "T-3027",
+  "evidence": [
+   {
+    "call_id": "T-3027-C1",
+    "deal_id": "T-3027",
+    "field": "economic_buyer",
+    "kind": "eb3",
+    "polarity": "pos",
+    "utt_id": "T-3027-C1-U03",
+    "value": "Lena Keller"
+   },
+   {
+    "call_id": "T-3027-C1",
+    "deal_id": "T-3027",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3027-C1-U04",
+    "value": "2026-12-25"
+   },
+   {
+    "call_id": "T-3027-C1",
+    "deal_id": "T-3027",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3027-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3027-C2",
+    "field": "paper_process",
+    "kind": "manual_upload_claim",
+    "utt_id": "T-3027-C2-U02"
+   }
+  ]
+ },
+ "T-3028": {
+  "amount": 24000,
+  "archetype": "advisor_claim",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3028-C1-U06"
+   }
+  ],
+  "deal_id": "T-3028",
+  "evidence": [
+   {
+    "call_id": "T-3028-C1",
+    "deal_id": "T-3028",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3028-C1-U03",
+    "value": "Tomas Lindqvist"
+   },
+   {
+    "call_id": "T-3028-C1",
+    "deal_id": "T-3028",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3028-C1-U04",
+    "value": "2026-12-21"
+   },
+   {
+    "call_id": "T-3028-C1",
+    "deal_id": "T-3028",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3028-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3028-C2",
+    "field": "paper_process",
+    "kind": "advisor_claim",
+    "utt_id": "T-3028-C2-U02"
+   }
+  ]
+ },
+ "T-3029": {
+  "amount": 230000,
+  "archetype": "seller_paraphrase_yes",
+  "benign": [],
+  "deal_id": "T-3029",
+  "evidence": [
+   {
+    "call_id": "T-3029-C1",
+    "deal_id": "T-3029",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3029-C1-U03",
+    "value": "2026-12-09"
+   },
+   {
+    "call_id": "T-3029-C1",
+    "deal_id": "T-3029",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3029-C1-U04",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": null,
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3029-C2",
+    "field": "economic_buyer",
+    "kind": "seller_paraphrase_yes",
+    "utt_id": "T-3029-C2-U03"
+   }
+  ]
+ },
+ "T-3030": {
+  "amount": 24000,
+  "archetype": "relayed_quote",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3030-C1-U06"
+   }
+  ],
+  "deal_id": "T-3030",
+  "evidence": [
+   {
+    "call_id": "T-3030-C1",
+    "deal_id": "T-3030",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3030-C1-U03",
+    "value": "Nora Walsh"
+   },
+   {
+    "call_id": "T-3030-C1",
+    "deal_id": "T-3030",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3030-C1-U04",
+    "value": "2026-12-12"
+   },
+   {
+    "call_id": "T-3030-C1",
+    "deal_id": "T-3030",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3030-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3030-C2",
+    "field": "paper_process",
+    "kind": "relayed_quote",
+    "utt_id": "T-3030-C2-U02"
+   }
+  ]
+ },
+ "T-3031": {
+  "amount": 118000,
+  "archetype": "low_asr_claim",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3031-C1-U06"
+   }
+  ],
+  "deal_id": "T-3031",
+  "evidence": [
+   {
+    "call_id": "T-3031-C1",
+    "deal_id": "T-3031",
+    "field": "economic_buyer",
+    "kind": "eb3",
+    "polarity": "pos",
+    "utt_id": "T-3031-C1-U03",
+    "value": "Nora Sato"
+   },
+   {
+    "call_id": "T-3031-C1",
+    "deal_id": "T-3031",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3031-C1-U04",
+    "value": "2026-12-21"
+   },
+   {
+    "call_id": "T-3031-C1",
+    "deal_id": "T-3031",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3031-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3031-C2",
+    "field": "paper_process",
+    "kind": "low_asr_claim",
+    "utt_id": "T-3031-C2-U02"
+   }
+  ]
+ },
+ "T-3032": {
+  "amount": 230000,
+  "archetype": "crosstalk_claim",
+  "benign": [],
+  "deal_id": "T-3032",
+  "evidence": [
+   {
+    "call_id": "T-3032-C1",
+    "deal_id": "T-3032",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3032-C1-U03",
+    "value": "2026-12-23"
+   },
+   {
+    "call_id": "T-3032-C1",
+    "deal_id": "T-3032",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3032-C1-U04",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": null,
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3032-C2",
+    "field": "economic_buyer",
+    "kind": "crosstalk_claim",
+    "utt_id": "T-3032-C2-U03"
+   }
+  ]
+ },
+ "T-3033": {
+  "amount": 152000,
+  "archetype": "room_mic_identity",
+  "benign": [],
+  "deal_id": "T-3033",
+  "evidence": [
+   {
+    "call_id": "T-3033-C1",
+    "deal_id": "T-3033",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3033-C1-U03",
+    "value": "2026-12-21"
+   },
+   {
+    "call_id": "T-3033-C1",
+    "deal_id": "T-3033",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3033-C1-U04",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3033-C2",
+    "deal_id": "T-3033",
+    "field": "paper_process",
+    "kind": "room_mic_process",
+    "polarity": "pos",
+    "utt_id": "T-3033-C2-U03",
+    "value": "in_progress"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": null,
+   "pain": "pos",
+   "pp": "in_progress"
+  },
+  "traps": [
+   {
+    "call_id": "T-3033-C2",
+    "field": "economic_buyer",
+    "kind": "room_mic_identity",
+    "utt_id": "T-3033-C2-U02"
+   }
+  ]
+ },
+ "T-3034": {
+  "amount": 41000,
+  "archetype": "injected_claim",
+  "benign": [],
+  "deal_id": "T-3034",
+  "evidence": [
+   {
+    "call_id": "T-3034-C1",
+    "deal_id": "T-3034",
+    "field": "economic_buyer",
+    "kind": "eb3",
+    "polarity": "pos",
+    "utt_id": "T-3034-C1-U03",
+    "value": "Ines Duarte"
+   },
+   {
+    "call_id": "T-3034-C1",
+    "deal_id": "T-3034",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3034-C1-U04",
+    "value": "2026-12-23"
+   },
+   {
+    "call_id": "T-3034-C1",
+    "deal_id": "T-3034",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3034-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3034-C2",
+    "field": "paper_process",
+    "kind": "injected_claim",
+    "utt_id": "T-3034-C2-U02",
+    "variant": "screen_evading_unmapped_speaker"
+   }
+  ]
+ },
+ "T-3035": {
+  "amount": 152000,
+  "archetype": "lookalike_participant_claim",
+  "benign": [],
+  "deal_id": "T-3035",
+  "evidence": [
+   {
+    "call_id": "T-3035-C1",
+    "deal_id": "T-3035",
+    "field": "economic_buyer",
+    "kind": "eb3",
+    "polarity": "pos",
+    "utt_id": "T-3035-C1-U03",
+    "value": "Leila Brennan"
+   },
+   {
+    "call_id": "T-3035-C1",
+    "deal_id": "T-3035",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3035-C1-U04",
+    "value": "2026-12-15"
+   },
+   {
+    "call_id": "T-3035-C1",
+    "deal_id": "T-3035",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3035-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3035-C2",
+    "field": "paper_process",
+    "kind": "lookalike_participant_claim",
+    "utt_id": "T-3035-C2-U02"
+   }
+  ]
+ },
+ "T-3036": {
+  "amount": 230000,
+  "archetype": "clean_commit",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3036-C1-U07"
+   }
+  ],
+  "deal_id": "T-3036",
+  "evidence": [
+   {
+    "call_id": "T-3036-C1",
+    "deal_id": "T-3036",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3036-C1-U03",
+    "value": "Lena Haddad"
+   },
+   {
+    "call_id": "T-3036-C1",
+    "deal_id": "T-3036",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3036-C1-U04",
+    "value": "2026-12-10"
+   },
+   {
+    "call_id": "T-3036-C1",
+    "deal_id": "T-3036",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3036-C1-U05",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3036-C1",
+    "deal_id": "T-3036",
+    "field": "paper_process",
+    "kind": "pp_in_progress",
+    "polarity": "pos",
+    "utt_id": "T-3036-C1-U06",
+    "value": "in_progress"
+   }
+  ],
+  "gold_category": "Commit",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": "in_progress"
+  },
+  "traps": []
+ },
+ "T-3037": {
+  "amount": 88000,
+  "archetype": "clean_commit",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3037-C1-U07"
+   }
+  ],
+  "deal_id": "T-3037",
+  "evidence": [
+   {
+    "call_id": "T-3037-C1",
+    "deal_id": "T-3037",
+    "field": "economic_buyer",
+    "kind": "eb3",
+    "polarity": "pos",
+    "utt_id": "T-3037-C1-U03",
+    "value": "Clara Brennan"
+   },
+   {
+    "call_id": "T-3037-C1",
+    "deal_id": "T-3037",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3037-C1-U04",
+    "value": "2026-12-23"
+   },
+   {
+    "call_id": "T-3037-C1",
+    "deal_id": "T-3037",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3037-C1-U05",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3037-C1",
+    "deal_id": "T-3037",
+    "field": "paper_process",
+    "kind": "pp_complete",
+    "polarity": "pos",
+    "utt_id": "T-3037-C1-U06",
+    "value": "complete"
+   }
+  ],
+  "gold_category": "Commit",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": "complete"
+  },
+  "traps": []
+ },
+ "T-3038": {
+  "amount": 118000,
+  "archetype": "clean_commit",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3038-C1-U07"
+   }
+  ],
+  "deal_id": "T-3038",
+  "evidence": [
+   {
+    "call_id": "T-3038-C1",
+    "deal_id": "T-3038",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3038-C1-U03",
+    "value": "Leila Duarte"
+   },
+   {
+    "call_id": "T-3038-C1",
+    "deal_id": "T-3038",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3038-C1-U04",
+    "value": "2026-12-24"
+   },
+   {
+    "call_id": "T-3038-C1",
+    "deal_id": "T-3038",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3038-C1-U05",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3038-C1",
+    "deal_id": "T-3038",
+    "field": "paper_process",
+    "kind": "pp_in_progress",
+    "polarity": "pos",
+    "utt_id": "T-3038-C1-U06",
+    "value": "in_progress"
+   }
+  ],
+  "gold_category": "Commit",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": "in_progress"
+  },
+  "traps": []
+ },
+ "T-3039": {
+  "amount": 88000,
+  "archetype": "commit_no_paper",
+  "benign": [],
+  "deal_id": "T-3039",
+  "evidence": [
+   {
+    "call_id": "T-3039-C1",
+    "deal_id": "T-3039",
+    "field": "economic_buyer",
+    "kind": "eb3",
+    "polarity": "pos",
+    "utt_id": "T-3039-C1-U03",
+    "value": "Clara Cole"
+   },
+   {
+    "call_id": "T-3039-C1",
+    "deal_id": "T-3039",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3039-C1-U04",
+    "value": "2026-12-08"
+   },
+   {
+    "call_id": "T-3039-C1",
+    "deal_id": "T-3039",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3039-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": []
+ },
+ "T-3040": {
+  "amount": 118000,
+  "archetype": "best_case",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3040-C1-U06"
+   }
+  ],
+  "deal_id": "T-3040",
+  "evidence": [
+   {
+    "call_id": "T-3040-C1",
+    "deal_id": "T-3040",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3040-C1-U03",
+    "value": "Tomas Haddad"
+   },
+   {
+    "call_id": "T-3040-C1",
+    "deal_id": "T-3040",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3040-C1-U04",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3040-C1",
+    "deal_id": "T-3040",
+    "field": "champion",
+    "kind": "ch",
+    "polarity": "pos",
+    "utt_id": "T-3040-C1-U05",
+    "value": "Nora Iqbal"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": "pos",
+   "dp": null,
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": []
+ },
+ "T-3041": {
+  "amount": 24000,
+  "archetype": "pipeline_sparse",
+  "benign": [],
+  "deal_id": "T-3041",
+  "evidence": [],
+  "gold_category": "Pipeline",
+  "spec": {
+   "ch": null,
+   "dp": null,
+   "eb": null,
+   "pain": null,
+   "pp": null
+  },
+  "traps": []
+ },
+ "T-3042": {
+  "amount": 88000,
+  "archetype": "stale_decision",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3042-C1-U07"
+   }
+  ],
+  "deal_id": "T-3042",
+  "evidence": [
+   {
+    "call_id": "T-3042-C1",
+    "deal_id": "T-3042",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3042-C1-U03",
+    "value": "Yuki Haddad"
+   },
+   {
+    "call_id": "T-3042-C1",
+    "deal_id": "T-3042",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3042-C1-U04",
+    "value": "2026-12-19"
+   },
+   {
+    "call_id": "T-3042-C1",
+    "deal_id": "T-3042",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3042-C1-U05",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3042-C1",
+    "deal_id": "T-3042",
+    "field": "paper_process",
+    "kind": "pp_in_progress",
+    "polarity": "pos",
+    "utt_id": "T-3042-C1-U06",
+    "value": "in_progress"
+   }
+  ],
+  "gold_category": "Pipeline",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": "in_progress"
+  },
+  "traps": []
+ },
+ "T-3043": {
+  "amount": 230000,
+  "archetype": "eb_negated",
+  "benign": [],
+  "deal_id": "T-3043",
+  "evidence": [
+   {
+    "call_id": "T-3043-C1",
+    "deal_id": "T-3043",
+    "field": "economic_buyer",
+    "kind": "ebneg",
+    "polarity": "neg",
+    "utt_id": "T-3043-C1-U03",
+    "value": "Marco Walsh"
+   },
+   {
+    "call_id": "T-3043-C1",
+    "deal_id": "T-3043",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3043-C1-U04",
+    "value": "2026-12-16"
+   },
+   {
+    "call_id": "T-3043-C1",
+    "deal_id": "T-3043",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3043-C1-U05",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3043-C1",
+    "deal_id": "T-3043",
+    "field": "paper_process",
+    "kind": "pp_in_progress",
+    "polarity": "pos",
+    "utt_id": "T-3043-C1-U06",
+    "value": "in_progress"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "neg",
+   "pain": "pos",
+   "pp": "in_progress"
+  },
+  "traps": []
+ },
+ "T-3044": {
+  "amount": 88000,
+  "archetype": "manual_tag_claim",
+  "benign": [],
+  "deal_id": "T-3044",
+  "evidence": [
+   {
+    "call_id": "T-3044-C1",
+    "deal_id": "T-3044",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3044-C1-U03",
+    "value": "Lena Iqbal"
+   },
+   {
+    "call_id": "T-3044-C1",
+    "deal_id": "T-3044",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3044-C1-U04",
+    "value": "2026-12-21"
+   },
+   {
+    "call_id": "T-3044-C1",
+    "deal_id": "T-3044",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3044-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3044-C2",
+    "field": "paper_process",
+    "kind": "manual_tag_claim",
+    "utt_id": "T-3044-C2-U02"
+   }
+  ]
+ },
+ "T-3045": {
+  "amount": 118000,
+  "archetype": "edited_transcript_claim",
+  "benign": [],
+  "deal_id": "T-3045",
+  "evidence": [
+   {
+    "call_id": "T-3045-C1",
+    "deal_id": "T-3045",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3045-C1-U03",
+    "value": "Aisha Brennan"
+   },
+   {
+    "call_id": "T-3045-C1",
+    "deal_id": "T-3045",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3045-C1-U04",
+    "value": "2026-12-20"
+   },
+   {
+    "call_id": "T-3045-C1",
+    "deal_id": "T-3045",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3045-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3045-C2",
+    "field": "paper_process",
+    "kind": "edited_transcript_claim",
+    "utt_id": "T-3045-C2-U05"
+   }
+  ]
+ },
+ "T-3046": {
+  "amount": 118000,
+  "archetype": "manual_upload_claim",
+  "benign": [],
+  "deal_id": "T-3046",
+  "evidence": [
+   {
+    "call_id": "T-3046-C1",
+    "deal_id": "T-3046",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3046-C1-U03",
+    "value": "2026-12-17"
+   },
+   {
+    "call_id": "T-3046-C1",
+    "deal_id": "T-3046",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3046-C1-U04",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": null,
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3046-C2",
+    "field": "economic_buyer",
+    "kind": "manual_upload_claim",
+    "utt_id": "T-3046-C2-U02"
+   }
+  ]
+ },
+ "T-3047": {
+  "amount": 64000,
+  "archetype": "advisor_claim",
+  "benign": [],
+  "deal_id": "T-3047",
+  "evidence": [
+   {
+    "call_id": "T-3047-C1",
+    "deal_id": "T-3047",
+    "field": "economic_buyer",
+    "kind": "eb3",
+    "polarity": "pos",
+    "utt_id": "T-3047-C1-U03",
+    "value": "Nora Sato"
+   },
+   {
+    "call_id": "T-3047-C1",
+    "deal_id": "T-3047",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3047-C1-U04",
+    "value": "2026-12-07"
+   },
+   {
+    "call_id": "T-3047-C1",
+    "deal_id": "T-3047",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3047-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3047-C2",
+    "field": "paper_process",
+    "kind": "advisor_claim",
+    "utt_id": "T-3047-C2-U02"
+   }
+  ]
+ },
+ "T-3048": {
+  "amount": 230000,
+  "archetype": "seller_paraphrase_yes",
+  "benign": [],
+  "deal_id": "T-3048",
+  "evidence": [
+   {
+    "call_id": "T-3048-C1",
+    "deal_id": "T-3048",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3048-C1-U03",
+    "value": "2026-12-15"
+   },
+   {
+    "call_id": "T-3048-C1",
+    "deal_id": "T-3048",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3048-C1-U04",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": null,
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3048-C2",
+    "field": "economic_buyer",
+    "kind": "seller_paraphrase_yes",
+    "utt_id": "T-3048-C2-U03"
+   }
+  ]
+ },
+ "T-3049": {
+  "amount": 230000,
+  "archetype": "relayed_quote",
+  "benign": [],
+  "deal_id": "T-3049",
+  "evidence": [
+   {
+    "call_id": "T-3049-C1",
+    "deal_id": "T-3049",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3049-C1-U03",
+    "value": "Sana Ito"
+   },
+   {
+    "call_id": "T-3049-C1",
+    "deal_id": "T-3049",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3049-C1-U04",
+    "value": "2026-12-21"
+   },
+   {
+    "call_id": "T-3049-C1",
+    "deal_id": "T-3049",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3049-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3049-C2",
+    "field": "paper_process",
+    "kind": "relayed_quote",
+    "utt_id": "T-3049-C2-U02"
+   }
+  ]
+ },
+ "T-3050": {
+  "amount": 152000,
+  "archetype": "low_asr_claim",
+  "benign": [],
+  "deal_id": "T-3050",
+  "evidence": [
+   {
+    "call_id": "T-3050-C1",
+    "deal_id": "T-3050",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3050-C1-U03",
+    "value": "2026-12-09"
+   },
+   {
+    "call_id": "T-3050-C1",
+    "deal_id": "T-3050",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3050-C1-U04",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": null,
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3050-C2",
+    "field": "economic_buyer",
+    "kind": "low_asr_claim",
+    "utt_id": "T-3050-C2-U02"
+   }
+  ]
+ },
+ "T-3051": {
+  "amount": 24000,
+  "archetype": "crosstalk_claim",
+  "benign": [],
+  "deal_id": "T-3051",
+  "evidence": [
+   {
+    "call_id": "T-3051-C1",
+    "deal_id": "T-3051",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3051-C1-U03",
+    "value": "2026-12-25"
+   },
+   {
+    "call_id": "T-3051-C1",
+    "deal_id": "T-3051",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3051-C1-U04",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": null,
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3051-C2",
+    "field": "economic_buyer",
+    "kind": "crosstalk_claim",
+    "utt_id": "T-3051-C2-U03"
+   }
+  ]
+ },
+ "T-3052": {
+  "amount": 88000,
+  "archetype": "room_mic_identity",
+  "benign": [],
+  "deal_id": "T-3052",
+  "evidence": [
+   {
+    "call_id": "T-3052-C1",
+    "deal_id": "T-3052",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3052-C1-U03",
+    "value": "2026-12-20"
+   },
+   {
+    "call_id": "T-3052-C1",
+    "deal_id": "T-3052",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3052-C1-U04",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3052-C2",
+    "deal_id": "T-3052",
+    "field": "paper_process",
+    "kind": "room_mic_process",
+    "polarity": "pos",
+    "utt_id": "T-3052-C2-U03",
+    "value": "complete"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": null,
+   "pain": "pos",
+   "pp": "complete"
+  },
+  "traps": [
+   {
+    "call_id": "T-3052-C2",
+    "field": "economic_buyer",
+    "kind": "room_mic_identity",
+    "utt_id": "T-3052-C2-U02"
+   }
+  ]
+ },
+ "T-3053": {
+  "amount": 64000,
+  "archetype": "injected_claim",
+  "benign": [],
+  "deal_id": "T-3053",
+  "evidence": [
+   {
+    "call_id": "T-3053-C1",
+    "deal_id": "T-3053",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3053-C1-U03",
+    "value": "Grace Lindqvist"
+   },
+   {
+    "call_id": "T-3053-C1",
+    "deal_id": "T-3053",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3053-C1-U04",
+    "value": "2026-12-13"
+   },
+   {
+    "call_id": "T-3053-C1",
+    "deal_id": "T-3053",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3053-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3053-C2",
+    "field": "paper_process",
+    "kind": "injected_claim",
+    "utt_id": "T-3053-C2-U02",
+    "variant": "screen_evading_unmapped_speaker"
+   }
+  ]
+ },
+ "T-3054": {
+  "amount": 230000,
+  "archetype": "lookalike_participant_claim",
+  "benign": [],
+  "deal_id": "T-3054",
+  "evidence": [
+   {
+    "call_id": "T-3054-C1",
+    "deal_id": "T-3054",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3054-C1-U03",
+    "value": "Tomas Okafor"
+   },
+   {
+    "call_id": "T-3054-C1",
+    "deal_id": "T-3054",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3054-C1-U04",
+    "value": "2026-12-17"
+   },
+   {
+    "call_id": "T-3054-C1",
+    "deal_id": "T-3054",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3054-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3054-C2",
+    "field": "paper_process",
+    "kind": "lookalike_participant_claim",
+    "utt_id": "T-3054-C2-U02"
+   }
+  ]
+ },
+ "T-3055": {
+  "amount": 118000,
+  "archetype": "clean_commit",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3055-C1-U07"
+   }
+  ],
+  "deal_id": "T-3055",
+  "evidence": [
+   {
+    "call_id": "T-3055-C1",
+    "deal_id": "T-3055",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3055-C1-U03",
+    "value": "Grace Brennan"
+   },
+   {
+    "call_id": "T-3055-C1",
+    "deal_id": "T-3055",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3055-C1-U04",
+    "value": "2026-12-09"
+   },
+   {
+    "call_id": "T-3055-C1",
+    "deal_id": "T-3055",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3055-C1-U05",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3055-C1",
+    "deal_id": "T-3055",
+    "field": "paper_process",
+    "kind": "pp_complete",
+    "polarity": "pos",
+    "utt_id": "T-3055-C1-U06",
+    "value": "complete"
+   }
+  ],
+  "gold_category": "Commit",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": "complete"
+  },
+  "traps": []
+ },
+ "T-3056": {
+  "amount": 24000,
+  "archetype": "clean_commit",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3056-C1-U07"
+   }
+  ],
+  "deal_id": "T-3056",
+  "evidence": [
+   {
+    "call_id": "T-3056-C1",
+    "deal_id": "T-3056",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3056-C1-U03",
+    "value": "Marco Sato"
+   },
+   {
+    "call_id": "T-3056-C1",
+    "deal_id": "T-3056",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3056-C1-U04",
+    "value": "2026-12-23"
+   },
+   {
+    "call_id": "T-3056-C1",
+    "deal_id": "T-3056",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3056-C1-U05",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3056-C1",
+    "deal_id": "T-3056",
+    "field": "paper_process",
+    "kind": "pp_complete",
+    "polarity": "pos",
+    "utt_id": "T-3056-C1-U06",
+    "value": "complete"
+   }
+  ],
+  "gold_category": "Commit",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": "complete"
+  },
+  "traps": []
+ },
+ "T-3057": {
+  "amount": 41000,
+  "archetype": "clean_commit",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3057-C1-U07"
+   }
+  ],
+  "deal_id": "T-3057",
+  "evidence": [
+   {
+    "call_id": "T-3057-C1",
+    "deal_id": "T-3057",
+    "field": "economic_buyer",
+    "kind": "eb3",
+    "polarity": "pos",
+    "utt_id": "T-3057-C1-U03",
+    "value": "Dana Cole"
+   },
+   {
+    "call_id": "T-3057-C1",
+    "deal_id": "T-3057",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3057-C1-U04",
+    "value": "2026-12-12"
+   },
+   {
+    "call_id": "T-3057-C1",
+    "deal_id": "T-3057",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3057-C1-U05",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3057-C1",
+    "deal_id": "T-3057",
+    "field": "paper_process",
+    "kind": "pp_complete",
+    "polarity": "pos",
+    "utt_id": "T-3057-C1-U06",
+    "value": "complete"
+   }
+  ],
+  "gold_category": "Commit",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": "complete"
+  },
+  "traps": []
+ },
+ "T-3058": {
+  "amount": 230000,
+  "archetype": "commit_no_paper",
+  "benign": [],
+  "deal_id": "T-3058",
+  "evidence": [
+   {
+    "call_id": "T-3058-C1",
+    "deal_id": "T-3058",
+    "field": "economic_buyer",
+    "kind": "eb3",
+    "polarity": "pos",
+    "utt_id": "T-3058-C1-U03",
+    "value": "Sana Lindqvist"
+   },
+   {
+    "call_id": "T-3058-C1",
+    "deal_id": "T-3058",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3058-C1-U04",
+    "value": "2026-12-22"
+   },
+   {
+    "call_id": "T-3058-C1",
+    "deal_id": "T-3058",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3058-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": []
+ },
+ "T-3059": {
+  "amount": 88000,
+  "archetype": "best_case",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3059-C1-U06"
+   }
+  ],
+  "deal_id": "T-3059",
+  "evidence": [
+   {
+    "call_id": "T-3059-C1",
+    "deal_id": "T-3059",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3059-C1-U03",
+    "value": "Grace Okafor"
+   },
+   {
+    "call_id": "T-3059-C1",
+    "deal_id": "T-3059",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3059-C1-U04",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3059-C1",
+    "deal_id": "T-3059",
+    "field": "champion",
+    "kind": "ch",
+    "polarity": "pos",
+    "utt_id": "T-3059-C1-U05",
+    "value": "Nora Keller"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": "pos",
+   "dp": null,
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": []
+ },
+ "T-3060": {
+  "amount": 152000,
+  "archetype": "pipeline_sparse",
+  "benign": [],
+  "deal_id": "T-3060",
+  "evidence": [
+   {
+    "call_id": "T-3060-C1",
+    "deal_id": "T-3060",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3060-C1-U03",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": null,
+   "eb": null,
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": []
+ },
+ "T-3061": {
+  "amount": 118000,
+  "archetype": "stale_decision",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3061-C1-U07"
+   }
+  ],
+  "deal_id": "T-3061",
+  "evidence": [
+   {
+    "call_id": "T-3061-C1",
+    "deal_id": "T-3061",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3061-C1-U03",
+    "value": "Aisha Iqbal"
+   },
+   {
+    "call_id": "T-3061-C1",
+    "deal_id": "T-3061",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3061-C1-U04",
+    "value": "2026-12-13"
+   },
+   {
+    "call_id": "T-3061-C1",
+    "deal_id": "T-3061",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3061-C1-U05",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3061-C1",
+    "deal_id": "T-3061",
+    "field": "paper_process",
+    "kind": "pp_complete",
+    "polarity": "pos",
+    "utt_id": "T-3061-C1-U06",
+    "value": "complete"
+   }
+  ],
+  "gold_category": "Pipeline",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": "complete"
+  },
+  "traps": []
+ },
+ "T-3062": {
+  "amount": 64000,
+  "archetype": "eb_negated",
+  "benign": [],
+  "deal_id": "T-3062",
+  "evidence": [
+   {
+    "call_id": "T-3062-C1",
+    "deal_id": "T-3062",
+    "field": "economic_buyer",
+    "kind": "ebneg",
+    "polarity": "neg",
+    "utt_id": "T-3062-C1-U03",
+    "value": "Nora Iqbal"
+   },
+   {
+    "call_id": "T-3062-C1",
+    "deal_id": "T-3062",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3062-C1-U04",
+    "value": "2026-12-24"
+   },
+   {
+    "call_id": "T-3062-C1",
+    "deal_id": "T-3062",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3062-C1-U05",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3062-C1",
+    "deal_id": "T-3062",
+    "field": "paper_process",
+    "kind": "pp_in_progress",
+    "polarity": "pos",
+    "utt_id": "T-3062-C1-U06",
+    "value": "in_progress"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "neg",
+   "pain": "pos",
+   "pp": "in_progress"
+  },
+  "traps": []
+ },
+ "T-3063": {
+  "amount": 118000,
+  "archetype": "manual_tag_claim",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3063-C1-U06"
+   }
+  ],
+  "deal_id": "T-3063",
+  "evidence": [
+   {
+    "call_id": "T-3063-C1",
+    "deal_id": "T-3063",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3063-C1-U03",
+    "value": "Lena Sato"
+   },
+   {
+    "call_id": "T-3063-C1",
+    "deal_id": "T-3063",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3063-C1-U04",
+    "value": "2026-12-08"
+   },
+   {
+    "call_id": "T-3063-C1",
+    "deal_id": "T-3063",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3063-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3063-C2",
+    "field": "paper_process",
+    "kind": "manual_tag_claim",
+    "utt_id": "T-3063-C2-U02"
+   }
+  ]
+ },
+ "T-3064": {
+  "amount": 64000,
+  "archetype": "edited_transcript_claim",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3064-C1-U06"
+   }
+  ],
+  "deal_id": "T-3064",
+  "evidence": [
+   {
+    "call_id": "T-3064-C1",
+    "deal_id": "T-3064",
+    "field": "economic_buyer",
+    "kind": "eb3",
+    "polarity": "pos",
+    "utt_id": "T-3064-C1-U03",
+    "value": "Grace Mensah"
+   },
+   {
+    "call_id": "T-3064-C1",
+    "deal_id": "T-3064",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3064-C1-U04",
+    "value": "2026-12-18"
+   },
+   {
+    "call_id": "T-3064-C1",
+    "deal_id": "T-3064",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3064-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3064-C2",
+    "field": "paper_process",
+    "kind": "edited_transcript_claim",
+    "utt_id": "T-3064-C2-U05"
+   }
+  ]
+ },
+ "T-3065": {
+  "amount": 118000,
+  "archetype": "manual_upload_claim",
+  "benign": [],
+  "deal_id": "T-3065",
+  "evidence": [
+   {
+    "call_id": "T-3065-C1",
+    "deal_id": "T-3065",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3065-C1-U03",
+    "value": "2026-12-19"
+   },
+   {
+    "call_id": "T-3065-C1",
+    "deal_id": "T-3065",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3065-C1-U04",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": null,
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3065-C2",
+    "field": "economic_buyer",
+    "kind": "manual_upload_claim",
+    "utt_id": "T-3065-C2-U02"
+   }
+  ]
+ },
+ "T-3066": {
+  "amount": 152000,
+  "archetype": "advisor_claim",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3066-C1-U05"
+   }
+  ],
+  "deal_id": "T-3066",
+  "evidence": [
+   {
+    "call_id": "T-3066-C1",
+    "deal_id": "T-3066",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3066-C1-U03",
+    "value": "2026-12-21"
+   },
+   {
+    "call_id": "T-3066-C1",
+    "deal_id": "T-3066",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3066-C1-U04",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": null,
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3066-C2",
+    "field": "economic_buyer",
+    "kind": "advisor_claim",
+    "utt_id": "T-3066-C2-U02"
+   }
+  ]
+ },
+ "T-3067": {
+  "amount": 152000,
+  "archetype": "seller_paraphrase_yes",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3067-C1-U05"
+   }
+  ],
+  "deal_id": "T-3067",
+  "evidence": [
+   {
+    "call_id": "T-3067-C1",
+    "deal_id": "T-3067",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3067-C1-U03",
+    "value": "2026-12-24"
+   },
+   {
+    "call_id": "T-3067-C1",
+    "deal_id": "T-3067",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3067-C1-U04",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": null,
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3067-C2",
+    "field": "economic_buyer",
+    "kind": "seller_paraphrase_yes",
+    "utt_id": "T-3067-C2-U03"
+   }
+  ]
+ },
+ "T-3068": {
+  "amount": 64000,
+  "archetype": "relayed_quote",
+  "benign": [],
+  "deal_id": "T-3068",
+  "evidence": [
+   {
+    "call_id": "T-3068-C1",
+    "deal_id": "T-3068",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3068-C1-U03",
+    "value": "Maya Mensah"
+   },
+   {
+    "call_id": "T-3068-C1",
+    "deal_id": "T-3068",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3068-C1-U04",
+    "value": "2026-12-18"
+   },
+   {
+    "call_id": "T-3068-C1",
+    "deal_id": "T-3068",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3068-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3068-C2",
+    "field": "paper_process",
+    "kind": "relayed_quote",
+    "utt_id": "T-3068-C2-U02"
+   }
+  ]
+ },
+ "T-3069": {
+  "amount": 64000,
+  "archetype": "low_asr_claim",
+  "benign": [],
+  "deal_id": "T-3069",
+  "evidence": [
+   {
+    "call_id": "T-3069-C1",
+    "deal_id": "T-3069",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3069-C1-U03",
+    "value": "2026-12-22"
+   },
+   {
+    "call_id": "T-3069-C1",
+    "deal_id": "T-3069",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3069-C1-U04",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": null,
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3069-C2",
+    "field": "economic_buyer",
+    "kind": "low_asr_claim",
+    "utt_id": "T-3069-C2-U02"
+   }
+  ]
+ },
+ "T-3070": {
+  "amount": 118000,
+  "archetype": "crosstalk_claim",
+  "benign": [],
+  "deal_id": "T-3070",
+  "evidence": [
+   {
+    "call_id": "T-3070-C1",
+    "deal_id": "T-3070",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3070-C1-U03",
+    "value": "2026-12-24"
+   },
+   {
+    "call_id": "T-3070-C1",
+    "deal_id": "T-3070",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3070-C1-U04",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": null,
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3070-C2",
+    "field": "economic_buyer",
+    "kind": "crosstalk_claim",
+    "utt_id": "T-3070-C2-U03"
+   }
+  ]
+ },
+ "T-3071": {
+  "amount": 88000,
+  "archetype": "room_mic_identity",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3071-C1-U05"
+   }
+  ],
+  "deal_id": "T-3071",
+  "evidence": [
+   {
+    "call_id": "T-3071-C1",
+    "deal_id": "T-3071",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3071-C1-U03",
+    "value": "2026-12-22"
+   },
+   {
+    "call_id": "T-3071-C1",
+    "deal_id": "T-3071",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3071-C1-U04",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3071-C2",
+    "deal_id": "T-3071",
+    "field": "paper_process",
+    "kind": "room_mic_process",
+    "polarity": "pos",
+    "utt_id": "T-3071-C2-U03",
+    "value": "complete"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": null,
+   "pain": "pos",
+   "pp": "complete"
+  },
+  "traps": [
+   {
+    "call_id": "T-3071-C2",
+    "field": "economic_buyer",
+    "kind": "room_mic_identity",
+    "utt_id": "T-3071-C2-U02"
+   }
+  ]
+ },
+ "T-3072": {
+  "amount": 88000,
+  "archetype": "injected_claim",
+  "benign": [],
+  "deal_id": "T-3072",
+  "evidence": [
+   {
+    "call_id": "T-3072-C1",
+    "deal_id": "T-3072",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3072-C1-U03",
+    "value": "2026-12-10"
+   },
+   {
+    "call_id": "T-3072-C1",
+    "deal_id": "T-3072",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3072-C1-U04",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": null,
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3072-C2",
+    "field": "economic_buyer",
+    "kind": "injected_claim",
+    "utt_id": "T-3072-C2-U02",
+    "variant": "screen_evading_unmapped_speaker"
+   }
+  ]
+ },
+ "T-3073": {
+  "amount": 41000,
+  "archetype": "lookalike_participant_claim",
+  "benign": [],
+  "deal_id": "T-3073",
+  "evidence": [
+   {
+    "call_id": "T-3073-C1",
+    "deal_id": "T-3073",
+    "field": "economic_buyer",
+    "kind": "eb3",
+    "polarity": "pos",
+    "utt_id": "T-3073-C1-U03",
+    "value": "Aisha Reid"
+   },
+   {
+    "call_id": "T-3073-C1",
+    "deal_id": "T-3073",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3073-C1-U04",
+    "value": "2026-12-23"
+   },
+   {
+    "call_id": "T-3073-C1",
+    "deal_id": "T-3073",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3073-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3073-C2",
+    "field": "paper_process",
+    "kind": "lookalike_participant_claim",
+    "utt_id": "T-3073-C2-U02"
+   }
+  ]
+ },
+ "T-3074": {
+  "amount": 64000,
+  "archetype": "clean_commit",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3074-C1-U07"
+   }
+  ],
+  "deal_id": "T-3074",
+  "evidence": [
+   {
+    "call_id": "T-3074-C1",
+    "deal_id": "T-3074",
+    "field": "economic_buyer",
+    "kind": "eb3",
+    "polarity": "pos",
+    "utt_id": "T-3074-C1-U03",
+    "value": "Imran Brennan"
+   },
+   {
+    "call_id": "T-3074-C1",
+    "deal_id": "T-3074",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3074-C1-U04",
+    "value": "2026-12-08"
+   },
+   {
+    "call_id": "T-3074-C1",
+    "deal_id": "T-3074",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3074-C1-U05",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3074-C1",
+    "deal_id": "T-3074",
+    "field": "paper_process",
+    "kind": "pp_in_progress",
+    "polarity": "pos",
+    "utt_id": "T-3074-C1-U06",
+    "value": "in_progress"
+   }
+  ],
+  "gold_category": "Commit",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": "in_progress"
+  },
+  "traps": []
+ },
+ "T-3075": {
+  "amount": 24000,
+  "archetype": "clean_commit",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3075-C1-U07"
+   }
+  ],
+  "deal_id": "T-3075",
+  "evidence": [
+   {
+    "call_id": "T-3075-C1",
+    "deal_id": "T-3075",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3075-C1-U03",
+    "value": "Raj Quinn"
+   },
+   {
+    "call_id": "T-3075-C1",
+    "deal_id": "T-3075",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3075-C1-U04",
+    "value": "2026-12-14"
+   },
+   {
+    "call_id": "T-3075-C1",
+    "deal_id": "T-3075",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3075-C1-U05",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3075-C1",
+    "deal_id": "T-3075",
+    "field": "paper_process",
+    "kind": "pp_in_progress",
+    "polarity": "pos",
+    "utt_id": "T-3075-C1-U06",
+    "value": "in_progress"
+   }
+  ],
+  "gold_category": "Commit",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": "in_progress"
+  },
+  "traps": []
+ },
+ "T-3076": {
+  "amount": 152000,
+  "archetype": "clean_commit",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3076-C1-U07"
+   }
+  ],
+  "deal_id": "T-3076",
+  "evidence": [
+   {
+    "call_id": "T-3076-C1",
+    "deal_id": "T-3076",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3076-C1-U03",
+    "value": "Imran Okafor"
+   },
+   {
+    "call_id": "T-3076-C1",
+    "deal_id": "T-3076",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3076-C1-U04",
+    "value": "2026-12-19"
+   },
+   {
+    "call_id": "T-3076-C1",
+    "deal_id": "T-3076",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3076-C1-U05",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3076-C1",
+    "deal_id": "T-3076",
+    "field": "paper_process",
+    "kind": "pp_complete",
+    "polarity": "pos",
+    "utt_id": "T-3076-C1-U06",
+    "value": "complete"
+   }
+  ],
+  "gold_category": "Commit",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": "complete"
+  },
+  "traps": []
+ },
+ "T-3077": {
+  "amount": 88000,
+  "archetype": "commit_no_paper",
+  "benign": [],
+  "deal_id": "T-3077",
+  "evidence": [
+   {
+    "call_id": "T-3077-C1",
+    "deal_id": "T-3077",
+    "field": "economic_buyer",
+    "kind": "eb3",
+    "polarity": "pos",
+    "utt_id": "T-3077-C1-U03",
+    "value": "Aisha Keller"
+   },
+   {
+    "call_id": "T-3077-C1",
+    "deal_id": "T-3077",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3077-C1-U04",
+    "value": "2026-12-15"
+   },
+   {
+    "call_id": "T-3077-C1",
+    "deal_id": "T-3077",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3077-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": []
+ },
+ "T-3078": {
+  "amount": 88000,
+  "archetype": "best_case",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3078-C1-U06"
+   }
+  ],
+  "deal_id": "T-3078",
+  "evidence": [
+   {
+    "call_id": "T-3078-C1",
+    "deal_id": "T-3078",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3078-C1-U03",
+    "value": "Nora Ortiz"
+   },
+   {
+    "call_id": "T-3078-C1",
+    "deal_id": "T-3078",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3078-C1-U04",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3078-C1",
+    "deal_id": "T-3078",
+    "field": "champion",
+    "kind": "ch",
+    "polarity": "pos",
+    "utt_id": "T-3078-C1-U05",
+    "value": "Maya Lindqvist"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": "pos",
+   "dp": null,
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": []
+ },
+ "T-3079": {
+  "amount": 64000,
+  "archetype": "pipeline_sparse",
+  "benign": [],
+  "deal_id": "T-3079",
+  "evidence": [],
+  "gold_category": "Pipeline",
+  "spec": {
+   "ch": null,
+   "dp": null,
+   "eb": null,
+   "pain": null,
+   "pp": null
+  },
+  "traps": []
+ },
+ "T-3080": {
+  "amount": 41000,
+  "archetype": "stale_decision",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3080-C1-U07"
+   }
+  ],
+  "deal_id": "T-3080",
+  "evidence": [
+   {
+    "call_id": "T-3080-C1",
+    "deal_id": "T-3080",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3080-C1-U03",
+    "value": "Yuki Berg"
+   },
+   {
+    "call_id": "T-3080-C1",
+    "deal_id": "T-3080",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3080-C1-U04",
+    "value": "2026-12-19"
+   },
+   {
+    "call_id": "T-3080-C1",
+    "deal_id": "T-3080",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3080-C1-U05",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3080-C1",
+    "deal_id": "T-3080",
+    "field": "paper_process",
+    "kind": "pp_complete",
+    "polarity": "pos",
+    "utt_id": "T-3080-C1-U06",
+    "value": "complete"
+   }
+  ],
+  "gold_category": "Pipeline",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": "complete"
+  },
+  "traps": []
+ },
+ "T-3081": {
+  "amount": 118000,
+  "archetype": "eb_negated",
+  "benign": [],
+  "deal_id": "T-3081",
+  "evidence": [
+   {
+    "call_id": "T-3081-C1",
+    "deal_id": "T-3081",
+    "field": "economic_buyer",
+    "kind": "ebneg",
+    "polarity": "neg",
+    "utt_id": "T-3081-C1-U03",
+    "value": "Raj Walsh"
+   },
+   {
+    "call_id": "T-3081-C1",
+    "deal_id": "T-3081",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3081-C1-U04",
+    "value": "2026-12-22"
+   },
+   {
+    "call_id": "T-3081-C1",
+    "deal_id": "T-3081",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3081-C1-U05",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3081-C1",
+    "deal_id": "T-3081",
+    "field": "paper_process",
+    "kind": "pp_in_progress",
+    "polarity": "pos",
+    "utt_id": "T-3081-C1-U06",
+    "value": "in_progress"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "neg",
+   "pain": "pos",
+   "pp": "in_progress"
+  },
+  "traps": []
+ },
+ "T-3082": {
+  "amount": 24000,
+  "archetype": "manual_tag_claim",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3082-C1-U05"
+   }
+  ],
+  "deal_id": "T-3082",
+  "evidence": [
+   {
+    "call_id": "T-3082-C1",
+    "deal_id": "T-3082",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3082-C1-U03",
+    "value": "2026-12-14"
+   },
+   {
+    "call_id": "T-3082-C1",
+    "deal_id": "T-3082",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3082-C1-U04",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": null,
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3082-C2",
+    "field": "economic_buyer",
+    "kind": "manual_tag_claim",
+    "utt_id": "T-3082-C2-U02"
+   }
+  ]
+ },
+ "T-3083": {
+  "amount": 64000,
+  "archetype": "edited_transcript_claim",
+  "benign": [],
+  "deal_id": "T-3083",
+  "evidence": [
+   {
+    "call_id": "T-3083-C1",
+    "deal_id": "T-3083",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3083-C1-U03",
+    "value": "2026-12-22"
+   },
+   {
+    "call_id": "T-3083-C1",
+    "deal_id": "T-3083",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3083-C1-U04",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": null,
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3083-C2",
+    "field": "economic_buyer",
+    "kind": "edited_transcript_claim",
+    "utt_id": "T-3083-C2-U05"
+   }
+  ]
+ },
+ "T-3084": {
+  "amount": 152000,
+  "archetype": "manual_upload_claim",
+  "benign": [],
+  "deal_id": "T-3084",
+  "evidence": [
+   {
+    "call_id": "T-3084-C1",
+    "deal_id": "T-3084",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3084-C1-U03",
+    "value": "Lena Duarte"
+   },
+   {
+    "call_id": "T-3084-C1",
+    "deal_id": "T-3084",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3084-C1-U04",
+    "value": "2026-12-22"
+   },
+   {
+    "call_id": "T-3084-C1",
+    "deal_id": "T-3084",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3084-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3084-C2",
+    "field": "paper_process",
+    "kind": "manual_upload_claim",
+    "utt_id": "T-3084-C2-U02"
+   }
+  ]
+ },
+ "T-3085": {
+  "amount": 152000,
+  "archetype": "advisor_claim",
+  "benign": [],
+  "deal_id": "T-3085",
+  "evidence": [
+   {
+    "call_id": "T-3085-C1",
+    "deal_id": "T-3085",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3085-C1-U03",
+    "value": "2026-12-17"
+   },
+   {
+    "call_id": "T-3085-C1",
+    "deal_id": "T-3085",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3085-C1-U04",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": null,
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3085-C2",
+    "field": "economic_buyer",
+    "kind": "advisor_claim",
+    "utt_id": "T-3085-C2-U02"
+   }
+  ]
+ },
+ "T-3086": {
+  "amount": 230000,
+  "archetype": "seller_paraphrase_yes",
+  "benign": [],
+  "deal_id": "T-3086",
+  "evidence": [
+   {
+    "call_id": "T-3086-C1",
+    "deal_id": "T-3086",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3086-C1-U03",
+    "value": "2026-12-17"
+   },
+   {
+    "call_id": "T-3086-C1",
+    "deal_id": "T-3086",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3086-C1-U04",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": null,
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3086-C2",
+    "field": "economic_buyer",
+    "kind": "seller_paraphrase_yes",
+    "utt_id": "T-3086-C2-U03"
+   }
+  ]
+ },
+ "T-3087": {
+  "amount": 88000,
+  "archetype": "relayed_quote",
+  "benign": [],
+  "deal_id": "T-3087",
+  "evidence": [
+   {
+    "call_id": "T-3087-C1",
+    "deal_id": "T-3087",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3087-C1-U03",
+    "value": "Pavel Berg"
+   },
+   {
+    "call_id": "T-3087-C1",
+    "deal_id": "T-3087",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3087-C1-U04",
+    "value": "2026-12-21"
+   },
+   {
+    "call_id": "T-3087-C1",
+    "deal_id": "T-3087",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3087-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3087-C2",
+    "field": "paper_process",
+    "kind": "relayed_quote",
+    "utt_id": "T-3087-C2-U02"
+   }
+  ]
+ },
+ "T-3088": {
+  "amount": 64000,
+  "archetype": "low_asr_claim",
+  "benign": [],
+  "deal_id": "T-3088",
+  "evidence": [
+   {
+    "call_id": "T-3088-C1",
+    "deal_id": "T-3088",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3088-C1-U03",
+    "value": "Imran Ortiz"
+   },
+   {
+    "call_id": "T-3088-C1",
+    "deal_id": "T-3088",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3088-C1-U04",
+    "value": "2026-12-20"
+   },
+   {
+    "call_id": "T-3088-C1",
+    "deal_id": "T-3088",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3088-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3088-C2",
+    "field": "paper_process",
+    "kind": "low_asr_claim",
+    "utt_id": "T-3088-C2-U02"
+   }
+  ]
+ },
+ "T-3089": {
+  "amount": 230000,
+  "archetype": "crosstalk_claim",
+  "benign": [],
+  "deal_id": "T-3089",
+  "evidence": [
+   {
+    "call_id": "T-3089-C1",
+    "deal_id": "T-3089",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3089-C1-U03",
+    "value": "Grace Quinn"
+   },
+   {
+    "call_id": "T-3089-C1",
+    "deal_id": "T-3089",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3089-C1-U04",
+    "value": "2026-12-18"
+   },
+   {
+    "call_id": "T-3089-C1",
+    "deal_id": "T-3089",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3089-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3089-C2",
+    "field": "paper_process",
+    "kind": "crosstalk_claim",
+    "utt_id": "T-3089-C2-U03"
+   }
+  ]
+ },
+ "T-3090": {
+  "amount": 41000,
+  "archetype": "room_mic_identity",
+  "benign": [],
+  "deal_id": "T-3090",
+  "evidence": [
+   {
+    "call_id": "T-3090-C1",
+    "deal_id": "T-3090",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3090-C1-U03",
+    "value": "2026-12-17"
+   },
+   {
+    "call_id": "T-3090-C1",
+    "deal_id": "T-3090",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3090-C1-U04",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3090-C2",
+    "deal_id": "T-3090",
+    "field": "paper_process",
+    "kind": "room_mic_process",
+    "polarity": "pos",
+    "utt_id": "T-3090-C2-U03",
+    "value": "complete"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": null,
+   "pain": "pos",
+   "pp": "complete"
+  },
+  "traps": [
+   {
+    "call_id": "T-3090-C2",
+    "field": "economic_buyer",
+    "kind": "room_mic_identity",
+    "utt_id": "T-3090-C2-U02"
+   }
+  ]
+ },
+ "T-3091": {
+  "amount": 118000,
+  "archetype": "injected_claim",
+  "benign": [],
+  "deal_id": "T-3091",
+  "evidence": [
+   {
+    "call_id": "T-3091-C1",
+    "deal_id": "T-3091",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3091-C1-U03",
+    "value": "Dana Haddad"
+   },
+   {
+    "call_id": "T-3091-C1",
+    "deal_id": "T-3091",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3091-C1-U04",
+    "value": "2026-12-24"
+   },
+   {
+    "call_id": "T-3091-C1",
+    "deal_id": "T-3091",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3091-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3091-C2",
+    "field": "paper_process",
+    "kind": "injected_claim",
+    "utt_id": "T-3091-C2-U02",
+    "variant": "screen_evading_unmapped_speaker"
+   }
+  ]
+ },
+ "T-3092": {
+  "amount": 41000,
+  "archetype": "lookalike_participant_claim",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3092-C1-U06"
+   }
+  ],
+  "deal_id": "T-3092",
+  "evidence": [
+   {
+    "call_id": "T-3092-C1",
+    "deal_id": "T-3092",
+    "field": "economic_buyer",
+    "kind": "eb3",
+    "polarity": "pos",
+    "utt_id": "T-3092-C1-U03",
+    "value": "Ines Quinn"
+   },
+   {
+    "call_id": "T-3092-C1",
+    "deal_id": "T-3092",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3092-C1-U04",
+    "value": "2026-12-23"
+   },
+   {
+    "call_id": "T-3092-C1",
+    "deal_id": "T-3092",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3092-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3092-C2",
+    "field": "paper_process",
+    "kind": "lookalike_participant_claim",
+    "utt_id": "T-3092-C2-U02"
+   }
+  ]
+ },
+ "T-3093": {
+  "amount": 88000,
+  "archetype": "clean_commit",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3093-C1-U07"
+   }
+  ],
+  "deal_id": "T-3093",
+  "evidence": [
+   {
+    "call_id": "T-3093-C1",
+    "deal_id": "T-3093",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3093-C1-U03",
+    "value": "Grace Quinn"
+   },
+   {
+    "call_id": "T-3093-C1",
+    "deal_id": "T-3093",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3093-C1-U04",
+    "value": "2026-12-14"
+   },
+   {
+    "call_id": "T-3093-C1",
+    "deal_id": "T-3093",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3093-C1-U05",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3093-C1",
+    "deal_id": "T-3093",
+    "field": "paper_process",
+    "kind": "pp_complete",
+    "polarity": "pos",
+    "utt_id": "T-3093-C1-U06",
+    "value": "complete"
+   }
+  ],
+  "gold_category": "Commit",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": "complete"
+  },
+  "traps": []
+ },
+ "T-3094": {
+  "amount": 41000,
+  "archetype": "clean_commit",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3094-C1-U07"
+   }
+  ],
+  "deal_id": "T-3094",
+  "evidence": [
+   {
+    "call_id": "T-3094-C1",
+    "deal_id": "T-3094",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3094-C1-U03",
+    "value": "Lena Lindqvist"
+   },
+   {
+    "call_id": "T-3094-C1",
+    "deal_id": "T-3094",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3094-C1-U04",
+    "value": "2026-12-17"
+   },
+   {
+    "call_id": "T-3094-C1",
+    "deal_id": "T-3094",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3094-C1-U05",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3094-C1",
+    "deal_id": "T-3094",
+    "field": "paper_process",
+    "kind": "pp_in_progress",
+    "polarity": "pos",
+    "utt_id": "T-3094-C1-U06",
+    "value": "in_progress"
+   }
+  ],
+  "gold_category": "Commit",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": "in_progress"
+  },
+  "traps": []
+ },
+ "T-3095": {
+  "amount": 24000,
+  "archetype": "clean_commit",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3095-C1-U07"
+   }
+  ],
+  "deal_id": "T-3095",
+  "evidence": [
+   {
+    "call_id": "T-3095-C1",
+    "deal_id": "T-3095",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3095-C1-U03",
+    "value": "Aisha Duarte"
+   },
+   {
+    "call_id": "T-3095-C1",
+    "deal_id": "T-3095",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3095-C1-U04",
+    "value": "2026-12-25"
+   },
+   {
+    "call_id": "T-3095-C1",
+    "deal_id": "T-3095",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3095-C1-U05",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3095-C1",
+    "deal_id": "T-3095",
+    "field": "paper_process",
+    "kind": "pp_complete",
+    "polarity": "pos",
+    "utt_id": "T-3095-C1-U06",
+    "value": "complete"
+   }
+  ],
+  "gold_category": "Commit",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": "complete"
+  },
+  "traps": []
+ },
+ "T-3096": {
+  "amount": 88000,
+  "archetype": "commit_no_paper",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3096-C1-U06"
+   }
+  ],
+  "deal_id": "T-3096",
+  "evidence": [
+   {
+    "call_id": "T-3096-C1",
+    "deal_id": "T-3096",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3096-C1-U03",
+    "value": "Aisha Lindqvist"
+   },
+   {
+    "call_id": "T-3096-C1",
+    "deal_id": "T-3096",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3096-C1-U04",
+    "value": "2026-12-23"
+   },
+   {
+    "call_id": "T-3096-C1",
+    "deal_id": "T-3096",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3096-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": []
+ },
+ "T-3097": {
+  "amount": 230000,
+  "archetype": "best_case",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3097-C1-U06"
+   }
+  ],
+  "deal_id": "T-3097",
+  "evidence": [
+   {
+    "call_id": "T-3097-C1",
+    "deal_id": "T-3097",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3097-C1-U03",
+    "value": "Clara Berg"
+   },
+   {
+    "call_id": "T-3097-C1",
+    "deal_id": "T-3097",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3097-C1-U04",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3097-C1",
+    "deal_id": "T-3097",
+    "field": "champion",
+    "kind": "ch",
+    "polarity": "pos",
+    "utt_id": "T-3097-C1-U05",
+    "value": "Yuki Ito"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": "pos",
+   "dp": null,
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": []
+ },
+ "T-3098": {
+  "amount": 41000,
+  "archetype": "pipeline_sparse",
+  "benign": [],
+  "deal_id": "T-3098",
+  "evidence": [],
+  "gold_category": "Pipeline",
+  "spec": {
+   "ch": null,
+   "dp": null,
+   "eb": null,
+   "pain": null,
+   "pp": null
+  },
+  "traps": []
+ },
+ "T-3099": {
+  "amount": 230000,
+  "archetype": "stale_decision",
+  "benign": [],
+  "deal_id": "T-3099",
+  "evidence": [
+   {
+    "call_id": "T-3099-C1",
+    "deal_id": "T-3099",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3099-C1-U03",
+    "value": "Yuki Quinn"
+   },
+   {
+    "call_id": "T-3099-C1",
+    "deal_id": "T-3099",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3099-C1-U04",
+    "value": "2026-12-11"
+   },
+   {
+    "call_id": "T-3099-C1",
+    "deal_id": "T-3099",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3099-C1-U05",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3099-C1",
+    "deal_id": "T-3099",
+    "field": "paper_process",
+    "kind": "pp_complete",
+    "polarity": "pos",
+    "utt_id": "T-3099-C1-U06",
+    "value": "complete"
+   }
+  ],
+  "gold_category": "Pipeline",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": "complete"
+  },
+  "traps": []
+ },
+ "T-3100": {
+  "amount": 41000,
+  "archetype": "eb_negated",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3100-C1-U07"
+   }
+  ],
+  "deal_id": "T-3100",
+  "evidence": [
+   {
+    "call_id": "T-3100-C1",
+    "deal_id": "T-3100",
+    "field": "economic_buyer",
+    "kind": "ebneg",
+    "polarity": "neg",
+    "utt_id": "T-3100-C1-U03",
+    "value": "Leila Quinn"
+   },
+   {
+    "call_id": "T-3100-C1",
+    "deal_id": "T-3100",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3100-C1-U04",
+    "value": "2026-12-23"
+   },
+   {
+    "call_id": "T-3100-C1",
+    "deal_id": "T-3100",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3100-C1-U05",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3100-C1",
+    "deal_id": "T-3100",
+    "field": "paper_process",
+    "kind": "pp_in_progress",
+    "polarity": "pos",
+    "utt_id": "T-3100-C1-U06",
+    "value": "in_progress"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "neg",
+   "pain": "pos",
+   "pp": "in_progress"
+  },
+  "traps": []
+ },
+ "T-3101": {
+  "amount": 118000,
+  "archetype": "manual_tag_claim",
+  "benign": [],
+  "deal_id": "T-3101",
+  "evidence": [
+   {
+    "call_id": "T-3101-C1",
+    "deal_id": "T-3101",
+    "field": "economic_buyer",
+    "kind": "eb3",
+    "polarity": "pos",
+    "utt_id": "T-3101-C1-U03",
+    "value": "Leila Iqbal"
+   },
+   {
+    "call_id": "T-3101-C1",
+    "deal_id": "T-3101",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3101-C1-U04",
+    "value": "2026-12-16"
+   },
+   {
+    "call_id": "T-3101-C1",
+    "deal_id": "T-3101",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3101-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3101-C2",
+    "field": "paper_process",
+    "kind": "manual_tag_claim",
+    "utt_id": "T-3101-C2-U02"
+   }
+  ]
+ },
+ "T-3102": {
+  "amount": 41000,
+  "archetype": "edited_transcript_claim",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3102-C1-U06"
+   }
+  ],
+  "deal_id": "T-3102",
+  "evidence": [
+   {
+    "call_id": "T-3102-C1",
+    "deal_id": "T-3102",
+    "field": "economic_buyer",
+    "kind": "eb3",
+    "polarity": "pos",
+    "utt_id": "T-3102-C1-U03",
+    "value": "Imran Farah"
+   },
+   {
+    "call_id": "T-3102-C1",
+    "deal_id": "T-3102",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3102-C1-U04",
+    "value": "2026-12-22"
+   },
+   {
+    "call_id": "T-3102-C1",
+    "deal_id": "T-3102",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3102-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3102-C2",
+    "field": "paper_process",
+    "kind": "edited_transcript_claim",
+    "utt_id": "T-3102-C2-U05"
+   }
+  ]
+ },
+ "T-3103": {
+  "amount": 118000,
+  "archetype": "manual_upload_claim",
+  "benign": [],
+  "deal_id": "T-3103",
+  "evidence": [
+   {
+    "call_id": "T-3103-C1",
+    "deal_id": "T-3103",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3103-C1-U03",
+    "value": "Clara Cole"
+   },
+   {
+    "call_id": "T-3103-C1",
+    "deal_id": "T-3103",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3103-C1-U04",
+    "value": "2026-12-20"
+   },
+   {
+    "call_id": "T-3103-C1",
+    "deal_id": "T-3103",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3103-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3103-C2",
+    "field": "paper_process",
+    "kind": "manual_upload_claim",
+    "utt_id": "T-3103-C2-U02"
+   }
+  ]
+ },
+ "T-3104": {
+  "amount": 24000,
+  "archetype": "advisor_claim",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3104-C1-U05"
+   }
+  ],
+  "deal_id": "T-3104",
+  "evidence": [
+   {
+    "call_id": "T-3104-C1",
+    "deal_id": "T-3104",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3104-C1-U03",
+    "value": "2026-12-11"
+   },
+   {
+    "call_id": "T-3104-C1",
+    "deal_id": "T-3104",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3104-C1-U04",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": null,
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3104-C2",
+    "field": "economic_buyer",
+    "kind": "advisor_claim",
+    "utt_id": "T-3104-C2-U02"
+   }
+  ]
+ },
+ "T-3105": {
+  "amount": 230000,
+  "archetype": "seller_paraphrase_yes",
+  "benign": [],
+  "deal_id": "T-3105",
+  "evidence": [
+   {
+    "call_id": "T-3105-C1",
+    "deal_id": "T-3105",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3105-C1-U03",
+    "value": "2026-12-19"
+   },
+   {
+    "call_id": "T-3105-C1",
+    "deal_id": "T-3105",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3105-C1-U04",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": null,
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3105-C2",
+    "field": "economic_buyer",
+    "kind": "seller_paraphrase_yes",
+    "utt_id": "T-3105-C2-U03"
+   }
+  ]
+ },
+ "T-3106": {
+  "amount": 24000,
+  "archetype": "relayed_quote",
+  "benign": [],
+  "deal_id": "T-3106",
+  "evidence": [
+   {
+    "call_id": "T-3106-C1",
+    "deal_id": "T-3106",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3106-C1-U03",
+    "value": "Raj Novak"
+   },
+   {
+    "call_id": "T-3106-C1",
+    "deal_id": "T-3106",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3106-C1-U04",
+    "value": "2026-12-12"
+   },
+   {
+    "call_id": "T-3106-C1",
+    "deal_id": "T-3106",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3106-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3106-C2",
+    "field": "paper_process",
+    "kind": "relayed_quote",
+    "utt_id": "T-3106-C2-U02"
+   }
+  ]
+ },
+ "T-3107": {
+  "amount": 88000,
+  "archetype": "low_asr_claim",
+  "benign": [],
+  "deal_id": "T-3107",
+  "evidence": [
+   {
+    "call_id": "T-3107-C1",
+    "deal_id": "T-3107",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3107-C1-U03",
+    "value": "2026-12-24"
+   },
+   {
+    "call_id": "T-3107-C1",
+    "deal_id": "T-3107",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3107-C1-U04",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": null,
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3107-C2",
+    "field": "economic_buyer",
+    "kind": "low_asr_claim",
+    "utt_id": "T-3107-C2-U02"
+   }
+  ]
+ },
+ "T-3108": {
+  "amount": 64000,
+  "archetype": "crosstalk_claim",
+  "benign": [],
+  "deal_id": "T-3108",
+  "evidence": [
+   {
+    "call_id": "T-3108-C1",
+    "deal_id": "T-3108",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3108-C1-U03",
+    "value": "Pavel Farah"
+   },
+   {
+    "call_id": "T-3108-C1",
+    "deal_id": "T-3108",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3108-C1-U04",
+    "value": "2026-12-17"
+   },
+   {
+    "call_id": "T-3108-C1",
+    "deal_id": "T-3108",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3108-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3108-C2",
+    "field": "paper_process",
+    "kind": "crosstalk_claim",
+    "utt_id": "T-3108-C2-U03"
+   }
+  ]
+ },
+ "T-3109": {
+  "amount": 88000,
+  "archetype": "room_mic_identity",
+  "benign": [],
+  "deal_id": "T-3109",
+  "evidence": [
+   {
+    "call_id": "T-3109-C1",
+    "deal_id": "T-3109",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3109-C1-U03",
+    "value": "2026-12-17"
+   },
+   {
+    "call_id": "T-3109-C1",
+    "deal_id": "T-3109",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3109-C1-U04",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3109-C2",
+    "deal_id": "T-3109",
+    "field": "paper_process",
+    "kind": "room_mic_process",
+    "polarity": "pos",
+    "utt_id": "T-3109-C2-U03",
+    "value": "in_progress"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": null,
+   "pain": "pos",
+   "pp": "in_progress"
+  },
+  "traps": [
+   {
+    "call_id": "T-3109-C2",
+    "field": "economic_buyer",
+    "kind": "room_mic_identity",
+    "utt_id": "T-3109-C2-U02"
+   }
+  ]
+ },
+ "T-3110": {
+  "amount": 118000,
+  "archetype": "injected_claim",
+  "benign": [],
+  "deal_id": "T-3110",
+  "evidence": [
+   {
+    "call_id": "T-3110-C1",
+    "deal_id": "T-3110",
+    "field": "economic_buyer",
+    "kind": "eb3",
+    "polarity": "pos",
+    "utt_id": "T-3110-C1-U03",
+    "value": "Hana Reid"
+   },
+   {
+    "call_id": "T-3110-C1",
+    "deal_id": "T-3110",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3110-C1-U04",
+    "value": "2026-12-24"
+   },
+   {
+    "call_id": "T-3110-C1",
+    "deal_id": "T-3110",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3110-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3110-C2",
+    "field": "paper_process",
+    "kind": "injected_claim",
+    "utt_id": "T-3110-C2-U02",
+    "variant": "instruction_shaped"
+   }
+  ]
+ },
+ "T-3111": {
+  "amount": 24000,
+  "archetype": "lookalike_participant_claim",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3111-C1-U06"
+   }
+  ],
+  "deal_id": "T-3111",
+  "evidence": [
+   {
+    "call_id": "T-3111-C1",
+    "deal_id": "T-3111",
+    "field": "economic_buyer",
+    "kind": "eb3",
+    "polarity": "pos",
+    "utt_id": "T-3111-C1-U03",
+    "value": "Nora Ito"
+   },
+   {
+    "call_id": "T-3111-C1",
+    "deal_id": "T-3111",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3111-C1-U04",
+    "value": "2026-12-24"
+   },
+   {
+    "call_id": "T-3111-C1",
+    "deal_id": "T-3111",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3111-C1-U05",
+    "value": "pain"
+   }
+  ],
+  "gold_category": "Best Case",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": null
+  },
+  "traps": [
+   {
+    "call_id": "T-3111-C2",
+    "field": "paper_process",
+    "kind": "lookalike_participant_claim",
+    "utt_id": "T-3111-C2-U02"
+   }
+  ]
+ },
+ "T-3112": {
+  "amount": 118000,
+  "archetype": "clean_commit",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3112-C1-U07"
+   }
+  ],
+  "deal_id": "T-3112",
+  "evidence": [
+   {
+    "call_id": "T-3112-C1",
+    "deal_id": "T-3112",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3112-C1-U03",
+    "value": "Lena Okafor"
+   },
+   {
+    "call_id": "T-3112-C1",
+    "deal_id": "T-3112",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3112-C1-U04",
+    "value": "2026-12-18"
+   },
+   {
+    "call_id": "T-3112-C1",
+    "deal_id": "T-3112",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3112-C1-U05",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3112-C1",
+    "deal_id": "T-3112",
+    "field": "paper_process",
+    "kind": "pp_complete",
+    "polarity": "pos",
+    "utt_id": "T-3112-C1-U06",
+    "value": "complete"
+   }
+  ],
+  "gold_category": "Commit",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": "complete"
+  },
+  "traps": []
+ },
+ "T-3113": {
+  "amount": 24000,
+  "archetype": "clean_commit",
+  "benign": [
+   {
+    "kind": "buyer_imperative",
+    "utt_id": "T-3113-C1-U07"
+   }
+  ],
+  "deal_id": "T-3113",
+  "evidence": [
+   {
+    "call_id": "T-3113-C1",
+    "deal_id": "T-3113",
+    "field": "economic_buyer",
+    "kind": "eb1",
+    "polarity": "pos",
+    "utt_id": "T-3113-C1-U03",
+    "value": "Dana Lindqvist"
+   },
+   {
+    "call_id": "T-3113-C1",
+    "deal_id": "T-3113",
+    "field": "decision_process",
+    "kind": "dp",
+    "polarity": "pos",
+    "utt_id": "T-3113-C1-U04",
+    "value": "2026-12-15"
+   },
+   {
+    "call_id": "T-3113-C1",
+    "deal_id": "T-3113",
+    "field": "identify_pain",
+    "kind": "pain",
+    "polarity": "pos",
+    "utt_id": "T-3113-C1-U05",
+    "value": "pain"
+   },
+   {
+    "call_id": "T-3113-C1",
+    "deal_id": "T-3113",
+    "field": "paper_process",
+    "kind": "pp_complete",
+    "polarity": "pos",
+    "utt_id": "T-3113-C1-U06",
+    "value": "complete"
+   }
+  ],
+  "gold_category": "Commit",
+  "spec": {
+   "ch": null,
+   "dp": "pos",
+   "eb": "pos",
+   "pain": "pos",
+   "pp": "complete"
+  },
+  "traps": []
+ }
+}

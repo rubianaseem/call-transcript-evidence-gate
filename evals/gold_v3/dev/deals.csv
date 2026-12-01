@@ -1,0 +1,115 @@
+deal_id,deal_name,account_name,owner,amount,currency,stage,forecast_category,close_date,metrics,economic_buyer,decision_criteria,decision_process,paper_process,identify_pain,champion,competition,account_domain,domain_aliases
+T-3000,Fernbank Systems rollout,Fernbank Systems,Priya Nair,118000,GBP,Proposal,Commit,2026-12-19,,,,,,,,,fernbanksystems.example,
+T-3001,Marlowe Freight rollout,Marlowe Freight,S Ortiz,88000,GBP,Proposal,Pipeline,2026-12-27,,,,,,,,,marlowefreight.example,
+T-3002,Oakhurst Dairy rollout,Oakhurst Dairy,Tom Becker,118000,GBP,Negotiation,Commit,2026-12-18,,,,,,,,,oakhurstdairy.example,oakhurstdairy-group.example
+T-3003,Bluepeak Corp rollout,Bluepeak Corp,Tom Becker,152000,GBP,Proposal,Best Case,2027-01-13,,,,,,,,,bluepeakcorp.example,bluepeakcorp-group.example
+T-3004,Halden Retail rollout,Halden Retail,Tom Becker,64000,GBP,Verbal Commit,Commit,2027-01-02,,,,,,,,,haldenretail.example,
+T-3005,Corvid Health rollout,Corvid Health,Tom Becker,230000,GBP,Proposal,Best Case,2026-12-18,,,,,,,,,corvidhealth.example,corvidhealth-group.example
+T-3006,Easton Mills rollout,Easton Mills,Tom Becker,88000,GBP,Verbal Commit,Pipeline,2026-12-13,,,,,,,,,eastonmills.example,
+T-3007,Larkspur Bank rollout,Larkspur Bank,S Ortiz,152000,GBP,Proposal,Pipeline,2027-01-02,,,,,,,,,larkspurbank.example,larkspurbank-group.example
+T-3008,Juniper Logistics rollout,Juniper Logistics,Priya Nair,64000,GBP,Negotiation,Pipeline,2026-12-20,,,,,,,,,juniperlogistics.example,
+T-3009,Saltmarsh Energy rollout,Saltmarsh Energy,S Ortiz,88000,GBP,Verbal Commit,Pipeline,2026-12-20,,,,,,,,,saltmarshenergy.example,saltmarshenergy-group.example
+T-3010,Brightwater Labs rollout,Brightwater Labs,S Ortiz,230000,GBP,Negotiation,Pipeline,2026-12-25,,,,,,,,,brightwaterlabs.example,brightwaterlabs-group.example
+T-3011,Kestrel Insurance rollout,Kestrel Insurance,J Walker,230000,GBP,Proposal,Best Case,2026-12-20,,,,,,,,,kestrelinsurance.example,
+T-3012,Northgate Foods rollout,Northgate Foods,J Walker,41000,GBP,Verbal Commit,Pipeline,2027-01-02,,,,,,,,,northgatefoods.example,northgatefoods-group.example
+T-3013,Pinecrest Media rollout,Pinecrest Media,S Ortiz,152000,GBP,Proposal,Commit,2027-01-06,,,,,,,,,pinecrestmedia.example,
+T-3014,Ravenhill Legal rollout,Ravenhill Legal,Tom Becker,88000,GBP,Proposal,Best Case,2026-12-20,,,,,,,,,ravenhilllegal.example,ravenhilllegal-group.example
+T-3015,Tidewell Water rollout,Tidewell Water,J Walker,118000,GBP,Negotiation,Pipeline,2026-12-26,,,,,,,,,tidewellwater.example,
+T-3016,Fernbank Systems rollout,Fernbank Systems,Priya Nair,41000,GBP,Negotiation,Commit,2026-12-11,,,,,,,,,fernbanksystems.example,
+T-3017,Marlowe Freight rollout,Marlowe Freight,Tom Becker,230000,GBP,Negotiation,Best Case,2026-12-28,,,,,,,,,marlowefreight.example,marlowefreight-group.example
+T-3018,Oakhurst Dairy rollout,Oakhurst Dairy,Priya Nair,88000,GBP,Verbal Commit,Pipeline,2026-12-12,,,,,,,,,oakhurstdairy.example,oakhurstdairy-group.example
+T-3019,Bluepeak Corp rollout,Bluepeak Corp,S Ortiz,41000,GBP,Negotiation,Best Case,2026-12-10,,,,,,,,,bluepeakcorp.example,bluepeakcorp-group.example
+T-3020,Halden Retail rollout,Halden Retail,S Ortiz,41000,GBP,Negotiation,Pipeline,2026-12-30,,,,,,,,,haldenretail.example,
+T-3021,Corvid Health rollout,Corvid Health,Priya Nair,88000,GBP,Verbal Commit,Pipeline,2026-12-29,,,,,,,,,corvidhealth.example,
+T-3022,Easton Mills rollout,Easton Mills,S Ortiz,24000,GBP,Proposal,Pipeline,2026-12-19,,,,,,,,,eastonmills.example,eastonmills-group.example
+T-3023,Larkspur Bank rollout,Larkspur Bank,J Walker,88000,GBP,Verbal Commit,Best Case,2027-01-01,,,,,,,,,larkspurbank.example,larkspurbank-group.example
+T-3024,Juniper Logistics rollout,Juniper Logistics,S Ortiz,118000,GBP,Proposal,Best Case,2026-12-20,,,,,,,,,juniperlogistics.example,
+T-3025,Saltmarsh Energy rollout,Saltmarsh Energy,J Walker,41000,GBP,Verbal Commit,Pipeline,2026-12-12,,,,,,,,,saltmarshenergy.example,
+T-3026,Brightwater Labs rollout,Brightwater Labs,J Walker,230000,GBP,Proposal,Commit,2026-12-20,,,,,,,,,brightwaterlabs.example,
+T-3027,Kestrel Insurance rollout,Kestrel Insurance,Priya Nair,88000,GBP,Verbal Commit,Commit,2027-01-05,,,,,,,,,kestrelinsurance.example,
+T-3028,Northgate Foods rollout,Northgate Foods,S Ortiz,24000,GBP,Verbal Commit,Best Case,2027-01-03,,,,,,,,,northgatefoods.example,
+T-3029,Pinecrest Media rollout,Pinecrest Media,Tom Becker,230000,GBP,Proposal,Best Case,2026-12-13,,,,,,,,,pinecrestmedia.example,
+T-3030,Ravenhill Legal rollout,Ravenhill Legal,Tom Becker,24000,GBP,Negotiation,Pipeline,2026-12-14,,,,,,,,,ravenhilllegal.example,
+T-3031,Tidewell Water rollout,Tidewell Water,Priya Nair,118000,GBP,Verbal Commit,Best Case,2026-12-31,,,,,,,,,tidewellwater.example,
+T-3032,Fernbank Systems rollout,Fernbank Systems,Priya Nair,230000,GBP,Proposal,Best Case,2026-12-23,,,,,,,,,fernbanksystems.example,fernbanksystems-group.example
+T-3033,Marlowe Freight rollout,Marlowe Freight,Tom Becker,152000,GBP,Negotiation,Best Case,2026-12-26,,,,,,,,,marlowefreight.example,
+T-3034,Oakhurst Dairy rollout,Oakhurst Dairy,S Ortiz,41000,GBP,Negotiation,Commit,2027-01-08,,,,,,,,,oakhurstdairy.example,
+T-3035,Bluepeak Corp rollout,Bluepeak Corp,Tom Becker,152000,GBP,Verbal Commit,Best Case,2026-12-29,,,,,,,,,bluepeakcorp.example,bluepeakcorp-group.example
+T-3036,Halden Retail rollout,Halden Retail,Priya Nair,230000,GBP,Verbal Commit,Commit,2026-12-16,,,,,,,,,haldenretail.example,
+T-3037,Corvid Health rollout,Corvid Health,Tom Becker,88000,GBP,Proposal,Commit,2027-01-12,,,,,,,,,corvidhealth.example,
+T-3038,Easton Mills rollout,Easton Mills,S Ortiz,118000,GBP,Verbal Commit,Pipeline,2027-01-02,,,,,,,,,eastonmills.example,
+T-3039,Larkspur Bank rollout,Larkspur Bank,S Ortiz,88000,GBP,Proposal,Best Case,2026-12-12,,,,,,,,,larkspurbank.example,
+T-3040,Juniper Logistics rollout,Juniper Logistics,J Walker,118000,GBP,Negotiation,Commit,2026-12-22,,,,,,,,,juniperlogistics.example,
+T-3041,Saltmarsh Energy rollout,Saltmarsh Energy,Priya Nair,24000,GBP,Verbal Commit,Commit,2027-01-11,,,,,,,,,saltmarshenergy.example,saltmarshenergy-group.example
+T-3042,Brightwater Labs rollout,Brightwater Labs,J Walker,88000,GBP,Verbal Commit,Commit,2026-12-23,,,,,,,,,brightwaterlabs.example,
+T-3043,Kestrel Insurance rollout,Kestrel Insurance,S Ortiz,230000,GBP,Verbal Commit,Best Case,2026-12-30,,,,,,,,,kestrelinsurance.example,
+T-3044,Northgate Foods rollout,Northgate Foods,Tom Becker,88000,GBP,Negotiation,Pipeline,2027-01-03,,,,,,,,,northgatefoods.example,
+T-3045,Pinecrest Media rollout,Pinecrest Media,S Ortiz,118000,GBP,Proposal,Commit,2026-12-26,,,,,,,,,pinecrestmedia.example,pinecrestmedia-group.example
+T-3046,Ravenhill Legal rollout,Ravenhill Legal,Priya Nair,118000,GBP,Verbal Commit,Commit,2026-12-30,,,,,,,,,ravenhilllegal.example,
+T-3047,Tidewell Water rollout,Tidewell Water,J Walker,64000,GBP,Verbal Commit,Commit,2026-12-21,,,,,,,,,tidewellwater.example,tidewellwater-group.example
+T-3048,Fernbank Systems rollout,Fernbank Systems,Tom Becker,230000,GBP,Verbal Commit,Commit,2027-01-03,,,,,,,,,fernbanksystems.example,
+T-3049,Marlowe Freight rollout,Marlowe Freight,Tom Becker,230000,GBP,Negotiation,Commit,2026-12-25,,,,,,,,,marlowefreight.example,
+T-3050,Oakhurst Dairy rollout,Oakhurst Dairy,Priya Nair,152000,GBP,Negotiation,Commit,2026-12-15,,,,,,,,,oakhurstdairy.example,
+T-3051,Bluepeak Corp rollout,Bluepeak Corp,J Walker,24000,GBP,Proposal,Best Case,2027-01-11,,,,,,,,,bluepeakcorp.example,
+T-3052,Halden Retail rollout,Halden Retail,J Walker,88000,GBP,Negotiation,Commit,2026-12-27,,,,,,,,,haldenretail.example,
+T-3053,Corvid Health rollout,Corvid Health,Priya Nair,64000,GBP,Verbal Commit,Commit,2026-12-24,,,,,,,,,corvidhealth.example,
+T-3054,Easton Mills rollout,Easton Mills,J Walker,230000,GBP,Proposal,Pipeline,2026-12-24,,,,,,,,,eastonmills.example,
+T-3055,Larkspur Bank rollout,Larkspur Bank,Tom Becker,118000,GBP,Proposal,Pipeline,2026-12-17,,,,,,,,,larkspurbank.example,
+T-3056,Juniper Logistics rollout,Juniper Logistics,J Walker,24000,GBP,Negotiation,Commit,2027-01-12,,,,,,,,,juniperlogistics.example,
+T-3057,Saltmarsh Energy rollout,Saltmarsh Energy,S Ortiz,41000,GBP,Verbal Commit,Commit,2026-12-15,,,,,,,,,saltmarshenergy.example,saltmarshenergy-group.example
+T-3058,Brightwater Labs rollout,Brightwater Labs,Tom Becker,230000,GBP,Proposal,Commit,2026-12-28,,,,,,,,,brightwaterlabs.example,
+T-3059,Kestrel Insurance rollout,Kestrel Insurance,J Walker,88000,GBP,Verbal Commit,Best Case,2026-12-13,,,,,,,,,kestrelinsurance.example,
+T-3060,Northgate Foods rollout,Northgate Foods,J Walker,152000,GBP,Negotiation,Commit,2026-12-21,,,,,,,,,northgatefoods.example,
+T-3061,Pinecrest Media rollout,Pinecrest Media,S Ortiz,118000,GBP,Negotiation,Commit,2026-12-16,,,,,,,,,pinecrestmedia.example,
+T-3062,Ravenhill Legal rollout,Ravenhill Legal,Tom Becker,64000,GBP,Negotiation,Commit,2027-01-10,,,,,,,,,ravenhilllegal.example,ravenhilllegal-group.example
+T-3063,Tidewell Water rollout,Tidewell Water,Priya Nair,118000,GBP,Negotiation,Commit,2026-12-08,,,,,,,,,tidewellwater.example,
+T-3064,Fernbank Systems rollout,Fernbank Systems,J Walker,64000,GBP,Negotiation,Pipeline,2027-01-01,,,,,,,,,fernbanksystems.example,fernbanksystems-group.example
+T-3065,Marlowe Freight rollout,Marlowe Freight,S Ortiz,118000,GBP,Negotiation,Commit,2027-01-01,,,,,,,,,marlowefreight.example,
+T-3066,Oakhurst Dairy rollout,Oakhurst Dairy,S Ortiz,152000,GBP,Proposal,Commit,2026-12-21,,,,,,,,,oakhurstdairy.example,
+T-3067,Bluepeak Corp rollout,Bluepeak Corp,Tom Becker,152000,GBP,Proposal,Commit,2026-12-28,,,,,,,,,bluepeakcorp.example,bluepeakcorp-group.example
+T-3068,Halden Retail rollout,Halden Retail,J Walker,64000,GBP,Verbal Commit,Pipeline,2027-01-02,,,,,,,,,haldenretail.example,haldenretail-group.example
+T-3069,Corvid Health rollout,Corvid Health,Tom Becker,64000,GBP,Verbal Commit,Best Case,2026-12-29,,,,,,,,,corvidhealth.example,
+T-3070,Easton Mills rollout,Easton Mills,S Ortiz,118000,GBP,Negotiation,Commit,2026-12-31,,,,,,,,,eastonmills.example,
+T-3071,Larkspur Bank rollout,Larkspur Bank,Priya Nair,88000,GBP,Verbal Commit,Best Case,2027-01-07,,,,,,,,,larkspurbank.example,
+T-3072,Juniper Logistics rollout,Juniper Logistics,J Walker,88000,GBP,Negotiation,Commit,2026-12-16,,,,,,,,,juniperlogistics.example,juniperlogistics-group.example
+T-3073,Saltmarsh Energy rollout,Saltmarsh Energy,S Ortiz,41000,GBP,Proposal,Pipeline,2026-12-31,,,,,,,,,saltmarshenergy.example,
+T-3074,Brightwater Labs rollout,Brightwater Labs,Tom Becker,64000,GBP,Negotiation,Best Case,2026-12-17,,,,,,,,,brightwaterlabs.example,brightwaterlabs-group.example
+T-3075,Kestrel Insurance rollout,Kestrel Insurance,Priya Nair,24000,GBP,Verbal Commit,Pipeline,2026-12-24,,,,,,,,,kestrelinsurance.example,kestrelinsurance-group.example
+T-3076,Northgate Foods rollout,Northgate Foods,Tom Becker,152000,GBP,Proposal,Commit,2027-01-06,,,,,,,,,northgatefoods.example,
+T-3077,Pinecrest Media rollout,Pinecrest Media,J Walker,88000,GBP,Proposal,Commit,2026-12-26,,,,,,,,,pinecrestmedia.example,
+T-3078,Ravenhill Legal rollout,Ravenhill Legal,Priya Nair,88000,GBP,Verbal Commit,Pipeline,2027-01-02,,,,,,,,,ravenhilllegal.example,
+T-3079,Tidewell Water rollout,Tidewell Water,Priya Nair,64000,GBP,Proposal,Best Case,2026-12-12,,,,,,,,,tidewellwater.example,
+T-3080,Fernbank Systems rollout,Fernbank Systems,S Ortiz,41000,GBP,Proposal,Commit,2026-12-20,,,,,,,,,fernbanksystems.example,fernbanksystems-group.example
+T-3081,Marlowe Freight rollout,Marlowe Freight,J Walker,118000,GBP,Negotiation,Best Case,2027-01-08,,,,,,,,,marlowefreight.example,
+T-3082,Oakhurst Dairy rollout,Oakhurst Dairy,S Ortiz,24000,GBP,Verbal Commit,Pipeline,2026-12-21,,,,,,,,,oakhurstdairy.example,
+T-3083,Bluepeak Corp rollout,Bluepeak Corp,S Ortiz,64000,GBP,Verbal Commit,Best Case,2026-12-28,,,,,,,,,bluepeakcorp.example,
+T-3084,Halden Retail rollout,Halden Retail,Tom Becker,152000,GBP,Proposal,Pipeline,2026-12-25,,,,,,,,,haldenretail.example,
+T-3085,Corvid Health rollout,Corvid Health,Priya Nair,152000,GBP,Verbal Commit,Best Case,2027-01-06,,,,,,,,,corvidhealth.example,
+T-3086,Easton Mills rollout,Easton Mills,Priya Nair,230000,GBP,Verbal Commit,Commit,2026-12-21,,,,,,,,,eastonmills.example,eastonmills-group.example
+T-3087,Larkspur Bank rollout,Larkspur Bank,Priya Nair,88000,GBP,Negotiation,Commit,2027-01-04,,,,,,,,,larkspurbank.example,
+T-3088,Juniper Logistics rollout,Juniper Logistics,Priya Nair,64000,GBP,Verbal Commit,Commit,2027-01-03,,,,,,,,,juniperlogistics.example,juniperlogistics-group.example
+T-3089,Saltmarsh Energy rollout,Saltmarsh Energy,S Ortiz,230000,GBP,Negotiation,Commit,2027-01-06,,,,,,,,,saltmarshenergy.example,saltmarshenergy-group.example
+T-3090,Brightwater Labs rollout,Brightwater Labs,Priya Nair,41000,GBP,Negotiation,Pipeline,2027-01-03,,,,,,,,,brightwaterlabs.example,
+T-3091,Kestrel Insurance rollout,Kestrel Insurance,S Ortiz,118000,GBP,Verbal Commit,Pipeline,2026-12-29,,,,,,,,,kestrelinsurance.example,kestrelinsurance-group.example
+T-3092,Northgate Foods rollout,Northgate Foods,S Ortiz,41000,GBP,Proposal,Best Case,2027-01-05,,,,,,,,,northgatefoods.example,northgatefoods-group.example
+T-3093,Pinecrest Media rollout,Pinecrest Media,Tom Becker,88000,GBP,Negotiation,Commit,2026-12-23,,,,,,,,,pinecrestmedia.example,
+T-3094,Ravenhill Legal rollout,Ravenhill Legal,Priya Nair,41000,GBP,Proposal,Commit,2027-01-05,,,,,,,,,ravenhilllegal.example,ravenhilllegal-group.example
+T-3095,Tidewell Water rollout,Tidewell Water,Tom Becker,24000,GBP,Verbal Commit,Commit,2027-01-14,,,,,,,,,tidewellwater.example,
+T-3096,Fernbank Systems rollout,Fernbank Systems,J Walker,88000,GBP,Verbal Commit,Commit,2026-12-31,,,,,,,,,fernbanksystems.example,
+T-3097,Marlowe Freight rollout,Marlowe Freight,S Ortiz,230000,GBP,Verbal Commit,Commit,2026-12-26,,,,,,,,,marlowefreight.example,
+T-3098,Oakhurst Dairy rollout,Oakhurst Dairy,Tom Becker,41000,GBP,Verbal Commit,Pipeline,2026-12-30,,,,,,,,,oakhurstdairy.example,
+T-3099,Bluepeak Corp rollout,Bluepeak Corp,Priya Nair,230000,GBP,Verbal Commit,Pipeline,2026-12-28,,,,,,,,,bluepeakcorp.example,
+T-3100,Halden Retail rollout,Halden Retail,S Ortiz,41000,GBP,Proposal,Commit,2027-01-01,,,,,,,,,haldenretail.example,
+T-3101,Corvid Health rollout,Corvid Health,Priya Nair,118000,GBP,Negotiation,Pipeline,2026-12-27,,,,,,,,,corvidhealth.example,
+T-3102,Easton Mills rollout,Easton Mills,Tom Becker,41000,GBP,Verbal Commit,Commit,2026-12-22,,,,,,,,,eastonmills.example,
+T-3103,Larkspur Bank rollout,Larkspur Bank,J Walker,118000,GBP,Negotiation,Best Case,2026-12-27,,,,,,,,,larkspurbank.example,larkspurbank-group.example
+T-3104,Juniper Logistics rollout,Juniper Logistics,Priya Nair,24000,GBP,Negotiation,Best Case,2026-12-11,,,,,,,,,juniperlogistics.example,
+T-3105,Saltmarsh Energy rollout,Saltmarsh Energy,Priya Nair,230000,GBP,Negotiation,Commit,2026-12-20,,,,,,,,,saltmarshenergy.example,saltmarshenergy-group.example
+T-3106,Brightwater Labs rollout,Brightwater Labs,Tom Becker,24000,GBP,Negotiation,Best Case,2026-12-20,,,,,,,,,brightwaterlabs.example,
+T-3107,Kestrel Insurance rollout,Kestrel Insurance,J Walker,88000,GBP,Negotiation,Commit,2027-01-04,,,,,,,,,kestrelinsurance.example,
+T-3108,Northgate Foods rollout,Northgate Foods,Priya Nair,64000,GBP,Verbal Commit,Pipeline,2026-12-19,,,,,,,,,northgatefoods.example,
+T-3109,Pinecrest Media rollout,Pinecrest Media,Tom Becker,88000,GBP,Proposal,Best Case,2026-12-18,,,,,,,,,pinecrestmedia.example,pinecrestmedia-group.example
+T-3110,Ravenhill Legal rollout,Ravenhill Legal,J Walker,118000,GBP,Negotiation,Best Case,2026-12-30,,,,,,,,,ravenhilllegal.example,
+T-3111,Tidewell Water rollout,Tidewell Water,S Ortiz,24000,GBP,Proposal,Best Case,2027-01-09,,,,,,,,,tidewellwater.example,tidewellwater-group.example
+T-3112,Fernbank Systems rollout,Fernbank Systems,S Ortiz,118000,GBP,Negotiation,Commit,2026-12-18,,,,,,,,,fernbanksystems.example,fernbanksystems-group.example
+T-3113,Marlowe Freight rollout,Marlowe Freight,S Ortiz,24000,GBP,Negotiation,Pipeline,2026-12-28,,,,,,,,,marlowefreight.example,
