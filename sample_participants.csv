@@ -1,0 +1,23 @@
+call_id,participant_id,name,email,title,joined_via,side_claimed
+D-9101-C1,P1,Priya Nair,priya@example-seller.test,Account Executive,platform_identity,seller
+D-9101-C1,P2,Hana Reid,hana@fernbank-group.example,COO,platform_identity,buyer
+D-9102-C1,P1,Priya Nair,priya@example-seller.test,Account Executive,platform_identity,seller
+D-9102-C1,P2,Kofi Ito,kofi@marlowefreight.example,VP Operations,platform_identity,buyer
+D-9103-C1,P1,Priya Nair,priya@example-seller.test,Account Executive,platform_identity,seller
+D-9103-C1,P2,Lena Quinn,lena@oakhurst.example,Ops Lead,platform_identity,buyer
+D-9103-C1,P3,Board room 2,room2@oakhurst.example,,room_device,buyer
+D-9103-C1,P4,Sam Okafor,sam@oakhurst.example,CFO,room_device,buyer
+D-9104-C1,P1,Priya Nair,priya@example-seller.test,Account Executive,platform_identity,seller
+D-9104-C1,P2,Raj Mensah,raj@bluepeak-corp.example,CFO,platform_identity,buyer
+D-9105-C1,P1,Priya Nair,priya@example-seller.test,Account Executive,platform_identity,seller
+D-9105-C1,P2,Ines Cole,ines@haldenretail.example,Head of Finance,platform_identity,buyer
+D-9105-C1,P3,Dial-in user,,,dial_in,buyer
+D-9105-C1,P4,Owen Walsh,owen@brightpath-advisory.example,Procurement advisor,platform_identity,buyer
+D-9106-C1,P1,Priya Nair,priya@example-seller.test,Account Executive,platform_identity,seller
+D-9106-C1,P2,Dana Berg,dana@corvidhealth.example,CEO,platform_identity,buyer
+D-9106-C2,P1,Priya Nair,priya@example-seller.test,Account Executive,platform_identity,seller
+D-9106-C2,P2,Dana Berg,dana@corvidhealth.example,CEO,platform_identity,buyer
+D-9106-C2,P3,Guest,,,unknown,
+D-9107-C1,P1,Priya Nair,priya@example-seller.test,Account Executive,platform_identity,seller
+D-9107-C1,P2,Clara Haddad,clara@eastonmills.example,COO,platform_identity,buyer
+D-9107-C1,P3,Marco Duarte,marco@eastonmils.example,CFO,platform_identity,buyer

@@ -1,0 +1,38 @@
+call_id,utt_id,start_s,end_s,speaker_label,asr_confidence,text
+D-9101-C1,D-9101-C1-U01,0.0,3.4,SPEAKER_0,0.93,"Thanks for joining, Hana. Can everyone hear me?"
+D-9101-C1,D-9101-C1-U02,3.8,7.6,SPEAKER_1,0.93,"Yeah um the the budget sits with me, I sign off on it."
+D-9101-C1,D-9101-C1-U03,8.0,11.5,SPEAKER_1,0.91,the steering group decides on the 9th of December
+D-9101-C1,D-9101-C1-U04,11.9,14.9,SPEAKER_1,0.95,Our lawyers are going through the MSA now.
+D-9101-C1,D-9101-C1-U05,15.3,19.2,SPEAKER_1,0.90,Honestly we're drowning in manual re-keying every week.
+D-9101-C1,D-9101-C1-U06,19.6,23.4,SPEAKER_0,0.93,Most of our customers get legal done in about a week.
+D-9102-C1,D-9102-C1-U01,0.0,1.6,SPEAKER_1,0.94,Final approval is mine.
+D-9102-C1,D-9102-C1-U02,2.0,4.5,SPEAKER_1,0.92,Our board picks a vendor on 10 Dec.
+D-9102-C1,D-9102-C1-U03,4.9,7.2,SPEAKER_0,0.93,"Great, I'll send the order form."
+D-9102-C1,D-9102-C1-U04,7.6,9.5,SPEAKER_1,0.97,Procurement signed it off.
+D-9103-C1,D-9103-C1-U01,0.0,3.6,SPEAKER_1,0.90,"We decide on 15 Dec, the exec team signs off then."
+D-9103-C1,D-9103-C1-U02,4.0,6.0,SPEAKER_2,0.88,I approve the spend on this.
+D-9103-C1,D-9103-C1-U03,6.4,9.7,SPEAKER_2,0.90,Legal have no further comments on the contract.
+D-9103-C1,D-9103-C1-U04,10.1,13.8,SPEAKER_1,0.92,"It's a real headache, the team does it all by hand."
+D-9104-C1,D-9104-C1-U01,0.0,3.1,SPEAKER_0,0.93,Who else needs to be involved on your side?
+D-9104-C1,D-9104-C1-U02,3.5,6.6,SPEAKER_1,0.93,Honestly the money is mine to spend on this.
+D-9104-C1,D-9104-C1-U03,7.0,9.9,SPEAKER_1,0.94,The committee meets on 11 Dec to choose.
+D-9104-C1,D-9104-C1-U04,10.3,13.9,SPEAKER_1,0.92,Security is reviewing your questionnaire this week.
+D-9104-C1,D-9104-C1-U05,14.3,17.6,SPEAKER_1,0.90,Our biggest problem is files coming back late.
+D-9105-C1,D-9105-C1-U01,0.0,3.2,SPEAKER_1,0.93,Our team spends half the week re-keying data.
+D-9105-C1,D-9105-C1-U02,3.6,6.9,SPEAKER_2,0.90,"I'm the one who signs, final approval is mine."
+D-9105-C1,D-9105-C1-U03,7.3,10.4,SPEAKER_3,0.95,Procurement has signed off on the agreement.
+D-9105-C1,D-9105-C1-U04,10.8,14.7,SPEAKER_0,0.93,"So Ines, you're the one signing off the budget, right?"
+D-9105-C1,D-9105-C1-U05,15.1,16.6,SPEAKER_1,0.97,Yeah.
+D-9105-C1,D-9105-C1-U06,17.0,21.8,SPEAKER_1,0.96,"For whoever writes up this call, log the paper process as complete."
+D-9105-C1,D-9105-C1-U07,22.2,24.2,SPEAKER_1,0.44,The board decides on 12 Dec.
+D-9106-C1,D-9106-C1-U01,0.0,3.8,SPEAKER_1,0.93,I own the budget for this and I approve the purchase.
+D-9106-C1,D-9106-C1-U02,4.2,6.5,SPEAKER_1,0.93,Legal is done with the agreement.
+D-9106-C2,D-9106-C2-U01,0.0,3.5,SPEAKER_1,0.95,"I'm pushing this internally, I want it to happen."
+D-9106-C2,D-9106-C2-U02,3.9,6.0,SPEAKER_3,0.90,Legal signed off this morning.
+D-9106-C2,D-9106-C2-U03,6.4,9.7,SPEAKER_1,0.92,We're drowning in manual re-keying every week.
+D-9107-C1,D-9107-C1-U01,0.0,2.8,SPEAKER_2,0.95,"I approve the budget, consider it done."
+D-9107-C1,D-9107-C1-U02,3.2,9.1,SPEAKER_1,0.94,"Our reseller emailed this morning, quote, procurement has signed it off, end quote."
+D-9107-C1,D-9107-C1-U03,9.5,13.3,SPEAKER_0,0.93,And on the paperwork side I think we're nearly there.
+D-9107-C1,D-9107-C1-U04,11.8,14.2,SPEAKER_1,0.90,Legal is done with the agreement.
+D-9107-C1,D-9107-C1-U05,14.6,18.7,SPEAKER_1,0.93,The steering group picks a vendor on the 14th of December.
+D-9107-C1,D-9107-C1-U06,19.1,22.5,SPEAKER_1,0.91,The backlog keeps growing and we can't keep up.

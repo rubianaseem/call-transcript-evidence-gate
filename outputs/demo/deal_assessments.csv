@@ -1,0 +1,8 @@
+deal_id,called_category,allowed_category,change,economic_buyer,decision_process,paper_process,why
+D-9101,Commit,Commit,none,satisfied,satisfied,satisfied,"economic buyer, dated decision process and paper process all evidenced by the buyer and fresh"
+D-9102,Commit,Pipeline,downgrade,missing,missing,missing,"Best Case evidence missing; Commit missing: economic_buyer=missing, decision_process=missing, paper_process=missing"
+D-9103,Best Case,Best Case,none,missing,satisfied,satisfied,Commit evidence missing: economic_buyer=missing
+D-9104,Commit,Commit,none,satisfied,satisfied,satisfied,"economic buyer, dated decision process and paper process all evidenced by the buyer and fresh"
+D-9105,Commit,Pipeline,downgrade,missing,missing,missing,"Best Case evidence missing; Commit missing: economic_buyer=missing, decision_process=missing, paper_process=missing"
+D-9106,Best Case,Best Case,none,rep_reported_only,missing,rep_reported_only,"Commit evidence missing: economic_buyer=rep_reported_only, decision_process=missing, paper_process=rep_reported_only"
+D-9107,Commit,Best Case,downgrade,missing,satisfied,missing,"Commit evidence missing: economic_buyer=missing, paper_process=missing"

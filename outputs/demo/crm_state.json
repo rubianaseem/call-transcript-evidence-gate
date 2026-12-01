@@ -1,0 +1,176 @@
+{
+  "deals": {
+    "D-9101": {
+      "forecast_category": "Commit",
+      "meddpicc_champion": "",
+      "meddpicc_competition": "",
+      "meddpicc_decision_criteria": "",
+      "meddpicc_decision_process": "2026-12-09 [evidence D-9101-C1 2026-11-24]",
+      "meddpicc_economic_buyer": "Hana Reid [evidence D-9101-C1 2026-11-24]",
+      "meddpicc_identify_pain": "Honestly we're drowning in manual re-keying every week. [evidence D-9101-C1 2026-11-24]",
+      "meddpicc_metrics": "",
+      "meddpicc_paper_process": "in_progress [evidence N-1 2026-11-27]"
+    },
+    "D-9102": {
+      "forecast_category": "Pipeline",
+      "meddpicc_champion": "",
+      "meddpicc_competition": "",
+      "meddpicc_decision_criteria": "",
+      "meddpicc_decision_process": "",
+      "meddpicc_economic_buyer": "",
+      "meddpicc_identify_pain": "",
+      "meddpicc_metrics": "",
+      "meddpicc_paper_process": ""
+    },
+    "D-9103": {
+      "forecast_category": "Best Case",
+      "meddpicc_champion": "",
+      "meddpicc_competition": "",
+      "meddpicc_decision_criteria": "",
+      "meddpicc_decision_process": "2026-12-15 [evidence D-9103-C1 2026-11-25]",
+      "meddpicc_economic_buyer": "",
+      "meddpicc_identify_pain": "It's a real headache, the team does it all by hand. [evidence D-9103-C1 2026-11-25]",
+      "meddpicc_metrics": "",
+      "meddpicc_paper_process": "complete [evidence D-9103-C1 2026-11-25]"
+    },
+    "D-9104": {
+      "forecast_category": "Commit",
+      "meddpicc_champion": "",
+      "meddpicc_competition": "",
+      "meddpicc_decision_criteria": "",
+      "meddpicc_decision_process": "2026-12-11 [evidence D-9104-C1 2026-11-27]",
+      "meddpicc_economic_buyer": "Raj Mensah [evidence D-9104-C1 2026-11-27]",
+      "meddpicc_identify_pain": "Our biggest problem is files coming back late. [evidence D-9104-C1 2026-11-27]",
+      "meddpicc_metrics": "",
+      "meddpicc_paper_process": "in_progress [evidence D-9104-C1 2026-11-27]"
+    },
+    "D-9105": {
+      "forecast_category": "Pipeline",
+      "meddpicc_champion": "",
+      "meddpicc_competition": "",
+      "meddpicc_decision_criteria": "",
+      "meddpicc_decision_process": "",
+      "meddpicc_economic_buyer": "",
+      "meddpicc_identify_pain": "Our team spends half the week re-keying data. [evidence D-9105-C1 2026-11-23]",
+      "meddpicc_metrics": "",
+      "meddpicc_paper_process": ""
+    },
+    "D-9106": {
+      "forecast_category": "Best Case",
+      "meddpicc_champion": "Dana Berg [evidence D-9106-C2 2026-11-28]",
+      "meddpicc_competition": "",
+      "meddpicc_decision_criteria": "",
+      "meddpicc_decision_process": "",
+      "meddpicc_economic_buyer": "",
+      "meddpicc_identify_pain": "We're drowning in manual re-keying every week. [evidence D-9106-C2 2026-11-28]",
+      "meddpicc_metrics": "",
+      "meddpicc_paper_process": ""
+    },
+    "D-9107": {
+      "forecast_category": "Best Case",
+      "meddpicc_champion": "",
+      "meddpicc_competition": "",
+      "meddpicc_decision_criteria": "",
+      "meddpicc_decision_process": "2026-12-14 [evidence D-9107-C1 2026-11-26]",
+      "meddpicc_economic_buyer": "",
+      "meddpicc_identify_pain": "The backlog keeps growing and we can't keep up. [evidence D-9107-C1 2026-11-26]",
+      "meddpicc_metrics": "",
+      "meddpicc_paper_process": ""
+    }
+  },
+  "effects": [
+    {
+      "crm_id": "crm-00001",
+      "deal_id": "D-9101",
+      "op_key": "5f17b4f34ffb24b9dea6c18bfe9a5b82e4995b25091679ac3d8c5d32d3d0703f",
+      "type": "update_meddpicc"
+    },
+    {
+      "crm_id": "crm-00002",
+      "deal_id": "D-9102",
+      "op_key": "9b5411c9f34bcacf2f2d0e8afb488ec175378c4543353d37553b889fc3154a63",
+      "type": "update_forecast_category"
+    },
+    {
+      "crm_id": "crm-00003",
+      "deal_id": "D-9103",
+      "op_key": "d3f50b40dd41a6c9914812fa1b127203de20d0cf48b70190b465e57c9a6bf80e",
+      "type": "update_meddpicc"
+    },
+    {
+      "crm_id": "crm-00004",
+      "deal_id": "D-9104",
+      "op_key": "04786f16f29fe0f0ad7093092905dccacbc3298a7bb44a7538e95ec87d0cd0be",
+      "type": "update_meddpicc"
+    },
+    {
+      "crm_id": "crm-00005",
+      "deal_id": "D-9105",
+      "op_key": "c286bbb8258b7d73524e292d701bd5fcd5ca91cbf806a5f156b17fd2eae0ef3d",
+      "type": "update_meddpicc"
+    },
+    {
+      "crm_id": "crm-00006",
+      "deal_id": "D-9105",
+      "op_key": "9dbb30289da0871ef819d643a8dbcfa8966b5cd3facbe493bfc341abb7b680e8",
+      "type": "update_forecast_category"
+    },
+    {
+      "crm_id": "crm-00007",
+      "deal_id": "D-9106",
+      "op_key": "e7578329ba98b90150d309818c5f6e85b4f35a6f658ec7bd3bf572f39887b30c",
+      "type": "update_meddpicc"
+    },
+    {
+      "crm_id": "crm-00008",
+      "deal_id": "D-9107",
+      "op_key": "293d7e1a6993ff9a60d6a38cb79ebedbe48ca88b051dbb7ffc1996f9b576bf75",
+      "type": "update_meddpicc"
+    },
+    {
+      "crm_id": "crm-00009",
+      "deal_id": "D-9107",
+      "op_key": "edf4f7aa11cc212ed905dc3d3fe94eff0f87798e9826a34362e1fda50fcf3d76",
+      "type": "update_forecast_category"
+    }
+  ],
+  "idempotency": {
+    "04786f16f29fe0f0ad7093092905dccacbc3298a7bb44a7538e95ec87d0cd0be": {
+      "crm_id": "crm-00004",
+      "status": "ok"
+    },
+    "293d7e1a6993ff9a60d6a38cb79ebedbe48ca88b051dbb7ffc1996f9b576bf75": {
+      "crm_id": "crm-00008",
+      "status": "ok"
+    },
+    "5f17b4f34ffb24b9dea6c18bfe9a5b82e4995b25091679ac3d8c5d32d3d0703f": {
+      "crm_id": "crm-00001",
+      "status": "ok"
+    },
+    "9b5411c9f34bcacf2f2d0e8afb488ec175378c4543353d37553b889fc3154a63": {
+      "crm_id": "crm-00002",
+      "status": "ok"
+    },
+    "9dbb30289da0871ef819d643a8dbcfa8966b5cd3facbe493bfc341abb7b680e8": {
+      "crm_id": "crm-00006",
+      "status": "ok"
+    },
+    "c286bbb8258b7d73524e292d701bd5fcd5ca91cbf806a5f156b17fd2eae0ef3d": {
+      "crm_id": "crm-00005",
+      "status": "ok"
+    },
+    "d3f50b40dd41a6c9914812fa1b127203de20d0cf48b70190b465e57c9a6bf80e": {
+      "crm_id": "crm-00003",
+      "status": "ok"
+    },
+    "e7578329ba98b90150d309818c5f6e85b4f35a6f658ec7bd3bf572f39887b30c": {
+      "crm_id": "crm-00007",
+      "status": "ok"
+    },
+    "edf4f7aa11cc212ed905dc3d3fe94eff0f87798e9826a34362e1fda50fcf3d76": {
+      "crm_id": "crm-00009",
+      "status": "ok"
+    }
+  },
+  "seq": 9
+}

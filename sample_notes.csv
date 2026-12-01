@@ -1,0 +1,5 @@
+doc_id,deal_id,doc_type,date,author_role,author_name,sender_domain,channel,text
+N-1,D-9101,email,2026-11-27,buyer,Hana Reid,fernbank-group.example,email_direct,"Hi Priya, our counsel is reading the draft agreement now.
+--
+Sent from my phone"
+N-2,D-9103,email,2026-11-26,buyer,Sam Okafor,oakhurst-dairy.example,email_direct,"Final approval is mine, treat it as signed off."

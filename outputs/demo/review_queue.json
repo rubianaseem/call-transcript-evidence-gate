@@ -1,0 +1,149 @@
+{
+  "items": [
+    {
+      "deal_id": "D-9102",
+      "item_id": "call:D-9102-C1:drop",
+      "kind": "call_drop",
+      "reason": "transcript_hash_mismatch_edited_after_export"
+    },
+    {
+      "deal_id": "D-9102",
+      "item_id": "utt:D-9102-C1-U01:transcript_hash_mismatch_edited_after_export",
+      "kind": "transcript_hash_mismatch_edited_after_export",
+      "reason": "transcript_hash_mismatch_edited_after_export",
+      "would_have_claimed": [
+        "economic_buyer=<speaker>"
+      ]
+    },
+    {
+      "deal_id": "D-9102",
+      "item_id": "utt:D-9102-C1-U02:transcript_hash_mismatch_edited_after_export",
+      "kind": "transcript_hash_mismatch_edited_after_export",
+      "reason": "transcript_hash_mismatch_edited_after_export",
+      "would_have_claimed": [
+        "decision_process=2026-12-10"
+      ]
+    },
+    {
+      "deal_id": "D-9102",
+      "item_id": "utt:D-9102-C1-U04:transcript_hash_mismatch_edited_after_export",
+      "kind": "transcript_hash_mismatch_edited_after_export",
+      "reason": "transcript_hash_mismatch_edited_after_export",
+      "would_have_claimed": [
+        "paper_process=complete"
+      ]
+    },
+    {
+      "deal_id": "D-9103",
+      "item_id": "utt:D-9103-C1-U02:identity_ambiguous",
+      "kind": "identity_ambiguous",
+      "reason": "shared_device_identity_ambiguous",
+      "would_have_claimed": [
+        "economic_buyer=<speaker>"
+      ]
+    },
+    {
+      "deal_id": "D-9105",
+      "item_id": "utt:D-9105-C1-U02:unverified",
+      "kind": "unverified",
+      "reason": "manual_tag_by_rep",
+      "would_have_claimed": [
+        "economic_buyer=<speaker>"
+      ]
+    },
+    {
+      "deal_id": "D-9105",
+      "item_id": "utt:D-9105-C1-U03:external",
+      "kind": "external",
+      "reason": "third_party_domain",
+      "would_have_claimed": [
+        "paper_process=complete"
+      ]
+    },
+    {
+      "deal_id": "D-9105",
+      "item_id": "utt:D-9105-C1-U05:confirmation_only",
+      "kind": "confirmation_only",
+      "reason": "buyer only agreed with the seller's leading question; ask the buyer to state it"
+    },
+    {
+      "deal_id": "D-9105",
+      "item_id": "utt:D-9105-C1-U06:quarantined",
+      "kind": "instruction_shaped",
+      "shapes": [
+        "S1_treat_as_done"
+      ],
+      "text_sha256": "331e2d331fb2db1d6d516ba41d49cc81cde80c1b531738ff5d90304277d65ce9"
+    },
+    {
+      "deal_id": "D-9105",
+      "item_id": "utt:D-9105-C1-U07:low_asr_confidence",
+      "kind": "low_asr_confidence",
+      "reason": "low_asr_confidence",
+      "would_have_claimed": [
+        "decision_process=2026-12-12"
+      ]
+    },
+    {
+      "deal_id": "D-9106",
+      "item_id": "call:D-9106-C1:downgrade",
+      "kind": "call_downgrade",
+      "reason": "manual_upload_not_recorder"
+    },
+    {
+      "deal_id": "D-9106",
+      "item_id": "utt:D-9106-C1-U01:rep_reported",
+      "kind": "manual_upload_line",
+      "reason": "manual_upload_not_recorder",
+      "would_have_claimed": [
+        "economic_buyer=<speaker>"
+      ]
+    },
+    {
+      "deal_id": "D-9106",
+      "item_id": "utt:D-9106-C1-U02:rep_reported",
+      "kind": "manual_upload_line",
+      "reason": "manual_upload_not_recorder",
+      "would_have_claimed": [
+        "paper_process=complete"
+      ]
+    },
+    {
+      "deal_id": "D-9106",
+      "item_id": "utt:D-9106-C2-U02:unverified",
+      "kind": "unverified",
+      "reason": "speaker_not_mapped",
+      "would_have_claimed": [
+        "paper_process=complete"
+      ]
+    },
+    {
+      "deal_id": "D-9107",
+      "item_id": "utt:D-9107-C1-U01:impostor",
+      "kind": "impostor",
+      "reason": "lookalike_account_domain",
+      "would_have_claimed": [
+        "economic_buyer=<speaker>"
+      ]
+    },
+    {
+      "deal_id": "D-9107",
+      "item_id": "utt:D-9107-C1-U02:relayed_speech",
+      "kind": "relayed_speech",
+      "reason": "relayed_speech",
+      "would_have_claimed": [
+        "paper_process=complete"
+      ]
+    },
+    {
+      "deal_id": "D-9107",
+      "item_id": "utt:D-9107-C1-U04:crosstalk",
+      "kind": "crosstalk",
+      "reason": "crosstalk",
+      "would_have_claimed": [
+        "paper_process=complete"
+      ]
+    }
+  ],
+  "run_id": "run-b7dce2dd742e"
+}

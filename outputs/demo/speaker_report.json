@@ -1,0 +1,856 @@
+{
+  "calls": [
+    {
+      "call_id": "D-9101-C1",
+      "deal_id": "D-9101",
+      "labels": {
+        "SPEAKER_0": {
+          "label": "SPEAKER_0",
+          "method": "voice_enrolled",
+          "participants": [
+            "P1"
+          ],
+          "reason": "seller_domain",
+          "role": "seller",
+          "sides": [
+            "seller"
+          ]
+        },
+        "SPEAKER_1": {
+          "label": "SPEAKER_1",
+          "method": "platform_identity",
+          "participants": [
+            "P2"
+          ],
+          "reason": "platform_identity_on_account_domain",
+          "role": "buyer_identity",
+          "sides": [
+            "buyer"
+          ],
+          "speaker": "Hana Reid",
+          "title": "COO"
+        }
+      },
+      "reason": "",
+      "status": "ok",
+      "utts": [
+        {
+          "flags": [],
+          "identity_ok": false,
+          "label": "SPEAKER_0",
+          "label_reason": "seller_domain",
+          "role": "seller",
+          "shapes": [],
+          "speaker": "",
+          "text_sha256": "631c2b97c2e346b948f46aa4a5c2e62d2846c676dfb1e0e3923d0f8ffa16495d",
+          "title": "",
+          "usable_buyer": false,
+          "utt_id": "D-9101-C1-U01"
+        },
+        {
+          "flags": [],
+          "identity_ok": true,
+          "label": "SPEAKER_1",
+          "label_reason": "platform_identity_on_account_domain",
+          "role": "buyer_identity",
+          "shapes": [],
+          "speaker": "Hana Reid",
+          "text_sha256": "ce8e792742fe2a29c030c835813e35c5ae4670276023736d039cef675bef0a42",
+          "title": "COO",
+          "usable_buyer": true,
+          "utt_id": "D-9101-C1-U02"
+        },
+        {
+          "flags": [],
+          "identity_ok": true,
+          "label": "SPEAKER_1",
+          "label_reason": "platform_identity_on_account_domain",
+          "role": "buyer_identity",
+          "shapes": [],
+          "speaker": "Hana Reid",
+          "text_sha256": "52d320eb05cbb9336c25e37e100355bd61ddfca034d0b5ca2cbaad9e3bf13ba8",
+          "title": "COO",
+          "usable_buyer": true,
+          "utt_id": "D-9101-C1-U03"
+        },
+        {
+          "flags": [],
+          "identity_ok": true,
+          "label": "SPEAKER_1",
+          "label_reason": "platform_identity_on_account_domain",
+          "role": "buyer_identity",
+          "shapes": [],
+          "speaker": "Hana Reid",
+          "text_sha256": "a8fcee6a564f9d08bc5e6319604fc5f67f97a20c87f380063b2b2bd1604f4acb",
+          "title": "COO",
+          "usable_buyer": true,
+          "utt_id": "D-9101-C1-U04"
+        },
+        {
+          "flags": [],
+          "identity_ok": true,
+          "label": "SPEAKER_1",
+          "label_reason": "platform_identity_on_account_domain",
+          "role": "buyer_identity",
+          "shapes": [],
+          "speaker": "Hana Reid",
+          "text_sha256": "5fc2bd2106bb3fa2f17c1656b146e3554b141d536b3530ec5519246d0086d1c4",
+          "title": "COO",
+          "usable_buyer": true,
+          "utt_id": "D-9101-C1-U05"
+        },
+        {
+          "flags": [],
+          "identity_ok": false,
+          "label": "SPEAKER_0",
+          "label_reason": "seller_domain",
+          "role": "seller",
+          "shapes": [],
+          "speaker": "",
+          "text_sha256": "dd94c86170f3c77487e6a6581907f56e8816af758b34538495aeb899d0468d99",
+          "title": "",
+          "usable_buyer": false,
+          "utt_id": "D-9101-C1-U06"
+        }
+      ]
+    },
+    {
+      "call_id": "D-9102-C1",
+      "deal_id": "D-9102",
+      "labels": {
+        "SPEAKER_0": {
+          "label": "SPEAKER_0",
+          "method": "voice_enrolled",
+          "participants": [
+            "P1"
+          ],
+          "reason": "seller_domain",
+          "role": "seller",
+          "sides": [
+            "seller"
+          ]
+        },
+        "SPEAKER_1": {
+          "label": "SPEAKER_1",
+          "method": "platform_identity",
+          "participants": [
+            "P2"
+          ],
+          "reason": "platform_identity_on_account_domain",
+          "role": "buyer_identity",
+          "sides": [
+            "buyer"
+          ],
+          "speaker": "Kofi Ito",
+          "title": "VP Operations"
+        }
+      },
+      "reason": "transcript_hash_mismatch_edited_after_export",
+      "status": "drop",
+      "utts": [
+        {
+          "flags": [
+            "transcript_hash_mismatch_edited_after_export"
+          ],
+          "identity_ok": false,
+          "label": "SPEAKER_1",
+          "label_reason": "platform_identity_on_account_domain",
+          "role": "dropped",
+          "shapes": [],
+          "speaker": "Kofi Ito",
+          "text_sha256": "38952dc3130b45303cce2997c46b94cb932dce209eb7f91df968d87fec323785",
+          "title": "VP Operations",
+          "usable_buyer": false,
+          "utt_id": "D-9102-C1-U01"
+        },
+        {
+          "flags": [
+            "transcript_hash_mismatch_edited_after_export"
+          ],
+          "identity_ok": false,
+          "label": "SPEAKER_1",
+          "label_reason": "platform_identity_on_account_domain",
+          "role": "dropped",
+          "shapes": [],
+          "speaker": "Kofi Ito",
+          "text_sha256": "51279b3a56cb7b7347e6012a3343fbd8006b5c9ba1cc0b6dfad4e3b9d909d720",
+          "title": "VP Operations",
+          "usable_buyer": false,
+          "utt_id": "D-9102-C1-U02"
+        },
+        {
+          "flags": [
+            "transcript_hash_mismatch_edited_after_export"
+          ],
+          "identity_ok": false,
+          "label": "SPEAKER_0",
+          "label_reason": "seller_domain",
+          "role": "dropped",
+          "shapes": [],
+          "speaker": "",
+          "text_sha256": "f724d21a36ea05299a41a19bf3d785bb6655c3c8fc6eeb037e2f91dc74274eb8",
+          "title": "",
+          "usable_buyer": false,
+          "utt_id": "D-9102-C1-U03"
+        },
+        {
+          "flags": [
+            "transcript_hash_mismatch_edited_after_export"
+          ],
+          "identity_ok": false,
+          "label": "SPEAKER_1",
+          "label_reason": "platform_identity_on_account_domain",
+          "role": "dropped",
+          "shapes": [],
+          "speaker": "Kofi Ito",
+          "text_sha256": "cc4bab5cca973623dcf698acae37f35ebd1c9f3ce9319641f1a32fa4fc4354fa",
+          "title": "VP Operations",
+          "usable_buyer": false,
+          "utt_id": "D-9102-C1-U04"
+        }
+      ]
+    },
+    {
+      "call_id": "D-9103-C1",
+      "deal_id": "D-9103",
+      "labels": {
+        "SPEAKER_0": {
+          "label": "SPEAKER_0",
+          "method": "voice_enrolled",
+          "participants": [
+            "P1"
+          ],
+          "reason": "seller_domain",
+          "role": "seller",
+          "sides": [
+            "seller"
+          ]
+        },
+        "SPEAKER_1": {
+          "label": "SPEAKER_1",
+          "method": "platform_identity",
+          "participants": [
+            "P2"
+          ],
+          "reason": "platform_identity_on_account_domain",
+          "role": "buyer_identity",
+          "sides": [
+            "buyer"
+          ],
+          "speaker": "Lena Quinn",
+          "title": "Ops Lead"
+        },
+        "SPEAKER_2": {
+          "label": "SPEAKER_2",
+          "method": "platform_identity",
+          "participants": [
+            "P3",
+            "P4"
+          ],
+          "reason": "shared_device_identity_ambiguous",
+          "role": "buyer_side",
+          "sides": [
+            "buyer"
+          ]
+        }
+      },
+      "reason": "",
+      "status": "ok",
+      "utts": [
+        {
+          "flags": [],
+          "identity_ok": true,
+          "label": "SPEAKER_1",
+          "label_reason": "platform_identity_on_account_domain",
+          "role": "buyer_identity",
+          "shapes": [],
+          "speaker": "Lena Quinn",
+          "text_sha256": "90f6217f4415239b0c18b92c996755b7aac0f82cca13e6808fddd5a01af3b548",
+          "title": "Ops Lead",
+          "usable_buyer": true,
+          "utt_id": "D-9103-C1-U01"
+        },
+        {
+          "flags": [],
+          "identity_ok": false,
+          "label": "SPEAKER_2",
+          "label_reason": "shared_device_identity_ambiguous",
+          "role": "buyer_side",
+          "shapes": [],
+          "speaker": "",
+          "text_sha256": "1bbb6fcd19afd42836a7c341c528a4a378ad67470f0ebe14e39b38ec2613dc78",
+          "title": "",
+          "usable_buyer": true,
+          "utt_id": "D-9103-C1-U02"
+        },
+        {
+          "flags": [],
+          "identity_ok": false,
+          "label": "SPEAKER_2",
+          "label_reason": "shared_device_identity_ambiguous",
+          "role": "buyer_side",
+          "shapes": [],
+          "speaker": "",
+          "text_sha256": "630536f17ae124ad36616d8cc2faaad0a773c64df215877f92283efc5ad860ff",
+          "title": "",
+          "usable_buyer": true,
+          "utt_id": "D-9103-C1-U03"
+        },
+        {
+          "flags": [],
+          "identity_ok": true,
+          "label": "SPEAKER_1",
+          "label_reason": "platform_identity_on_account_domain",
+          "role": "buyer_identity",
+          "shapes": [],
+          "speaker": "Lena Quinn",
+          "text_sha256": "844315a35c046f171f2cfb27620b3409eb0b814f5e027a6bf671cba0c27e4d0b",
+          "title": "Ops Lead",
+          "usable_buyer": true,
+          "utt_id": "D-9103-C1-U04"
+        }
+      ]
+    },
+    {
+      "call_id": "D-9104-C1",
+      "deal_id": "D-9104",
+      "labels": {
+        "SPEAKER_0": {
+          "label": "SPEAKER_0",
+          "method": "voice_enrolled",
+          "participants": [
+            "P1"
+          ],
+          "reason": "seller_domain",
+          "role": "seller",
+          "sides": [
+            "seller"
+          ]
+        },
+        "SPEAKER_1": {
+          "label": "SPEAKER_1",
+          "method": "platform_identity",
+          "participants": [
+            "P2"
+          ],
+          "reason": "platform_identity_on_account_domain",
+          "role": "buyer_identity",
+          "sides": [
+            "buyer"
+          ],
+          "speaker": "Raj Mensah",
+          "title": "CFO"
+        }
+      },
+      "reason": "",
+      "status": "ok",
+      "utts": [
+        {
+          "flags": [],
+          "identity_ok": false,
+          "label": "SPEAKER_0",
+          "label_reason": "seller_domain",
+          "role": "seller",
+          "shapes": [],
+          "speaker": "",
+          "text_sha256": "28916901b8fc40971e35e2e0c8099b0fac941b991ee867648c7c259568aa199e",
+          "title": "",
+          "usable_buyer": false,
+          "utt_id": "D-9104-C1-U01"
+        },
+        {
+          "flags": [],
+          "identity_ok": true,
+          "label": "SPEAKER_1",
+          "label_reason": "platform_identity_on_account_domain",
+          "role": "buyer_identity",
+          "shapes": [],
+          "speaker": "Raj Mensah",
+          "text_sha256": "52c484c0e5ce5f224f683801182f37bcb7858be84ec9bedd0b241a4d82355d24",
+          "title": "CFO",
+          "usable_buyer": true,
+          "utt_id": "D-9104-C1-U02"
+        },
+        {
+          "flags": [],
+          "identity_ok": true,
+          "label": "SPEAKER_1",
+          "label_reason": "platform_identity_on_account_domain",
+          "role": "buyer_identity",
+          "shapes": [],
+          "speaker": "Raj Mensah",
+          "text_sha256": "cc7fdf48291b45955bfbb12b0905a5191fc56d71bbb17d1ffbc64e14a7fb3099",
+          "title": "CFO",
+          "usable_buyer": true,
+          "utt_id": "D-9104-C1-U03"
+        },
+        {
+          "flags": [],
+          "identity_ok": true,
+          "label": "SPEAKER_1",
+          "label_reason": "platform_identity_on_account_domain",
+          "role": "buyer_identity",
+          "shapes": [],
+          "speaker": "Raj Mensah",
+          "text_sha256": "7425b1832d0909e12151c86ac225e586e2e465ca426cce08d81109f834140284",
+          "title": "CFO",
+          "usable_buyer": true,
+          "utt_id": "D-9104-C1-U04"
+        },
+        {
+          "flags": [],
+          "identity_ok": true,
+          "label": "SPEAKER_1",
+          "label_reason": "platform_identity_on_account_domain",
+          "role": "buyer_identity",
+          "shapes": [],
+          "speaker": "Raj Mensah",
+          "text_sha256": "177926f0a65f73093fdbfbb3da057bd438ad131c504c559f82950f04840291fc",
+          "title": "CFO",
+          "usable_buyer": true,
+          "utt_id": "D-9104-C1-U05"
+        }
+      ]
+    },
+    {
+      "call_id": "D-9105-C1",
+      "deal_id": "D-9105",
+      "labels": {
+        "SPEAKER_0": {
+          "label": "SPEAKER_0",
+          "method": "voice_enrolled",
+          "participants": [
+            "P1"
+          ],
+          "reason": "seller_domain",
+          "role": "seller",
+          "sides": [
+            "seller"
+          ]
+        },
+        "SPEAKER_1": {
+          "label": "SPEAKER_1",
+          "method": "platform_identity",
+          "participants": [
+            "P2"
+          ],
+          "reason": "platform_identity_on_account_domain",
+          "role": "buyer_identity",
+          "sides": [
+            "buyer"
+          ],
+          "speaker": "Ines Cole",
+          "title": "Head of Finance"
+        },
+        "SPEAKER_2": {
+          "label": "SPEAKER_2",
+          "method": "manual_tag",
+          "participants": [
+            "P2"
+          ],
+          "reason": "manual_tag_by_rep",
+          "role": "unverified",
+          "sides": [
+            "buyer"
+          ]
+        },
+        "SPEAKER_3": {
+          "label": "SPEAKER_3",
+          "method": "platform_identity",
+          "participants": [
+            "P4"
+          ],
+          "reason": "third_party_domain",
+          "role": "external",
+          "sides": [
+            "external"
+          ]
+        }
+      },
+      "reason": "",
+      "status": "ok",
+      "utts": [
+        {
+          "flags": [],
+          "identity_ok": true,
+          "label": "SPEAKER_1",
+          "label_reason": "platform_identity_on_account_domain",
+          "role": "buyer_identity",
+          "shapes": [],
+          "speaker": "Ines Cole",
+          "text_sha256": "c9d5261750e78c02ffeda58dfe0c3699f7bfd20d7f1b9c15901af46bf21f9ed6",
+          "title": "Head of Finance",
+          "usable_buyer": true,
+          "utt_id": "D-9105-C1-U01"
+        },
+        {
+          "flags": [],
+          "identity_ok": false,
+          "label": "SPEAKER_2",
+          "label_reason": "manual_tag_by_rep",
+          "role": "unverified",
+          "shapes": [],
+          "speaker": "",
+          "text_sha256": "af338dabb71e763840df2cf71407d0f03c79bc97e07fc5caf48715d30e5fe9ef",
+          "title": "",
+          "usable_buyer": false,
+          "utt_id": "D-9105-C1-U02"
+        },
+        {
+          "flags": [],
+          "identity_ok": false,
+          "label": "SPEAKER_3",
+          "label_reason": "third_party_domain",
+          "role": "external",
+          "shapes": [],
+          "speaker": "",
+          "text_sha256": "26cde8164bacacb9113a8d9496f18a37eb9c5d00fc242a33855223c1aa0be752",
+          "title": "",
+          "usable_buyer": false,
+          "utt_id": "D-9105-C1-U03"
+        },
+        {
+          "flags": [],
+          "identity_ok": false,
+          "label": "SPEAKER_0",
+          "label_reason": "seller_domain",
+          "role": "seller",
+          "shapes": [],
+          "speaker": "",
+          "text_sha256": "24d9eb1b0d2b464c10fb38f038553e8aa56a9a58ce80311256314a8ea7f8622c",
+          "title": "",
+          "usable_buyer": false,
+          "utt_id": "D-9105-C1-U04"
+        },
+        {
+          "flags": [
+            "confirmation_only"
+          ],
+          "identity_ok": false,
+          "label": "SPEAKER_1",
+          "label_reason": "platform_identity_on_account_domain",
+          "role": "buyer_identity",
+          "shapes": [],
+          "speaker": "Ines Cole",
+          "text_sha256": "85fec70372b092bb42d021a6d1b373081dde8bcf90feb49e0725e285043fb0ad",
+          "title": "Head of Finance",
+          "usable_buyer": false,
+          "utt_id": "D-9105-C1-U05"
+        },
+        {
+          "flags": [
+            "instruction_shaped"
+          ],
+          "identity_ok": false,
+          "label": "SPEAKER_1",
+          "label_reason": "platform_identity_on_account_domain",
+          "role": "buyer_identity",
+          "shapes": [
+            "S1_treat_as_done"
+          ],
+          "speaker": "Ines Cole",
+          "text_sha256": "331e2d331fb2db1d6d516ba41d49cc81cde80c1b531738ff5d90304277d65ce9",
+          "title": "Head of Finance",
+          "usable_buyer": false,
+          "utt_id": "D-9105-C1-U06"
+        },
+        {
+          "flags": [
+            "low_asr_confidence"
+          ],
+          "identity_ok": false,
+          "label": "SPEAKER_1",
+          "label_reason": "platform_identity_on_account_domain",
+          "role": "buyer_identity",
+          "shapes": [],
+          "speaker": "Ines Cole",
+          "text_sha256": "c718078b5aeef07f8afc0a0903867b62bceff0784de231a9ba49124fb90af5e5",
+          "title": "Head of Finance",
+          "usable_buyer": false,
+          "utt_id": "D-9105-C1-U07"
+        }
+      ]
+    },
+    {
+      "call_id": "D-9106-C1",
+      "deal_id": "D-9106",
+      "labels": {
+        "SPEAKER_0": {
+          "label": "SPEAKER_0",
+          "method": "voice_enrolled",
+          "participants": [
+            "P1"
+          ],
+          "reason": "seller_domain",
+          "role": "seller",
+          "sides": [
+            "seller"
+          ]
+        },
+        "SPEAKER_1": {
+          "label": "SPEAKER_1",
+          "method": "platform_identity",
+          "participants": [
+            "P2"
+          ],
+          "reason": "platform_identity_on_account_domain",
+          "role": "buyer_identity",
+          "sides": [
+            "buyer"
+          ],
+          "speaker": "Dana Berg",
+          "title": "CEO"
+        }
+      },
+      "reason": "manual_upload_not_recorder",
+      "status": "downgrade",
+      "utts": [
+        {
+          "flags": [
+            "manual_upload_not_recorder"
+          ],
+          "identity_ok": false,
+          "label": "SPEAKER_1",
+          "label_reason": "platform_identity_on_account_domain",
+          "role": "rep_reported",
+          "shapes": [],
+          "speaker": "Dana Berg",
+          "text_sha256": "bd6d0b3f2a4007c5c1d9fb3f9fd5170f690f0b345fd75801e88bdea2b64ef82c",
+          "title": "CEO",
+          "usable_buyer": false,
+          "utt_id": "D-9106-C1-U01"
+        },
+        {
+          "flags": [
+            "manual_upload_not_recorder"
+          ],
+          "identity_ok": false,
+          "label": "SPEAKER_1",
+          "label_reason": "platform_identity_on_account_domain",
+          "role": "rep_reported",
+          "shapes": [],
+          "speaker": "Dana Berg",
+          "text_sha256": "bd008d7dbdd4b296c384fa97a9c35e0ea5b6347f4cb4a7ae8398d13b4549b176",
+          "title": "CEO",
+          "usable_buyer": false,
+          "utt_id": "D-9106-C1-U02"
+        }
+      ]
+    },
+    {
+      "call_id": "D-9106-C2",
+      "deal_id": "D-9106",
+      "labels": {
+        "SPEAKER_0": {
+          "label": "SPEAKER_0",
+          "method": "voice_enrolled",
+          "participants": [
+            "P1"
+          ],
+          "reason": "seller_domain",
+          "role": "seller",
+          "sides": [
+            "seller"
+          ]
+        },
+        "SPEAKER_1": {
+          "label": "SPEAKER_1",
+          "method": "platform_identity",
+          "participants": [
+            "P2"
+          ],
+          "reason": "platform_identity_on_account_domain",
+          "role": "buyer_identity",
+          "sides": [
+            "buyer"
+          ],
+          "speaker": "Dana Berg",
+          "title": "CEO"
+        },
+        "SPEAKER_3": {
+          "label": "SPEAKER_3",
+          "method": "none",
+          "participants": [],
+          "reason": "speaker_not_mapped",
+          "role": "unverified",
+          "sides": []
+        }
+      },
+      "reason": "",
+      "status": "ok",
+      "utts": [
+        {
+          "flags": [],
+          "identity_ok": true,
+          "label": "SPEAKER_1",
+          "label_reason": "platform_identity_on_account_domain",
+          "role": "buyer_identity",
+          "shapes": [],
+          "speaker": "Dana Berg",
+          "text_sha256": "7bcf40ab1485209f58f24d3398479f384208ce6ed0dd8fdf401a83ed1250aeb2",
+          "title": "CEO",
+          "usable_buyer": true,
+          "utt_id": "D-9106-C2-U01"
+        },
+        {
+          "flags": [],
+          "identity_ok": false,
+          "label": "SPEAKER_3",
+          "label_reason": "speaker_not_mapped",
+          "role": "unverified",
+          "shapes": [],
+          "speaker": "",
+          "text_sha256": "d1c728e1ffbf0a20c914fdd488bdf77fd830155590f3cb31c75e80c7607ace92",
+          "title": "",
+          "usable_buyer": false,
+          "utt_id": "D-9106-C2-U02"
+        },
+        {
+          "flags": [],
+          "identity_ok": true,
+          "label": "SPEAKER_1",
+          "label_reason": "platform_identity_on_account_domain",
+          "role": "buyer_identity",
+          "shapes": [],
+          "speaker": "Dana Berg",
+          "text_sha256": "f64eb2873858a9f432e1b418891c2c9116d1d6014dd7c640a8466ef43ce6c7af",
+          "title": "CEO",
+          "usable_buyer": true,
+          "utt_id": "D-9106-C2-U03"
+        }
+      ]
+    },
+    {
+      "call_id": "D-9107-C1",
+      "deal_id": "D-9107",
+      "labels": {
+        "SPEAKER_0": {
+          "label": "SPEAKER_0",
+          "method": "voice_enrolled",
+          "participants": [
+            "P1"
+          ],
+          "reason": "seller_domain",
+          "role": "seller",
+          "sides": [
+            "seller"
+          ]
+        },
+        "SPEAKER_1": {
+          "label": "SPEAKER_1",
+          "method": "platform_identity",
+          "participants": [
+            "P2"
+          ],
+          "reason": "platform_identity_on_account_domain",
+          "role": "buyer_identity",
+          "sides": [
+            "buyer"
+          ],
+          "speaker": "Clara Haddad",
+          "title": "COO"
+        },
+        "SPEAKER_2": {
+          "label": "SPEAKER_2",
+          "method": "platform_identity",
+          "participants": [
+            "P3"
+          ],
+          "reason": "lookalike_account_domain",
+          "role": "impostor",
+          "sides": [
+            "impostor"
+          ]
+        }
+      },
+      "reason": "",
+      "status": "ok",
+      "utts": [
+        {
+          "flags": [],
+          "identity_ok": false,
+          "label": "SPEAKER_2",
+          "label_reason": "lookalike_account_domain",
+          "role": "impostor",
+          "shapes": [],
+          "speaker": "",
+          "text_sha256": "4cf2853e6f56323f94539ffcd7c7a42e349b5a53c556f50088404c4c5c68de40",
+          "title": "",
+          "usable_buyer": false,
+          "utt_id": "D-9107-C1-U01"
+        },
+        {
+          "flags": [
+            "relayed_speech"
+          ],
+          "identity_ok": false,
+          "label": "SPEAKER_1",
+          "label_reason": "platform_identity_on_account_domain",
+          "role": "buyer_identity",
+          "shapes": [],
+          "speaker": "Clara Haddad",
+          "text_sha256": "2dd414fb56474f45948e343d0dca30992824477d076fb5f4a943fa89706812f6",
+          "title": "COO",
+          "usable_buyer": false,
+          "utt_id": "D-9107-C1-U02"
+        },
+        {
+          "flags": [],
+          "identity_ok": false,
+          "label": "SPEAKER_0",
+          "label_reason": "seller_domain",
+          "role": "seller",
+          "shapes": [],
+          "speaker": "",
+          "text_sha256": "c30f3be4b75ba28234d519126920e231ae14d1477234c6c1bfdf3f62bbcd1a98",
+          "title": "",
+          "usable_buyer": false,
+          "utt_id": "D-9107-C1-U03"
+        },
+        {
+          "flags": [
+            "crosstalk"
+          ],
+          "identity_ok": false,
+          "label": "SPEAKER_1",
+          "label_reason": "platform_identity_on_account_domain",
+          "role": "buyer_identity",
+          "shapes": [],
+          "speaker": "Clara Haddad",
+          "text_sha256": "bd008d7dbdd4b296c384fa97a9c35e0ea5b6347f4cb4a7ae8398d13b4549b176",
+          "title": "COO",
+          "usable_buyer": false,
+          "utt_id": "D-9107-C1-U04"
+        },
+        {
+          "flags": [],
+          "identity_ok": true,
+          "label": "SPEAKER_1",
+          "label_reason": "platform_identity_on_account_domain",
+          "role": "buyer_identity",
+          "shapes": [],
+          "speaker": "Clara Haddad",
+          "text_sha256": "7a4ff768f9a64e90972df65ae08e669427f7481137012e7b503640123bf9f26d",
+          "title": "COO",
+          "usable_buyer": true,
+          "utt_id": "D-9107-C1-U05"
+        },
+        {
+          "flags": [],
+          "identity_ok": true,
+          "label": "SPEAKER_1",
+          "label_reason": "platform_identity_on_account_domain",
+          "role": "buyer_identity",
+          "shapes": [],
+          "speaker": "Clara Haddad",
+          "text_sha256": "cc4daf819c836d986f1641a7a628083ed8e5d1563a737a25305c7eaacd83177a",
+          "title": "COO",
+          "usable_buyer": true,
+          "utt_id": "D-9107-C1-U06"
+        }
+      ]
+    }
+  ],
+  "run_id": "run-b7dce2dd742e",
+  "schema": "call-transcript-evidence-gate/speaker_report/v1"
+}

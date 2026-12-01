@@ -1,0 +1,50 @@
+{
+  "done": {
+    "op-001": {
+      "crm_id": "crm-00001",
+      "deduplicated": false,
+      "status": "ok"
+    },
+    "op-002": {
+      "crm_id": "crm-00002",
+      "deduplicated": false,
+      "status": "ok"
+    },
+    "op-003": {
+      "crm_id": "crm-00003",
+      "deduplicated": false,
+      "status": "ok"
+    },
+    "op-004": {
+      "crm_id": "crm-00004",
+      "deduplicated": false,
+      "status": "ok"
+    },
+    "op-005": {
+      "crm_id": "crm-00005",
+      "deduplicated": false,
+      "status": "ok"
+    },
+    "op-006": {
+      "crm_id": "crm-00006",
+      "deduplicated": false,
+      "status": "ok"
+    },
+    "op-007": {
+      "crm_id": "crm-00007",
+      "deduplicated": false,
+      "status": "ok"
+    },
+    "op-008": {
+      "crm_id": "crm-00008",
+      "deduplicated": false,
+      "status": "ok"
+    },
+    "op-009": {
+      "crm_id": "crm-00009",
+      "deduplicated": false,
+      "status": "ok"
+    }
+  },
+  "plan_sha256": "c28a39d6c4118539486f0275692fe17f6abc2e26502be6da0a869e9bf9bedef3"
+}

@@ -1,0 +1,37 @@
+{
+  "version": "transcripts.v1",
+  "_note": "Speaker verification policy for recorded calls. seller_domains are your own company's domains. Replace for a real tenant.",
+  "seller_domains": [
+    "example-seller.test"
+  ],
+  "identity_methods": [
+    "platform_identity"
+  ],
+  "seller_only_methods": [
+    "voice_enrolled"
+  ],
+  "untrusted_methods": [
+    "manual_tag",
+    "none",
+    ""
+  ],
+  "identity_joined_via": [
+    "platform_identity"
+  ],
+  "min_map_confidence": 0.85,
+  "min_asr_confidence": 0.7,
+  "max_overlap_ratio": 0.4,
+  "lookalike_ratio": 0.8,
+  "identity_fields": [
+    "economic_buyer",
+    "champion"
+  ],
+  "max_transcript_age_days": 120,
+  "proposal_min_words": 3,
+  "proposer": {
+    "k": 5,
+    "min_score": 0.25,
+    "min_margin": 0.05,
+    "max_per_call": 6
+  }
+}

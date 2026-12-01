@@ -1,0 +1,30 @@
+{
+  "held": [
+    {
+      "change": "downgrade",
+      "deal_id": "D-9102",
+      "from": "Commit",
+      "item_id": "D-9102:category_change",
+      "reason": "Best Case evidence missing; Commit missing: economic_buyer=missing, decision_process=missing, paper_process=missing",
+      "to": "Pipeline"
+    },
+    {
+      "change": "downgrade",
+      "deal_id": "D-9105",
+      "from": "Commit",
+      "item_id": "D-9105:category_change",
+      "reason": "Best Case evidence missing; Commit missing: economic_buyer=missing, decision_process=missing, paper_process=missing",
+      "to": "Pipeline"
+    },
+    {
+      "change": "downgrade",
+      "deal_id": "D-9107",
+      "from": "Commit",
+      "item_id": "D-9107:category_change",
+      "reason": "Commit evidence missing: economic_buyer=missing, paper_process=missing",
+      "to": "Best Case"
+    }
+  ],
+  "held_ops": 3,
+  "plain_ops": 6
+}

@@ -1,0 +1,20 @@
+{
+  "proposals": [
+    {
+      "deal_id": "D-9104",
+      "doc_id": "D-9104-C1",
+      "extractor": "proposal:exemplar-knn-v1",
+      "field": "economic_buyer",
+      "polarity": "pos",
+      "proposal_id": "c72787d76dfd",
+      "proposer_score": 0.2842,
+      "span": "Honestly the money is mine to spend on this.",
+      "speaker": "Raj Mensah",
+      "utt_id": "D-9104-C1-U02",
+      "value": "Raj Mensah"
+    }
+  ],
+  "proposer": "exemplar-knn-v1",
+  "run_id": "run-b7dce2dd742e",
+  "schema": "call-transcript-evidence-gate/proposals/v1"
+}

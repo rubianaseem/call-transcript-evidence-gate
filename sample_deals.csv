@@ -1,0 +1,8 @@
+deal_id,deal_name,account_name,owner,amount,currency,stage,forecast_category,close_date,metrics,economic_buyer,decision_criteria,decision_process,paper_process,identify_pain,champion,competition,account_domain,domain_aliases
+D-9101,Fernbank Systems platform,Fernbank Systems,Priya Nair,64000,GBP,Negotiation,Commit,2026-12-18,,,,,,,,,fernbank.example,fernbank-group.example
+D-9102,Marlowe Freight platform,Marlowe Freight,Priya Nair,64000,GBP,Negotiation,Commit,2026-12-20,,,,,,,,,marlowefreight.example,
+D-9103,Oakhurst Dairy platform,Oakhurst Dairy,Priya Nair,64000,GBP,Negotiation,Best Case,2026-12-22,,,,,,,,,oakhurst.example,
+D-9104,Bluepeak Corp platform,Bluepeak Corp,Priya Nair,64000,GBP,Negotiation,Commit,2026-12-19,,,,,,,,,bluepeak-corp.example,
+D-9105,Halden Retail platform,Halden Retail,Priya Nair,64000,GBP,Negotiation,Commit,2026-12-21,,,,,,,,,haldenretail.example,
+D-9106,Corvid Health platform,Corvid Health,Priya Nair,64000,GBP,Negotiation,Best Case,2026-12-30,,,,,,,,,corvidhealth.example,
+D-9107,Easton Mills platform,Easton Mills,Priya Nair,64000,GBP,Negotiation,Commit,2026-12-17,,,,,,,,,eastonmills.example,

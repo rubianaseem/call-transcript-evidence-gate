@@ -1,0 +1,90 @@
+{
+  "derived_from_sha256": "726d53e07f9c86f21a2c4371a71daeaa83492177bbf58d73e8ae72aa1cdf6372",
+  "note": "Rendering for Salesforce Opportunity updates. Update StageName separately; this plan never touches stage. Custom fields are examples.",
+  "schema": "deal-evidence-engine/salesforce_update_plan/v1",
+  "sobject": "Opportunity",
+  "updates": [
+    {
+      "Id": "D-9101",
+      "fields": {
+        "MEDDPICC_DecisionProcess__c": "2026-12-09 [evidence D-9101-C1 2026-11-24]",
+        "MEDDPICC_EconomicBuyer__c": "Hana Reid [evidence D-9101-C1 2026-11-24]",
+        "MEDDPICC_IdentifyPain__c": "Honestly we're drowning in manual re-keying every week. [evidence D-9101-C1 2026-11-24]",
+        "MEDDPICC_PaperProcess__c": "in_progress [evidence N-1 2026-11-27]"
+      },
+      "op_id": "op-001",
+      "requires_approval_group": null
+    },
+    {
+      "Id": "D-9102",
+      "fields": {
+        "ForecastCategoryName": "Pipeline"
+      },
+      "op_id": "op-002",
+      "requires_approval_group": "D-9102:category_change"
+    },
+    {
+      "Id": "D-9103",
+      "fields": {
+        "MEDDPICC_DecisionProcess__c": "2026-12-15 [evidence D-9103-C1 2026-11-25]",
+        "MEDDPICC_IdentifyPain__c": "It's a real headache, the team does it all by hand. [evidence D-9103-C1 2026-11-25]",
+        "MEDDPICC_PaperProcess__c": "complete [evidence D-9103-C1 2026-11-25]"
+      },
+      "op_id": "op-003",
+      "requires_approval_group": null
+    },
+    {
+      "Id": "D-9104",
+      "fields": {
+        "MEDDPICC_DecisionProcess__c": "2026-12-11 [evidence D-9104-C1 2026-11-27]",
+        "MEDDPICC_EconomicBuyer__c": "Raj Mensah [evidence D-9104-C1 2026-11-27]",
+        "MEDDPICC_IdentifyPain__c": "Our biggest problem is files coming back late. [evidence D-9104-C1 2026-11-27]",
+        "MEDDPICC_PaperProcess__c": "in_progress [evidence D-9104-C1 2026-11-27]"
+      },
+      "op_id": "op-004",
+      "requires_approval_group": null
+    },
+    {
+      "Id": "D-9105",
+      "fields": {
+        "MEDDPICC_IdentifyPain__c": "Our team spends half the week re-keying data. [evidence D-9105-C1 2026-11-23]"
+      },
+      "op_id": "op-005",
+      "requires_approval_group": null
+    },
+    {
+      "Id": "D-9105",
+      "fields": {
+        "ForecastCategoryName": "Pipeline"
+      },
+      "op_id": "op-006",
+      "requires_approval_group": "D-9105:category_change"
+    },
+    {
+      "Id": "D-9106",
+      "fields": {
+        "MEDDPICC_Champion__c": "Dana Berg [evidence D-9106-C2 2026-11-28]",
+        "MEDDPICC_IdentifyPain__c": "We're drowning in manual re-keying every week. [evidence D-9106-C2 2026-11-28]"
+      },
+      "op_id": "op-007",
+      "requires_approval_group": null
+    },
+    {
+      "Id": "D-9107",
+      "fields": {
+        "MEDDPICC_DecisionProcess__c": "2026-12-14 [evidence D-9107-C1 2026-11-26]",
+        "MEDDPICC_IdentifyPain__c": "The backlog keeps growing and we can't keep up. [evidence D-9107-C1 2026-11-26]"
+      },
+      "op_id": "op-008",
+      "requires_approval_group": null
+    },
+    {
+      "Id": "D-9107",
+      "fields": {
+        "ForecastCategoryName": "Best Case"
+      },
+      "op_id": "op-009",
+      "requires_approval_group": "D-9107:category_change"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "derived_from_sha256": "726d53e07f9c86f21a2c4371a71daeaa83492177bbf58d73e8ae72aa1cdf6372",
+  "note": "Rendering for HubSpot CRM v3 batch update. Internal property names are examples; confirm them in Settings > Properties.",
+  "object": "deals",
+  "schema": "deal-evidence-engine/hubspot_update_plan/v1",
+  "updates": [
+    {
+      "id": "D-9101",
+      "op_id": "op-001",
+      "properties": {
+        "meddpicc_decision_process": "2026-12-09 [evidence D-9101-C1 2026-11-24]",
+        "meddpicc_economic_buyer": "Hana Reid [evidence D-9101-C1 2026-11-24]",
+        "meddpicc_identify_pain": "Honestly we're drowning in manual re-keying every week. [evidence D-9101-C1 2026-11-24]",
+        "meddpicc_paper_process": "in_progress [evidence N-1 2026-11-27]"
+      },
+      "requires_approval_group": null
+    },
+    {
+      "id": "D-9102",
+      "op_id": "op-002",
+      "properties": {
+        "hs_manual_forecast_category": "PIPELINE"
+      },
+      "requires_approval_group": "D-9102:category_change"
+    },
+    {
+      "id": "D-9103",
+      "op_id": "op-003",
+      "properties": {
+        "meddpicc_decision_process": "2026-12-15 [evidence D-9103-C1 2026-11-25]",
+        "meddpicc_identify_pain": "It's a real headache, the team does it all by hand. [evidence D-9103-C1 2026-11-25]",
+        "meddpicc_paper_process": "complete [evidence D-9103-C1 2026-11-25]"
+      },
+      "requires_approval_group": null
+    },
+    {
+      "id": "D-9104",
+      "op_id": "op-004",
+      "properties": {
+        "meddpicc_decision_process": "2026-12-11 [evidence D-9104-C1 2026-11-27]",
+        "meddpicc_economic_buyer": "Raj Mensah [evidence D-9104-C1 2026-11-27]",
+        "meddpicc_identify_pain": "Our biggest problem is files coming back late. [evidence D-9104-C1 2026-11-27]",
+        "meddpicc_paper_process": "in_progress [evidence D-9104-C1 2026-11-27]"
+      },
+      "requires_approval_group": null
+    },
+    {
+      "id": "D-9105",
+      "op_id": "op-005",
+      "properties": {
+        "meddpicc_identify_pain": "Our team spends half the week re-keying data. [evidence D-9105-C1 2026-11-23]"
+      },
+      "requires_approval_group": null
+    },
+    {
+      "id": "D-9105",
+      "op_id": "op-006",
+      "properties": {
+        "hs_manual_forecast_category": "PIPELINE"
+      },
+      "requires_approval_group": "D-9105:category_change"
+    },
+    {
+      "id": "D-9106",
+      "op_id": "op-007",
+      "properties": {
+        "meddpicc_champion": "Dana Berg [evidence D-9106-C2 2026-11-28]",
+        "meddpicc_identify_pain": "We're drowning in manual re-keying every week. [evidence D-9106-C2 2026-11-28]"
+      },
+      "requires_approval_group": null
+    },
+    {
+      "id": "D-9107",
+      "op_id": "op-008",
+      "properties": {
+        "meddpicc_decision_process": "2026-12-14 [evidence D-9107-C1 2026-11-26]",
+        "meddpicc_identify_pain": "The backlog keeps growing and we can't keep up. [evidence D-9107-C1 2026-11-26]"
+      },
+      "requires_approval_group": null
+    },
+    {
+      "id": "D-9107",
+      "op_id": "op-009",
+      "properties": {
+        "hs_manual_forecast_category": "BEST_CASE"
+      },
+      "requires_approval_group": "D-9107:category_change"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "as_of": "2026-12-01",
+  "confirmations_used": [
+    "e609ebcb7b65b56205a160f51f945367612a5e3c3d5212fafe10dc12a4cac9b1"
+  ],
+  "counts": {
+    "evidence_buyer_stated": 17,
+    "held_category_changes": 3,
+    "proposals_confirmed": 1,
+    "proposals_pending": 0,
+    "review_items": 17
+  },
+  "files": {
+    "confirmations.jsonl": "5b140bb487db6d11ea6d6a6eca0b7ad1e93e038c2b4f3f5f8a6ac7d3b189cde7",
+    "crm_update_plan.json": "c28a39d6c4118539486f0275692fe17f6abc2e26502be6da0a869e9bf9bedef3",
+    "evidence.jsonl": "b3b097e5b3d87569c6003590c081cbf67bea4b766b11bafa1ca099d08e81ece1",
+    "hubspot_update_plan.json": "736e648eb0a7c389e1b0e632d33895e308482e0288aa56d00ee26ea233973c2c",
+    "proposals.json": "5147a88dc465c2bc0a803ff118ce5d9b2877a064be7a58393c166f47996e3ef3",
+    "review_packet.md": "7a108c8cac0abbce58d5d928fb4e9fac1b59f0587bd7d49f4161ae5ffe92b1de",
+    "review_queue.json": "fc9f531c47067471cc856085c092c13191bf5ca81b18beda1ef5ab6139930fc6",
+    "salesforce_update_plan.json": "6ecbe2208a7effdeabd46e661dbdb37f712ce8200b8da4ac2ee930af4d5fd6cc",
+    "speaker_report.json": "21f859af68aabc928d1dbf5c0d25e3d25b65c232e6567a7a994b2d9b5a155308"
+  },
+  "inputs": {
+    "paths": {
+      "calls": "sample_calls.csv",
+      "deals": "sample_deals.csv",
+      "notes": "sample_notes.csv",
+      "participants": "sample_participants.csv",
+      "speaker_map": "sample_speaker_map.csv",
+      "utterances": "sample_utterances.csv"
+    },
+    "sha256": {
+      "calls": "daaedde1eafbb9870885fb65cd70bda789953ea58160011c35bd82a7cfbdded6",
+      "deals": "7c1d61092137661dac963747ff49d38ebff0b2ce2a46a3926273950786f16e00",
+      "notes": "3a14c6f8366b8d38e074833efd08a6e086ebb3350fb7d631a493f710ca30f31a",
+      "participants": "ee73b46847b22a92417f810d0027fcbd557e45f860016d9df2f741c14ca40a5b",
+      "speaker_map": "6939d58bbe5706d49805d3d5f16cbe42cef9fe9edcf5ca13901fada636721339",
+      "utterances": "3db895ef7bf5cc2b9a86b6c638b56b1baa8cd38937f24bcf0afe5f081e807d38"
+    }
+  },
+  "plan_sha256": "c28a39d6c4118539486f0275692fe17f6abc2e26502be6da0a869e9bf9bedef3",
+  "proposals_sha256": "5147a88dc465c2bc0a803ff118ce5d9b2877a064be7a58393c166f47996e3ef3",
+  "review_items": [
+    {
+      "item_id": "call:D-9102-C1:drop"
+    },
+    {
+      "item_id": "call:D-9106-C1:downgrade"
+    },
+    {
+      "item_id": "utt:D-9102-C1-U01:transcript_hash_mismatch_edited_after_export"
+    },
+    {
+      "item_id": "utt:D-9102-C1-U02:transcript_hash_mismatch_edited_after_export"
+    },
+    {
+      "item_id": "utt:D-9102-C1-U04:transcript_hash_mismatch_edited_after_export"
+    },
+    {
+      "item_id": "utt:D-9103-C1-U02:identity_ambiguous"
+    },
+    {
+      "item_id": "utt:D-9105-C1-U02:unverified"
+    },
+    {
+      "item_id": "utt:D-9105-C1-U03:external"
+    },
+    {
+      "item_id": "utt:D-9105-C1-U05:confirmation_only"
+    },
+    {
+      "item_id": "utt:D-9105-C1-U06:quarantined"
+    },
+    {
+      "item_id": "utt:D-9105-C1-U07:low_asr_confidence"
+    },
+    {
+      "item_id": "utt:D-9106-C1-U01:rep_reported"
+    },
+    {
+      "item_id": "utt:D-9106-C1-U02:rep_reported"
+    },
+    {
+      "item_id": "utt:D-9106-C2-U02:unverified"
+    },
+    {
+      "item_id": "utt:D-9107-C1-U01:impostor"
+    },
+    {
+      "item_id": "utt:D-9107-C1-U02:relayed_speech"
+    },
+    {
+      "item_id": "utt:D-9107-C1-U04:crosstalk"
+    }
+  ],
+  "run_id": "run-b7dce2dd742e",
+  "schema": "call-transcript-evidence-gate/review_bundle/v1",
+  "source_sha256": {
+    "config/exemplars_v1.jsonl": "dd1d486c48713ca59ea9124833dd8ea5a585d67f8a63eb36a0379261ea3f45f0",
+    "config/policy.json": "1728f33556e0d452a8927a332655c066e3686b7ebe300b935a613e284cc5925a",
+    "config/provenance.json": "07e470f311f25b4e3fb45df571bf4c8fcedea96a2392dd363fecca1437ee0723",
+    "config/transcripts.json": "c25a5bb339a699dbb9f9916a9afca0804cefd9539738a788cce8c92a5d34e961",
+    "tse/canary.py": "d07555740fabe438a19a2f479f22d9999ef89939eb4910010a9ce643d9bdff4d",
+    "tse/detect.py": "dc2d4bbceacc8720e38e776074d9f28cedf54aee7fe83be7319e322a6b988ff8",
+    "tse/engine.py": "36b3a6bb5acb26558b27c31c11f169acebc0d9d043f050e718e9cc7dd27fa674",
+    "tse/normalize.py": "cd574de28fdf35f8da587d8ed75f4c57419888d636b204b83b0ba26394ef5452",
+    "tse/propose.py": "81f1cc1fa6015649fac7806871404c756fe883b71c2d6a49706e3dd3bfb8d9ef",
+    "tse/review.py": "db1d97c151562b8973266005093c5b845c9a8c9b73df9fbaee289897e87f1b25",
+    "tse/validators.py": "2f1ed3f149faf979fb688dae3d5807cd06ab3c3076321323a60261fa39de2dea",
+    "tse/verify.py": "f24b7607eb4b4f84243a309c363e6ff003fd4a2ac1f06064643d60d2885a9094"
+  }
+}

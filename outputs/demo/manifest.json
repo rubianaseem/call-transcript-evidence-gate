@@ -1,0 +1,17 @@
+{
+  "as_of": "2026-12-01",
+  "deals_sha256": "7c1d61092137661dac963747ff49d38ebff0b2ce2a46a3926273950786f16e00",
+  "hubspot_plan_sha256": "736e648eb0a7c389e1b0e632d33895e308482e0288aa56d00ee26ea233973c2c",
+  "inputs_sha256": {
+    "calls": "daaedde1eafbb9870885fb65cd70bda789953ea58160011c35bd82a7cfbdded6",
+    "deals": "7c1d61092137661dac963747ff49d38ebff0b2ce2a46a3926273950786f16e00",
+    "notes": "3a14c6f8366b8d38e074833efd08a6e086ebb3350fb7d631a493f710ca30f31a",
+    "participants": "ee73b46847b22a92417f810d0027fcbd557e45f860016d9df2f741c14ca40a5b",
+    "speaker_map": "6939d58bbe5706d49805d3d5f16cbe42cef9fe9edcf5ca13901fada636721339",
+    "utterances": "3db895ef7bf5cc2b9a86b6c638b56b1baa8cd38937f24bcf0afe5f081e807d38"
+  },
+  "notes_sha256": "3db895ef7bf5cc2b9a86b6c638b56b1baa8cd38937f24bcf0afe5f081e807d38",
+  "plan_sha256": "c28a39d6c4118539486f0275692fe17f6abc2e26502be6da0a869e9bf9bedef3",
+  "run_id": "run-b7dce2dd742e",
+  "salesforce_plan_sha256": "6ecbe2208a7effdeabd46e661dbdb37f712ce8200b8da4ac2ee930af4d5fd6cc"
+}

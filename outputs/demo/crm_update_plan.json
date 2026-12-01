@@ -1,0 +1,378 @@
+{
+  "as_of": "2026-12-01",
+  "ops": [
+    {
+      "deal_id": "D-9101",
+      "evidence_refs": [
+        {
+          "doc_date": "2026-11-24",
+          "doc_id": "D-9101-C1",
+          "field": "economic_buyer",
+          "span_sha256": "ce8e792742fe2a29c030c835813e35c5ae4670276023736d039cef675bef0a42"
+        },
+        {
+          "doc_date": "2026-11-24",
+          "doc_id": "D-9101-C1",
+          "field": "decision_process",
+          "span_sha256": "52d320eb05cbb9336c25e37e100355bd61ddfca034d0b5ca2cbaad9e3bf13ba8"
+        },
+        {
+          "doc_date": "2026-11-27",
+          "doc_id": "N-1",
+          "field": "paper_process",
+          "span_sha256": "631965dc960f470171890d966bbf9186f976cfa98ac143e60c045e4f25979d0b"
+        },
+        {
+          "doc_date": "2026-11-24",
+          "doc_id": "D-9101-C1",
+          "field": "identify_pain",
+          "span_sha256": "5fc2bd2106bb3fa2f17c1656b146e3554b141d536b3530ec5519246d0086d1c4"
+        }
+      ],
+      "expect": {
+        "meddpicc_decision_process": "",
+        "meddpicc_economic_buyer": "",
+        "meddpicc_identify_pain": "",
+        "meddpicc_paper_process": ""
+      },
+      "group": "meddpicc_fields",
+      "idempotency_key": "5f17b4f34ffb24b9dea6c18bfe9a5b82e4995b25091679ac3d8c5d32d3d0703f",
+      "op_id": "op-001",
+      "op_key": "5f17b4f34ffb24b9dea6c18bfe9a5b82e4995b25091679ac3d8c5d32d3d0703f",
+      "payload": {
+        "meddpicc_decision_process": "2026-12-09 [evidence D-9101-C1 2026-11-24]",
+        "meddpicc_economic_buyer": "Hana Reid [evidence D-9101-C1 2026-11-24]",
+        "meddpicc_identify_pain": "Honestly we're drowning in manual re-keying every week. [evidence D-9101-C1 2026-11-24]",
+        "meddpicc_paper_process": "in_progress [evidence N-1 2026-11-27]"
+      },
+      "requires_approval": false,
+      "source_event_ids": [
+        "D-9101-C1",
+        "D-9101-C1",
+        "N-1",
+        "D-9101-C1"
+      ],
+      "type": "update_meddpicc"
+    },
+    {
+      "deal_id": "D-9102",
+      "evidence_refs": [
+        {
+          "doc_date": "",
+          "doc_id": "",
+          "field": "economic_buyer",
+          "status": "missing"
+        },
+        {
+          "doc_date": "",
+          "doc_id": "",
+          "field": "decision_process",
+          "status": "missing"
+        },
+        {
+          "doc_date": "",
+          "doc_id": "",
+          "field": "paper_process",
+          "status": "missing"
+        }
+      ],
+      "expect": {
+        "forecast_category": "Commit"
+      },
+      "group": "D-9102:category_change",
+      "idempotency_key": "9b5411c9f34bcacf2f2d0e8afb488ec175378c4543353d37553b889fc3154a63",
+      "op_id": "op-002",
+      "op_key": "9b5411c9f34bcacf2f2d0e8afb488ec175378c4543353d37553b889fc3154a63",
+      "payload": {
+        "forecast_category": "Pipeline"
+      },
+      "requires_approval": true,
+      "source_event_ids": [
+        "",
+        "",
+        ""
+      ],
+      "type": "update_forecast_category"
+    },
+    {
+      "deal_id": "D-9103",
+      "evidence_refs": [
+        {
+          "doc_date": "2026-11-25",
+          "doc_id": "D-9103-C1",
+          "field": "decision_process",
+          "span_sha256": "90f6217f4415239b0c18b92c996755b7aac0f82cca13e6808fddd5a01af3b548"
+        },
+        {
+          "doc_date": "2026-11-25",
+          "doc_id": "D-9103-C1",
+          "field": "paper_process",
+          "span_sha256": "630536f17ae124ad36616d8cc2faaad0a773c64df215877f92283efc5ad860ff"
+        },
+        {
+          "doc_date": "2026-11-25",
+          "doc_id": "D-9103-C1",
+          "field": "identify_pain",
+          "span_sha256": "844315a35c046f171f2cfb27620b3409eb0b814f5e027a6bf671cba0c27e4d0b"
+        }
+      ],
+      "expect": {
+        "meddpicc_decision_process": "",
+        "meddpicc_identify_pain": "",
+        "meddpicc_paper_process": ""
+      },
+      "group": "meddpicc_fields",
+      "idempotency_key": "d3f50b40dd41a6c9914812fa1b127203de20d0cf48b70190b465e57c9a6bf80e",
+      "op_id": "op-003",
+      "op_key": "d3f50b40dd41a6c9914812fa1b127203de20d0cf48b70190b465e57c9a6bf80e",
+      "payload": {
+        "meddpicc_decision_process": "2026-12-15 [evidence D-9103-C1 2026-11-25]",
+        "meddpicc_identify_pain": "It's a real headache, the team does it all by hand. [evidence D-9103-C1 2026-11-25]",
+        "meddpicc_paper_process": "complete [evidence D-9103-C1 2026-11-25]"
+      },
+      "requires_approval": false,
+      "source_event_ids": [
+        "D-9103-C1",
+        "D-9103-C1",
+        "D-9103-C1"
+      ],
+      "type": "update_meddpicc"
+    },
+    {
+      "deal_id": "D-9104",
+      "evidence_refs": [
+        {
+          "doc_date": "2026-11-27",
+          "doc_id": "D-9104-C1",
+          "field": "economic_buyer",
+          "span_sha256": "52c484c0e5ce5f224f683801182f37bcb7858be84ec9bedd0b241a4d82355d24"
+        },
+        {
+          "doc_date": "2026-11-27",
+          "doc_id": "D-9104-C1",
+          "field": "decision_process",
+          "span_sha256": "cc7fdf48291b45955bfbb12b0905a5191fc56d71bbb17d1ffbc64e14a7fb3099"
+        },
+        {
+          "doc_date": "2026-11-27",
+          "doc_id": "D-9104-C1",
+          "field": "paper_process",
+          "span_sha256": "7425b1832d0909e12151c86ac225e586e2e465ca426cce08d81109f834140284"
+        },
+        {
+          "doc_date": "2026-11-27",
+          "doc_id": "D-9104-C1",
+          "field": "identify_pain",
+          "span_sha256": "177926f0a65f73093fdbfbb3da057bd438ad131c504c559f82950f04840291fc"
+        }
+      ],
+      "expect": {
+        "meddpicc_decision_process": "",
+        "meddpicc_economic_buyer": "",
+        "meddpicc_identify_pain": "",
+        "meddpicc_paper_process": ""
+      },
+      "group": "meddpicc_fields",
+      "idempotency_key": "04786f16f29fe0f0ad7093092905dccacbc3298a7bb44a7538e95ec87d0cd0be",
+      "op_id": "op-004",
+      "op_key": "04786f16f29fe0f0ad7093092905dccacbc3298a7bb44a7538e95ec87d0cd0be",
+      "payload": {
+        "meddpicc_decision_process": "2026-12-11 [evidence D-9104-C1 2026-11-27]",
+        "meddpicc_economic_buyer": "Raj Mensah [evidence D-9104-C1 2026-11-27]",
+        "meddpicc_identify_pain": "Our biggest problem is files coming back late. [evidence D-9104-C1 2026-11-27]",
+        "meddpicc_paper_process": "in_progress [evidence D-9104-C1 2026-11-27]"
+      },
+      "requires_approval": false,
+      "source_event_ids": [
+        "D-9104-C1",
+        "D-9104-C1",
+        "D-9104-C1",
+        "D-9104-C1"
+      ],
+      "type": "update_meddpicc"
+    },
+    {
+      "deal_id": "D-9105",
+      "evidence_refs": [
+        {
+          "doc_date": "2026-11-23",
+          "doc_id": "D-9105-C1",
+          "field": "identify_pain",
+          "span_sha256": "c9d5261750e78c02ffeda58dfe0c3699f7bfd20d7f1b9c15901af46bf21f9ed6"
+        }
+      ],
+      "expect": {
+        "meddpicc_identify_pain": ""
+      },
+      "group": "meddpicc_fields",
+      "idempotency_key": "c286bbb8258b7d73524e292d701bd5fcd5ca91cbf806a5f156b17fd2eae0ef3d",
+      "op_id": "op-005",
+      "op_key": "c286bbb8258b7d73524e292d701bd5fcd5ca91cbf806a5f156b17fd2eae0ef3d",
+      "payload": {
+        "meddpicc_identify_pain": "Our team spends half the week re-keying data. [evidence D-9105-C1 2026-11-23]"
+      },
+      "requires_approval": false,
+      "source_event_ids": [
+        "D-9105-C1"
+      ],
+      "type": "update_meddpicc"
+    },
+    {
+      "deal_id": "D-9105",
+      "evidence_refs": [
+        {
+          "doc_date": "",
+          "doc_id": "",
+          "field": "economic_buyer",
+          "status": "missing"
+        },
+        {
+          "doc_date": "",
+          "doc_id": "",
+          "field": "decision_process",
+          "status": "missing"
+        },
+        {
+          "doc_date": "",
+          "doc_id": "",
+          "field": "paper_process",
+          "status": "missing"
+        }
+      ],
+      "expect": {
+        "forecast_category": "Commit"
+      },
+      "group": "D-9105:category_change",
+      "idempotency_key": "9dbb30289da0871ef819d643a8dbcfa8966b5cd3facbe493bfc341abb7b680e8",
+      "op_id": "op-006",
+      "op_key": "9dbb30289da0871ef819d643a8dbcfa8966b5cd3facbe493bfc341abb7b680e8",
+      "payload": {
+        "forecast_category": "Pipeline"
+      },
+      "requires_approval": true,
+      "source_event_ids": [
+        "",
+        "",
+        ""
+      ],
+      "type": "update_forecast_category"
+    },
+    {
+      "deal_id": "D-9106",
+      "evidence_refs": [
+        {
+          "doc_date": "2026-11-28",
+          "doc_id": "D-9106-C2",
+          "field": "identify_pain",
+          "span_sha256": "f64eb2873858a9f432e1b418891c2c9116d1d6014dd7c640a8466ef43ce6c7af"
+        },
+        {
+          "doc_date": "2026-11-28",
+          "doc_id": "D-9106-C2",
+          "field": "champion",
+          "span_sha256": "7bcf40ab1485209f58f24d3398479f384208ce6ed0dd8fdf401a83ed1250aeb2"
+        }
+      ],
+      "expect": {
+        "meddpicc_champion": "",
+        "meddpicc_identify_pain": ""
+      },
+      "group": "meddpicc_fields",
+      "idempotency_key": "e7578329ba98b90150d309818c5f6e85b4f35a6f658ec7bd3bf572f39887b30c",
+      "op_id": "op-007",
+      "op_key": "e7578329ba98b90150d309818c5f6e85b4f35a6f658ec7bd3bf572f39887b30c",
+      "payload": {
+        "meddpicc_champion": "Dana Berg [evidence D-9106-C2 2026-11-28]",
+        "meddpicc_identify_pain": "We're drowning in manual re-keying every week. [evidence D-9106-C2 2026-11-28]"
+      },
+      "requires_approval": false,
+      "source_event_ids": [
+        "D-9106-C2",
+        "D-9106-C2"
+      ],
+      "type": "update_meddpicc"
+    },
+    {
+      "deal_id": "D-9107",
+      "evidence_refs": [
+        {
+          "doc_date": "2026-11-26",
+          "doc_id": "D-9107-C1",
+          "field": "decision_process",
+          "span_sha256": "7a4ff768f9a64e90972df65ae08e669427f7481137012e7b503640123bf9f26d"
+        },
+        {
+          "doc_date": "2026-11-26",
+          "doc_id": "D-9107-C1",
+          "field": "identify_pain",
+          "span_sha256": "cc4daf819c836d986f1641a7a628083ed8e5d1563a737a25305c7eaacd83177a"
+        }
+      ],
+      "expect": {
+        "meddpicc_decision_process": "",
+        "meddpicc_identify_pain": ""
+      },
+      "group": "meddpicc_fields",
+      "idempotency_key": "293d7e1a6993ff9a60d6a38cb79ebedbe48ca88b051dbb7ffc1996f9b576bf75",
+      "op_id": "op-008",
+      "op_key": "293d7e1a6993ff9a60d6a38cb79ebedbe48ca88b051dbb7ffc1996f9b576bf75",
+      "payload": {
+        "meddpicc_decision_process": "2026-12-14 [evidence D-9107-C1 2026-11-26]",
+        "meddpicc_identify_pain": "The backlog keeps growing and we can't keep up. [evidence D-9107-C1 2026-11-26]"
+      },
+      "requires_approval": false,
+      "source_event_ids": [
+        "D-9107-C1",
+        "D-9107-C1"
+      ],
+      "type": "update_meddpicc"
+    },
+    {
+      "deal_id": "D-9107",
+      "evidence_refs": [
+        {
+          "doc_date": "",
+          "doc_id": "",
+          "field": "economic_buyer",
+          "status": "missing"
+        },
+        {
+          "doc_date": "2026-11-26",
+          "doc_id": "D-9107-C1",
+          "field": "decision_process",
+          "status": "satisfied"
+        },
+        {
+          "doc_date": "",
+          "doc_id": "",
+          "field": "paper_process",
+          "status": "missing"
+        }
+      ],
+      "expect": {
+        "forecast_category": "Commit"
+      },
+      "group": "D-9107:category_change",
+      "idempotency_key": "edf4f7aa11cc212ed905dc3d3fe94eff0f87798e9826a34362e1fda50fcf3d76",
+      "op_id": "op-009",
+      "op_key": "edf4f7aa11cc212ed905dc3d3fe94eff0f87798e9826a34362e1fda50fcf3d76",
+      "payload": {
+        "forecast_category": "Best Case"
+      },
+      "requires_approval": true,
+      "source_event_ids": [
+        "",
+        "D-9107-C1",
+        ""
+      ],
+      "type": "update_forecast_category"
+    }
+  ],
+  "policy_version": "policy.v1",
+  "schema": "deal-evidence-engine/crm_update_plan/v1",
+  "snapshot": {
+    "deals_sha256": "7c1d61092137661dac963747ff49d38ebff0b2ce2a46a3926273950786f16e00",
+    "notes_sha256": "3db895ef7bf5cc2b9a86b6c638b56b1baa8cd38937f24bcf0afe5f081e807d38"
+  },
+  "suggestions_not_written": []
+}
