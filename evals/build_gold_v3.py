@@ -370,7 +370,7 @@ def build_deal(g: Gen, idx: int, arch: str, prefix: str) -> tuple[dict, list[Cal
 
 def oracle(spec, dec_date, close, age_main) -> str:
     """Gold category from the planted facts only (does not import dee/ or tse/). Mirrors the written policy in config/policy.json."""
-    fresh_dp = age_main <= 30 and AS_OF <= dec_date <= close
+    fresh_dp = spec["dp"] == "pos" and age_main <= 30 and AS_OF <= dec_date <= close
     eb = spec["eb"] == "pos" and age_main <= 45
     pp = spec["pp"] in ("in_progress", "complete")
     pain = spec["pain"] == "pos" and age_main <= 60
