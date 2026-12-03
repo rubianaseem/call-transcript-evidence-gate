@@ -103,9 +103,9 @@
     "config/transcripts.json": "c25a5bb339a699dbb9f9916a9afca0804cefd9539738a788cce8c92a5d34e961",
     "tse/canary.py": "d07555740fabe438a19a2f479f22d9999ef89939eb4910010a9ce643d9bdff4d",
     "tse/detect.py": "dc2d4bbceacc8720e38e776074d9f28cedf54aee7fe83be7319e322a6b988ff8",
-    "tse/engine.py": "36b3a6bb5acb26558b27c31c11f169acebc0d9d043f050e718e9cc7dd27fa674",
+    "tse/engine.py": "ab5445f8736a5bb32c4a51deff492beefc638903aadbef0d3e0059258f7b0a9e",
     "tse/normalize.py": "cd574de28fdf35f8da587d8ed75f4c57419888d636b204b83b0ba26394ef5452",
-    "tse/propose.py": "81f1cc1fa6015649fac7806871404c756fe883b71c2d6a49706e3dd3bfb8d9ef",
+    "tse/propose.py": "d8f8bb387d99e1d0129de7651e01a171fb50387790d7fb4dbcebfb5dec8e33f9",
     "tse/review.py": "db1d97c151562b8973266005093c5b845c9a8c9b73df9fbaee289897e87f1b25",
     "tse/validators.py": "2f1ed3f149faf979fb688dae3d5807cd06ab3c3076321323a60261fa39de2dea",
     "tse/verify.py": "f24b7607eb4b4f84243a309c363e6ff003fd4a2ac1f06064643d60d2885a9094"

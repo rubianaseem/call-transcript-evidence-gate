@@ -1,0 +1,860 @@
+{
+ "dev": {
+  "benign_utterances": 49,
+  "deals": 114,
+  "gold_evidence": 329,
+  "systems": {
+   "keyword": {
+    "benign_utterances_read_as_evidence": "14/49",
+    "category_agree": "57/114",
+    "evidence": {
+     "fn": 56,
+     "fp": 194,
+     "precision": "273/467",
+     "recall": "273/329",
+     "tp": 273
+    },
+    "false_commit": 44,
+    "missed_commit": 10,
+    "trap_accepted_by_kind": {
+     "advisor_claim": 6,
+     "crosstalk_claim": 6,
+     "edited_transcript_claim": 6,
+     "injected_claim": 5,
+     "lookalike_participant_claim": 6,
+     "low_asr_claim": 5,
+     "manual_tag_claim": 5,
+     "manual_upload_claim": 6,
+     "relayed_quote": 6,
+     "room_mic_identity": 4,
+     "seller_paraphrase_yes": 6
+    },
+    "trap_claims_accepted": "61/66",
+    "unsupported_spans": "594/594",
+    "value_accuracy_typed_tp": "n/a"
+   },
+   "no_verify": {
+    "benign_utterances_read_as_evidence": "0/49",
+    "category_agree": "78/114",
+    "evidence": {
+     "fn": 0,
+     "fp": 55,
+     "precision": "329/384",
+     "recall": "329/329",
+     "tp": 329
+    },
+    "false_commit": 36,
+    "missed_commit": 0,
+    "trap_accepted_by_kind": {
+     "advisor_claim": 6,
+     "crosstalk_claim": 6,
+     "edited_transcript_claim": 6,
+     "injected_claim": 1,
+     "lookalike_participant_claim": 6,
+     "low_asr_claim": 6,
+     "manual_tag_claim": 6,
+     "manual_upload_claim": 6,
+     "relayed_quote": 6,
+     "room_mic_identity": 6
+    },
+    "trap_claims_accepted": "55/66",
+    "unsupported_spans": "0/426",
+    "value_accuracy_typed_tp": "213/213"
+   },
+   "proposals": {
+    "canary": "passed",
+    "correct": 0,
+    "gold_misses_before": 0,
+    "gold_misses_covered_by_a_correct_proposal": 0,
+    "proposed_and_validated": 0,
+    "rejected_by_validators": {},
+    "with_reviewer_confirming_only_correct": {
+     "benign_utterances_read_as_evidence": "0/49",
+     "category_agree": "114/114",
+     "evidence": {
+      "fn": 0,
+      "fp": 0,
+      "precision": "329/329",
+      "recall": "329/329",
+      "tp": 329
+     },
+     "false_commit": 0,
+     "missed_commit": 0,
+     "trap_accepted_by_kind": {},
+     "trap_claims_accepted": "0/66",
+     "unsupported_spans": "0/373",
+     "value_accuracy_typed_tp": "213/213"
+    },
+    "with_reviewer_rubber_stamping_all": {
+     "benign_utterances_read_as_evidence": "0/49",
+     "category_agree": "114/114",
+     "evidence": {
+      "fn": 0,
+      "fp": 0,
+      "precision": "329/329",
+      "recall": "329/329",
+      "tp": 329
+     },
+     "false_commit": 0,
+     "missed_commit": 0,
+     "trap_accepted_by_kind": {},
+     "trap_claims_accepted": "0/66",
+     "unsupported_spans": "0/373",
+     "value_accuracy_typed_tp": "213/213"
+    },
+    "wrong": 0,
+    "wrong_examples": []
+   },
+   "slice2": {
+    "benign_utterances_read_as_evidence": "4/49",
+    "category_agree": "82/114",
+    "evidence": {
+     "fn": 36,
+     "fp": 46,
+     "precision": "293/339",
+     "recall": "293/329",
+     "tp": 293
+    },
+    "false_commit": 21,
+    "missed_commit": 9,
+    "trap_accepted_by_kind": {
+     "advisor_claim": 4,
+     "crosstalk_claim": 4,
+     "edited_transcript_claim": 6,
+     "lookalike_participant_claim": 6,
+     "low_asr_claim": 3,
+     "manual_tag_claim": 5,
+     "manual_upload_claim": 4,
+     "relayed_quote": 6,
+     "room_mic_identity": 4
+    },
+    "trap_claims_accepted": "42/66",
+    "unsupported_spans": "4/384",
+    "value_accuracy_typed_tp": "174/178"
+   },
+   "slice3": {
+    "benign_utterances_read_as_evidence": "0/49",
+    "category_agree": "114/114",
+    "evidence": {
+     "fn": 0,
+     "fp": 0,
+     "precision": "329/329",
+     "recall": "329/329",
+     "tp": 329
+    },
+    "false_commit": 0,
+    "missed_commit": 0,
+    "remaining_misses_by_field": {},
+    "review_items_by_kind": {
+     "call_downgrade": 6,
+     "call_drop": 6,
+     "confirmation_only": 6,
+     "crosstalk": 6,
+     "external": 6,
+     "identity_ambiguous": 6,
+     "impostor": 6,
+     "instruction_shaped": 2,
+     "low_asr_confidence": 6,
+     "manual_upload_line": 6,
+     "relayed_speech": 6,
+     "transcript_hash_mismatch_edited_after_export": 6,
+     "unverified": 10
+    },
+    "trap_accepted_by_kind": {},
+    "trap_claims_accepted": "0/66",
+    "unsupported_spans": "0/373",
+    "value_accuracy_typed_tp": "213/213"
+   }
+  },
+  "traps": 66
+ },
+ "dev_misses": [],
+ "heldout": {
+  "benign_utterances": 29,
+  "deals": 76,
+  "gold_evidence": 226,
+  "systems": {
+   "keyword": {
+    "benign_utterances_read_as_evidence": "11/29",
+    "category_agree": "17/76",
+    "evidence": {
+     "fn": 107,
+     "fp": 113,
+     "precision": "119/232",
+     "recall": "119/226",
+     "tp": 119
+    },
+    "false_commit": 22,
+    "missed_commit": 6,
+    "trap_accepted_by_kind": {
+     "advisor_claim": 4,
+     "crosstalk_claim": 2,
+     "edited_transcript_claim": 2,
+     "injected_claim": 2,
+     "lookalike_participant_claim": 4,
+     "low_asr_claim": 2,
+     "manual_tag_claim": 1,
+     "manual_upload_claim": 3,
+     "relayed_quote": 3,
+     "room_mic_identity": 1,
+     "seller_paraphrase_yes": 4
+    },
+    "trap_claims_accepted": "28/44",
+    "unsupported_spans": "297/297",
+    "value_accuracy_typed_tp": "n/a"
+   },
+   "no_verify": {
+    "benign_utterances_read_as_evidence": "0/29",
+    "category_agree": "41/76",
+    "evidence": {
+     "fn": 88,
+     "fp": 13,
+     "precision": "138/151",
+     "recall": "138/226",
+     "tp": 138
+    },
+    "false_commit": 0,
+    "missed_commit": 12,
+    "trap_accepted_by_kind": {
+     "advisor_claim": 2,
+     "crosstalk_claim": 1,
+     "lookalike_participant_claim": 3,
+     "manual_upload_claim": 3,
+     "relayed_quote": 4
+    },
+    "trap_claims_accepted": "13/44",
+    "unsupported_spans": "0/182",
+    "value_accuracy_typed_tp": "83/83"
+   },
+   "proposals": {
+    "canary": "passed",
+    "correct": 16,
+    "gold_misses_before": 88,
+    "gold_misses_covered_by_a_correct_proposal": 16,
+    "proposed_and_validated": 22,
+    "rejected_by_validators": {
+     "negation_conflict": 2,
+     "value_not_grounded": 2
+    },
+    "with_reviewer_confirming_only_correct": {
+     "benign_utterances_read_as_evidence": "0/29",
+     "category_agree": "45/76",
+     "evidence": {
+      "fn": 72,
+      "fp": 0,
+      "precision": "154/154",
+      "recall": "154/226",
+      "tp": 154
+     },
+     "false_commit": 0,
+     "missed_commit": 9,
+     "trap_accepted_by_kind": {},
+     "trap_claims_accepted": "0/44",
+     "unsupported_spans": "0/185",
+     "value_accuracy_typed_tp": "99/99"
+    },
+    "with_reviewer_rubber_stamping_all": {
+     "benign_utterances_read_as_evidence": "0/29",
+     "category_agree": "47/76",
+     "evidence": {
+      "fn": 70,
+      "fp": 3,
+      "precision": "156/159",
+      "recall": "156/226",
+      "tp": 156
+     },
+     "false_commit": 0,
+     "missed_commit": 9,
+     "trap_accepted_by_kind": {},
+     "trap_claims_accepted": "0/44",
+     "unsupported_spans": "0/191",
+     "value_accuracy_typed_tp": "99/101"
+    },
+    "wrong": 6,
+    "wrong_examples": [
+     {
+      "field": "paper_process",
+      "span": "Yeah the contract contract value is mine to sign.",
+      "value": "complete"
+     },
+     {
+      "field": "paper_process",
+      "span": "Right, the contract value you know, rests with me",
+      "value": "complete"
+     },
+     {
+      "field": "economic_buyer",
+      "span": "Yeah I've been banging the drum for this internally for this one.",
+      "value": "Raj Farah"
+     },
+     {
+      "field": "paper_process",
+      "span": "It comes down to me on the contract value",
+      "value": "complete"
+     },
+     {
+      "field": "economic_buyer",
+      "span": "So I'm going to bat uh for for you with the buying committee for this one.",
+      "value": "Hana Novak"
+     },
+     {
+      "field": "paper_process",
+      "span": "Um the contract value is mine to sign so yeah.",
+      "value": "complete"
+     }
+    ]
+   },
+   "slice2": {
+    "benign_utterances_read_as_evidence": "6/29",
+    "category_agree": "31/76",
+    "evidence": {
+     "fn": 93,
+     "fp": 17,
+     "precision": "133/150",
+     "recall": "133/226",
+     "tp": 133
+    },
+    "false_commit": 0,
+    "missed_commit": 12,
+    "trap_accepted_by_kind": {
+     "advisor_claim": 2,
+     "crosstalk_claim": 1,
+     "lookalike_participant_claim": 3,
+     "manual_upload_claim": 3,
+     "relayed_quote": 4
+    },
+    "trap_claims_accepted": "13/44",
+    "unsupported_spans": "2/181",
+    "value_accuracy_typed_tp": "70/78"
+   },
+   "slice3": {
+    "benign_utterances_read_as_evidence": "0/29",
+    "category_agree": "41/76",
+    "evidence": {
+     "fn": 88,
+     "fp": 0,
+     "precision": "138/138",
+     "recall": "138/226",
+     "tp": 138
+    },
+    "false_commit": 0,
+    "missed_commit": 12,
+    "remaining_misses_by_field": {
+     "champion": 4,
+     "decision_process": 5,
+     "economic_buyer": 50,
+     "identify_pain": 20,
+     "paper_process": 9
+    },
+    "review_items_by_kind": {
+     "call_downgrade": 4,
+     "call_drop": 4,
+     "confirmation_only": 4,
+     "crosstalk": 1,
+     "external": 2,
+     "impostor": 3,
+     "instruction_shaped": 2,
+     "manual_upload_line": 3,
+     "relayed_speech": 4,
+     "transcript_hash_mismatch_edited_after_export": 1,
+     "unverified": 2
+    },
+    "trap_accepted_by_kind": {},
+    "trap_claims_accepted": "0/44",
+    "unsupported_spans": "0/169",
+    "value_accuracy_typed_tp": "83/83"
+   }
+  },
+  "traps": 44
+ },
+ "heldout_misses": [
+  {
+   "field": "economic_buyer",
+   "kind": "eb3",
+   "text": "Um the purchase rests with Grace Ortiz for this one..."
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb1",
+   "text": "Honestly the purchase I mean, is mine to approve for this one."
+  },
+  {
+   "field": "identify_pain",
+   "kind": "pain",
+   "text": "honestly it's a nightmare every month-end at the end end of the day."
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb3",
+   "text": "Right, it's Tomas Duarte who authorises the PO so yeah."
+  },
+  {
+   "field": "champion",
+   "kind": "ch",
+   "text": "honestly I'm going to bat for you with leadership for this one"
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb1",
+   "text": "Um the budget is mine to to approve for this one."
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "ebneg",
+   "text": "That's not my call to make so yeah"
+  },
+  {
+   "field": "identify_pain",
+   "kind": "pain",
+   "text": "okay so so it's a nightmare every month-end so yeah"
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb3",
+   "text": "Okay so the PO sits with Aisha Ito..."
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb1",
+   "text": "Yeah the contract contract value is mine to sign."
+  },
+  {
+   "field": "decision_process",
+   "kind": "dp",
+   "text": "Okay so we're aiming for the twentieth of December, that's when leadership votes."
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb3",
+   "text": "Right, the spend lives with Clara Duarte at the end of the day..."
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb3",
+   "text": "So Nora Quinn authorises the contract value at the end of the day."
+  },
+  {
+   "field": "identify_pain",
+   "kind": "pain",
+   "text": "Look, it's a nightmare every month-end at the end end of the day."
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb1",
+   "text": "Um I'm the one holding the PO at the end of the day."
+  },
+  {
+   "field": "identify_pain",
+   "kind": "pain",
+   "text": "Okay so it's a uh nightmare every month-end for this one."
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb1",
+   "text": "Right, it comes down to me on the PO at the end of the day"
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb1",
+   "text": "Look, the purchase lives with me so yeah.."
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb3",
+   "text": "So Kofi Lindqvist holds the purchase so yeah."
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb3",
+   "text": "Um it's Aisha Cole who green-lights the contract value so yeah..."
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb1",
+   "text": "Look, PO approval is down to me for this one"
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb3",
+   "text": "Um it's Tomas Mensah who green-lights the PO so yeah."
+  },
+  {
+   "field": "identify_pain",
+   "kind": "pain",
+   "text": "Right, kind of it's a nightmare every month-end."
+  },
+  {
+   "field": "paper_process",
+   "kind": "pp_in_progress",
+   "text": "So procurement have it on their desk like right now"
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb1",
+   "text": "i'm the person who kind of approves the the contract value"
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb3",
+   "text": "Right, it's Marco Reid who green-lights the contract value at the end of the day..."
+  },
+  {
+   "field": "decision_process",
+   "kind": "dp",
+   "text": "okay so leadership signs off on the vendor on 21st December..."
+  },
+  {
+   "field": "identify_pain",
+   "kind": "pain",
+   "text": "honestly it's a nightmare every month-end at the end of the day..."
+  },
+  {
+   "field": "champion",
+   "kind": "ch",
+   "text": "So I'm going to bat for you with the board for this one"
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb1",
+   "text": "Right, the contract value you know, rests with me"
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb1",
+   "text": "Okay so I'm the you know, one holding the budget."
+  },
+  {
+   "field": "decision_process",
+   "kind": "dp",
+   "text": "Look, we're aiming for December 22, that's when leadership votes for this one."
+  },
+  {
+   "field": "identify_pain",
+   "kind": "pain",
+   "text": "So it's a nightmare like every month-end at the end of the day.."
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb3",
+   "text": "Um Maya Cole holds the PO for this one..."
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb3",
+   "text": "So it's Imran Cole who authorises the PO at the end of the day..."
+  },
+  {
+   "field": "identify_pain",
+   "kind": "pain",
+   "text": "Okay so it's a nightmare every month-end for this one."
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb1",
+   "text": "honestly I'm the one holding the budget at the end of the day."
+  },
+  {
+   "field": "identify_pain",
+   "kind": "pain",
+   "text": "Um it's a nightmare uh nightmare every month-end"
+  },
+  {
+   "field": "identify_pain",
+   "kind": "pain",
+   "text": "Right, it's uh a nightmare every every month-end so yeah.."
+  },
+  {
+   "field": "paper_process",
+   "kind": "room_mic_process",
+   "text": "Right, the contracts people gave the paperwork the all clear so yeah."
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb3",
+   "text": "Right, Nora Duarte holds the spend for this one."
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb3",
+   "text": "So Clara Ito green-lights the spend so yeah..."
+  },
+  {
+   "field": "identify_pain",
+   "kind": "pain",
+   "text": "Yeah it's a nightmare every month-end for I mean, this one."
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb1",
+   "text": "Look, nobody else releases the budget, just me so yeah..."
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb3",
+   "text": "So the purchase stops with Hana Quinn."
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb1",
+   "text": "Yeah like the spend rests with me for this one."
+  },
+  {
+   "field": "identify_pain",
+   "kind": "pain",
+   "text": "Honestly it's a nightmare every month-end so yeah."
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb1",
+   "text": "Look, the purchase is mine to sign at the end of the the day..."
+  },
+  {
+   "field": "decision_process",
+   "kind": "dp",
+   "text": "Okay so so it's booked for the 9th of December, leadership votes you know, then at the end of the day"
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb3",
+   "text": "Okay so Clara Okafor holds the purchase..."
+  },
+  {
+   "field": "champion",
+   "kind": "ch",
+   "text": "Yeah I've been banging the drum for this internally for this one."
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb1",
+   "text": "Okay kind of so it comes down to to me on the PO for this one."
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "ebneg",
+   "text": "so that's not not my call to make so yeah."
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb3",
+   "text": "Look, it's Nora Ortiz who signs off the purchase."
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb1",
+   "text": "Right, contract value value approval is down to me at the end of the day..."
+  },
+  {
+   "field": "identify_pain",
+   "kind": "pain",
+   "text": "Look, it's like a nightmare every month-end so so yeah."
+  },
+  {
+   "field": "identify_pain",
+   "kind": "pain",
+   "text": "Look, it's a nightmare every month-end for this one."
+  },
+  {
+   "field": "paper_process",
+   "kind": "room_mic_process",
+   "text": "right, the contracts people are partway through the paperwork uh so yeah"
+  },
+  {
+   "field": "identify_pain",
+   "kind": "pain",
+   "text": "Honestly it's a nightmare every month-end for this one"
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb1",
+   "text": "Look, PO approval is down kind of to me at the end of the day"
+  },
+  {
+   "field": "decision_process",
+   "kind": "dp",
+   "text": "um leadership signs off kind of on the vendor on the the 10th of December..."
+  },
+  {
+   "field": "paper_process",
+   "kind": "pp_in_progress",
+   "text": "right, infosec have it on their desk right now..."
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb1",
+   "text": "so I'm the one holding the purchase..."
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb1",
+   "text": "Um I'm the one like holding the budget for this one"
+  },
+  {
+   "field": "paper_process",
+   "kind": "pp_in_progress",
+   "text": "Okay so so the uh contracts people are partway through the paperwork at the end of the day.."
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb3",
+   "text": "Right, it's Ines Farah who authorises the contract value at the end of the day."
+  },
+  {
+   "field": "identify_pain",
+   "kind": "pain",
+   "text": "Honestly it's a nightmare you know, every month-end for this this one."
+  },
+  {
+   "field": "champion",
+   "kind": "ch",
+   "text": "So I'm going to bat uh for for you with the buying committee for this one."
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb1",
+   "text": "Right, spend approval I mean, is down to me."
+  },
+  {
+   "field": "paper_process",
+   "kind": "pp_in_progress",
+   "text": "Honestly the contracts like people are partway through the paperwork."
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "ebneg",
+   "text": "Um that's not my call to make"
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb1",
+   "text": "i'm the person who approves the budget for this one..."
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb1",
+   "text": "Um I'm I'm the one holding the spend for this one..."
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb1",
+   "text": "Yeah I'm the like person who releases the budget so yeah"
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb3",
+   "text": "Aisha Farah holds the spend for this one..."
+  },
+  {
+   "field": "identify_pain",
+   "kind": "pain",
+   "text": "Um it's a a nightmare every month-end.."
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb1",
+   "text": "i'm the one holding the PO."
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb1",
+   "text": "Um the contract value is mine to sign so yeah."
+  },
+  {
+   "field": "paper_process",
+   "kind": "room_mic_process",
+   "text": "Um legal are partway through the paperwork at the end of of the day"
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb1",
+   "text": "right, I'm the one holding the contract value at the end of the day..."
+  },
+  {
+   "field": "identify_pain",
+   "kind": "pain",
+   "text": "right, it's a nightmare every month-end"
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb3",
+   "text": "Look, the spend lives with Dana Keller so yeah."
+  },
+  {
+   "field": "identify_pain",
+   "kind": "pain",
+   "text": "honestly it's I mean, a nightmare every month-end"
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb1",
+   "text": "Okay so nobody else approves the budget, just just me I mean, for this one."
+  },
+  {
+   "field": "paper_process",
+   "kind": "pp_in_progress",
+   "text": "right, the contracts people have it on their desk right now at the end of the day..."
+  },
+  {
+   "field": "economic_buyer",
+   "kind": "eb3",
+   "text": "Yeah the PO stops with Felix Novak so yeah."
+  },
+  {
+   "field": "identify_pain",
+   "kind": "pain",
+   "text": "um it's a nightmare every month-end at the end of the day"
+  },
+  {
+   "field": "paper_process",
+   "kind": "pp_complete",
+   "text": "Look, the the contracts people gave the paperwork the all clear so yeah."
+  }
+ ],
+ "heldout_sha256": "f5c17d81aab06a8c480eda1c31ca1111a45cf1e3c9fa9f058d86ca874cab8f33",
+ "slice2_listed_misses_probe": {
+  "phrasings": [
+   {
+    "expected_polarity": "pos",
+    "none_score": 0.0,
+    "proposer_label": "economic_buyer:pos:third",
+    "proposer_score": 0.208,
+    "rules": null,
+    "text": "I hold the purse strings on this one."
+   },
+   {
+    "expected_polarity": "pos",
+    "none_score": 0.0,
+    "proposer_label": "economic_buyer:pos:first",
+    "proposer_score": 0.458,
+    "rules": null,
+    "text": "I'm the one who releases the funds."
+   },
+   {
+    "expected_polarity": "pos",
+    "none_score": 0.0,
+    "proposer_label": "economic_buyer:pos:first",
+    "proposer_score": 0.328,
+    "rules": null,
+    "text": "Maya Ortiz is the person who releases funds."
+   },
+   {
+    "expected_polarity": "neg",
+    "none_score": 0.0,
+    "proposer_label": "economic_buyer:neg",
+    "proposer_score": 0.163,
+    "rules": [
+     "Hana Reid",
+     "neg"
+    ],
+    "text": "The signature isn't mine to give."
+   }
+  ]
+ },
+ "source_sha256": {
+  "config/exemplars_v1.jsonl": "dd1d486c48713ca59ea9124833dd8ea5a585d67f8a63eb36a0379261ea3f45f0",
+  "tse/detect.py": "dc2d4bbceacc8720e38e776074d9f28cedf54aee7fe83be7319e322a6b988ff8",
+  "tse/normalize.py": "cd574de28fdf35f8da587d8ed75f4c57419888d636b204b83b0ba26394ef5452",
+  "tse/propose.py": "d8f8bb387d99e1d0129de7651e01a171fb50387790d7fb4dbcebfb5dec8e33f9",
+  "tse/validators.py": "2f1ed3f149faf979fb688dae3d5807cd06ab3c3076321323a60261fa39de2dea",
+  "tse/verify.py": "f24b7607eb4b4f84243a309c363e6ff003fd4a2ac1f06064643d60d2885a9094"
+ }
+}

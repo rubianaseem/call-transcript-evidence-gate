@@ -1,0 +1,2 @@
+# Only for the optional Claude proposal path (python agent.py run --claude). Tests never call it; they use a scripted fake model.
+anthropic>=0.40
