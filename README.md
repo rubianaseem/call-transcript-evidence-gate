@@ -1,3 +1,5 @@
+This project now lives in [forecast-evidence-and-commit-control](https://github.com/rubianaseem/forecast-evidence-and-commit-control/tree/main/03-call-transcript-evidence-gate). This repository is archived and kept for history.
+
 # Call Transcript Evidence Gate
 
 **Checks who actually said each line of a recorded sales call before it can count as buyer evidence for a Commit call, and lets a model suggest missed readings that only count after a named person confirms them.**
